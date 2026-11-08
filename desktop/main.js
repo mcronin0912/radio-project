@@ -9,6 +9,7 @@ const path = require("path");
 const fs = require("fs");
 const { startLocalServer } = require("./server");
 const { refreshEpgGuides } = require("./epg-refresh");
+const { registerAirPlayIpc, stopAirPlayBridge } = require("./airplay");
 
 /** @type {BrowserWindow | null} */
 let mainWindow = null;
@@ -88,6 +89,7 @@ function channelsCatalogPath() {
 }
 
 function registerIpc() {
+  registerAirPlayIpc();
   ipcMain.handle("favourites:get", () => readJsonSlugFile(FAVOURITES_FILE()));
   ipcMain.handle("favourites:set", (_event, slugs) =>
     writeJsonSlugFile(FAVOURITES_FILE(), slugs)
@@ -216,6 +218,7 @@ app.on("window-all-closed", () => {
 });
 
 app.on("before-quit", () => {
+  stopAirPlayBridge();
   if (mainWindow && !mainWindow.isDestroyed()) {
     saveBounds(mainWindow);
   }

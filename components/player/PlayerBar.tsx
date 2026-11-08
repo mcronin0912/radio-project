@@ -4,6 +4,7 @@ import { useEffect, useRef } from "react";
 import { usePlayer } from "@/lib/player-context";
 import { Button } from "@/components/ui/button";
 import { WaveformVisualizer } from "@/components/player/WaveformVisualizer";
+import { OutputPicker } from "@/components/player/OutputPicker";
 import { ChevronUp, Pause, Play, Volume2, VolumeX } from "lucide-react";
 
 export function PlayerBar() {
@@ -21,6 +22,7 @@ export function PlayerBar() {
     registerVideoHost,
     videoModalOpen,
     openTvModal,
+    outputError,
   } = usePlayer();
 
   const videoThumbRef = useRef<HTMLDivElement>(null);
@@ -111,6 +113,7 @@ export function PlayerBar() {
           )}
         </div>
         <div className="flex items-center gap-2">
+          <OutputPicker />
           <Button
             size="icon"
             variant="ghost"
@@ -144,6 +147,13 @@ export function PlayerBar() {
         </div>
       )}
       {isTv && <div className="pb-3" />}
+      {outputError && (
+        <div className="mx-auto max-w-page px-6 pb-3">
+          <p className="text-[12px] font-normal text-coral-red">
+            Couldn&apos;t play on that speaker ({outputError}). Playing on this Mac instead.
+          </p>
+        </div>
+      )}
       {error && (
         <div className="mx-auto flex max-w-page items-center justify-between gap-2 px-6 pb-4">
           <p className="text-[12px] font-normal text-coral-red">

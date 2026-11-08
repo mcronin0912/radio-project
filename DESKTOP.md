@@ -52,3 +52,18 @@ No Apple Developer account or notarization is required for personal / private sh
 | Packaged `.app` | Static files in `out/` served locally | Same proxy in Electron main process |
 
 HTTP-only stations (2SER, ADRN, etc.) go through the local proxy so there is no mixed-content block.
+
+## Speakers (Play on menu)
+
+The speaker button in the player bar picks where audio plays:
+
+- **This Mac** — the system output (built-in speakers / headphones). Monitor speakers are hidden; other local devices (Bluetooth, USB) appear while connected.
+- **AirPlay** — HomePods and Apple TVs on the network, listed by name. Radio only; TV always plays on the Mac.
+
+AirPlay uses a small Python bridge (`desktop/airplay/airplay_bridge.py`, built on [pyatv](https://pyatv.dev)) plus `ffmpeg`. One-time setup on this Mac:
+
+```bash
+npm run airplay:setup
+```
+
+That creates a venv in `~/Library/Application Support/Radio Project/airplay-venv` and installs ffmpeg with Homebrew if needed. Without it, the menu just shows local outputs.

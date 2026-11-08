@@ -15,6 +15,73 @@ import { SafariAudioAnalyser } from "@/lib/safari-audio-analyser";
 import { isHlsUrl, streamPlaybackUrl } from "@/lib/stream-url";
 
 const STORAGE_KEY = "community-radio-player";
+const OUTPUT_STORAGE_KEY = "community-radio-output";
+
+/** "default" = this Mac's system output. AirPlay speakers use "airplay:<id>". */
+export const DEFAULT_OUTPUT = "default";
+export const AIRPLAY_PREFIX = "airplay:";
+
+export type AudioOutput = { id: string; label: string };
+export type AirPlaySpeaker = { id: string; name: string; model: string };
+
+type AirPlayEvent = {
+  event: string;
+  devices?: AirPlaySpeaker[];
+  message?: string;
+};
+
+type DesktopAirPlayApi = {
+  isAvailable: () => Promise<boolean>;
+  getDevices: () => Promise<AirPlaySpeaker[]>;
+  scan: () => Promise<boolean>;
+  play: (opts: { id: string; url: string; title: string; volume: number }) => Promise<boolean>;
+  stop: () => Promise<boolean>;
+  setVolume: (value: number) => Promise<boolean>;
+  onEvent: (cb: (msg: AirPlayEvent) => void) => () => void;
+};
+
+/**
+ * Local devices worth offering. The built-in speakers/headphone jack are what
+ * "This Mac" already plays through, and monitor speakers (DisplayPort/HDMI)
+ * aren't wanted; anything else (Bluetooth, USB) is listed.
+ */
+function isUsefulLocalOutput(label: string) {
+  return !/\(Built-in\)|DisplayPort|HDMI/i.test(label);
+}
+
+function desktopAirPlay(): DesktopAirPlayApi | null {
+  if (typeof window === "undefined") return null;
+  const api = (window as Window & { radioDesktop?: { airplay?: DesktopAirPlayApi } })
+    .radioDesktop?.airplay;
+  return api ?? null;
+}
+
+/** Chromium / Electron can route Web Audio to a chosen device. */
+function sinkSelectionSupported() {
+  if (typeof window === "undefined" || typeof AudioContext === "undefined") return false;
+  return typeof (AudioContext.prototype as AudioContext & { setSinkId?: unknown })
+    .setSinkId === "function";
+}
+
+function readSavedOutput(): string {
+  try {
+    return localStorage.getItem(OUTPUT_STORAGE_KEY) || DEFAULT_OUTPUT;
+  } catch {
+    return DEFAULT_OUTPUT;
+  }
+}
+
+function saveOutput(id: string) {
+  try {
+    // Only remember local outputs; AirPlay speakers may be off next time.
+    if (id.startsWith(AIRPLAY_PREFIX)) return;
+    localStorage.setItem(OUTPUT_STORAGE_KEY, id);
+  } catch {
+    /* ignore */
+  }
+}
+
+type SinkCapable = { setSinkId?: (id: string) => Promise<void> };
 const TV_STORAGE_KEY = "community-tv-player";
 
 export type MediaKind = "radio" | "tv";
@@ -150,6 +217,19 @@ interface PlayerState {
   closeTvModal: () => void;
   requestVideoFullscreen: () => Promise<void>;
   getVideoElement: () => HTMLVideoElement | null;
+  /** Local outputs the browser can switch between (empty when unsupported). */
+  outputs: AudioOutput[];
+  /** Current output id: DEFAULT_OUTPUT, a device id, or AIRPLAY_PREFIX + speaker id. */
+  outputId: string;
+  /** AirPlay speakers on the network (Mac app with the bridge set up). */
+  airplaySpeakers: AirPlaySpeaker[];
+  airplayAvailable: boolean;
+  /** Why the last AirPlay attempt failed, if it did. */
+  outputError: string | null;
+  /** True when local output switching works here. */
+  outputSelectionSupported: boolean;
+  selectOutput: (id: string) => void;
+  refreshOutputs: () => void;
 }
 
 const PlayerContext = createContext<PlayerState | null>(null);
@@ -163,6 +243,15 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const [analyser, setAnalyser] = useState<AnalyserNode | null>(null);
   const [videoModalOpen, setVideoModalOpen] = useState(false);
   const [tvModalChannel, setTvModalChannel] = useState<Channel | null>(null);
+  const [outputs, setOutputs] = useState<AudioOutput[]>([]);
+  const [outputId, setOutputId] = useState<string>(DEFAULT_OUTPUT);
+  const [airplayAvailable, setAirplayAvailable] = useState(false);
+  const [outputSelectionSupported, setOutputSelectionSupported] = useState(false);
+  const [airplaySpeakers, setAirplaySpeakers] = useState<AirPlaySpeaker[]>([]);
+  const [outputError, setOutputError] = useState<string | null>(null);
+  /** AirPlay speaker id while one is chosen; the web element stays silent for radio. */
+  const airplayModeRef = useRef<string | null>(null);
+  const localSinkRef = useRef<string>(DEFAULT_OUTPUT);
 
   const audioRef = useRef<HTMLAudioElement>(null);
   const videoRef = useRef<HTMLVideoElement | null>(null);
@@ -372,6 +461,29 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     const ctx = new AudioContext();
     if (ctx.state === "suspended") ctx.resume();
     audioCtxRef.current = ctx;
+    const sink = localSinkRef.current;
+    if (sink !== DEFAULT_OUTPUT) {
+      void (ctx as AudioContext & SinkCapable).setSinkId?.(sink).catch(() => {});
+    }
+  }, []);
+
+  /** Route all local playback (Web Audio graph + <video>) to a device. */
+  const applyLocalSink = useCallback(async (id: string) => {
+    localSinkRef.current = id;
+    const sinkId = id === DEFAULT_OUTPUT ? "" : id;
+    const targets: SinkCapable[] = [];
+    if (audioCtxRef.current) targets.push(audioCtxRef.current as AudioContext & SinkCapable);
+    // Radio audio goes through the AudioContext once the analyser is attached;
+    // set it on the element too for the paths that bypass Web Audio.
+    if (audioRef.current) targets.push(audioRef.current as HTMLAudioElement & SinkCapable);
+    if (videoRef.current) targets.push(videoRef.current as HTMLVideoElement & SinkCapable);
+    await Promise.all(
+      targets.map((t) =>
+        t.setSinkId?.(sinkId).catch((e: unknown) => {
+          console.warn("Could not switch output:", e);
+        })
+      )
+    );
   }, []);
 
   const connectChromeAnalyser = useCallback(() => {
@@ -405,6 +517,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   }, []);
 
   const pause = useCallback(() => {
+    if (airplayModeRef.current) void desktopAirPlay()?.stop();
     clearReconnectTimer();
     reconnectAttemptRef.current = 0;
     intendedPlayingRef.current = false;
@@ -438,6 +551,22 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       setMedia({ kind: "radio", station: s });
       persistRadio(s, true);
       sessionStorage.removeItem(TV_STORAGE_KEY);
+
+      const speakerId = airplayModeRef.current;
+      const airplay = speakerId ? desktopAirPlay() : null;
+      if (airplay && speakerId) {
+        // The AirPlay bridge plays (its ffmpeg fetches the stream directly); keep the web element silent.
+        stopAudioElement();
+        setAnalyser(null);
+        void airplay.play({
+          id: speakerId,
+          url: s.streamUrl,
+          title: s.name,
+          volume: volumeRef.current,
+        });
+        setIsPlaying(true);
+        return;
+      }
 
       const audio = audioRef.current;
       if (audio) {
@@ -477,6 +606,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       clearReconnectTimer,
       destroyHls,
       stopVideoElement,
+      stopAudioElement,
       ensureAudioContext,
       connectChromeAnalyser,
       attachSource,
@@ -495,7 +625,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       setError(null);
       setIsReconnecting(false);
 
-      // Exclusive: stop radio
+      // Exclusive: stop radio. TV always plays on local outputs.
+      if (airplayModeRef.current) void desktopAirPlay()?.stop();
       destroyHls();
       stopAudioElement();
       setAnalyser(null);
@@ -561,7 +692,118 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       videoRef.current.volume = val;
       videoRef.current.muted = val === 0;
     }
+    if (airplayModeRef.current) void desktopAirPlay()?.setVolume(val);
   }, []);
+
+  const refreshOutputs = useCallback(() => {
+    void desktopAirPlay()?.scan();
+    if (!sinkSelectionSupported() || !navigator.mediaDevices?.enumerateDevices) return;
+    void navigator.mediaDevices
+      .enumerateDevices()
+      .then((devices) => {
+        const list = devices
+          .filter(
+            (d) =>
+              d.kind === "audiooutput" &&
+              d.deviceId &&
+              d.deviceId !== "default" &&
+              d.deviceId !== "communications" &&
+              isUsefulLocalOutput(d.label)
+          )
+          .map((d, i) => ({ id: d.deviceId, label: d.label || `Speaker ${i + 1}` }));
+        setOutputs(list);
+        // A saved device that has gone away (or is now hidden) falls back to This Mac.
+        const current = localSinkRef.current;
+        if (current !== DEFAULT_OUTPUT && !list.some((d) => d.id === current)) {
+          void applyLocalSink(DEFAULT_OUTPUT);
+          saveOutput(DEFAULT_OUTPUT);
+          if (!airplayModeRef.current) setOutputId(DEFAULT_OUTPUT);
+        }
+      })
+      .catch(() => {});
+  }, [applyLocalSink]);
+
+  useEffect(() => {
+    if (!outputError) return;
+    const t = window.setTimeout(() => setOutputError(null), 8000);
+    return () => window.clearTimeout(t);
+  }, [outputError]);
+
+  /** Stop AirPlay and carry on playing here. */
+  const fallBackToLocal = useCallback(
+    (resume: boolean) => {
+      airplayModeRef.current = null;
+      setOutputId(localSinkRef.current);
+      const cur = mediaRef.current;
+      if (resume && cur?.kind === "radio" && intendedPlayingRef.current) play(cur.station);
+    },
+    [play]
+  );
+
+  const selectOutput = useCallback(
+    (id: string) => {
+      const airplay = desktopAirPlay();
+      const current = mediaRef.current;
+      const radioPlaying = current?.kind === "radio" && intendedPlayingRef.current;
+      setOutputError(null);
+
+      if (id.startsWith(AIRPLAY_PREFIX)) {
+        if (!airplay) return;
+        airplayModeRef.current = id.slice(AIRPLAY_PREFIX.length);
+        setOutputId(id);
+        if (radioPlaying && current?.kind === "radio") play(current.station);
+        return;
+      }
+
+      const wasAirplay = airplayModeRef.current !== null;
+      airplayModeRef.current = null;
+      setOutputId(id);
+      saveOutput(id);
+      if (wasAirplay) void airplay?.stop();
+      void applyLocalSink(id).then(() => {
+        if (wasAirplay && radioPlaying && current?.kind === "radio") play(current.station);
+      });
+    },
+    [applyLocalSink, play]
+  );
+
+  useEffect(() => {
+    const supported = sinkSelectionSupported();
+    setOutputSelectionSupported(supported);
+    if (supported) {
+      const saved = readSavedOutput();
+      localSinkRef.current = saved;
+      setOutputId(saved);
+      refreshOutputs();
+      navigator.mediaDevices?.addEventListener?.("devicechange", refreshOutputs);
+    }
+    const airplay = desktopAirPlay();
+    let unsub: (() => void) | undefined;
+    if (airplay) {
+      void airplay
+        .isAvailable()
+        .then((ok) => {
+          setAirplayAvailable(ok);
+          if (ok) return airplay.getDevices().then(setAirplaySpeakers);
+        })
+        .catch(() => {});
+      unsub = airplay.onEvent((msg) => {
+        if (msg.event === "devices" && Array.isArray(msg.devices)) {
+          setAirplaySpeakers(msg.devices);
+        } else if (msg.event === "error" && airplayModeRef.current) {
+          setOutputError(msg.message || "AirPlay failed");
+          fallBackToLocal(true);
+        } else if (msg.event === "exited" && airplayModeRef.current) {
+          setOutputError("AirPlay stopped unexpectedly");
+          fallBackToLocal(true);
+        }
+      });
+    }
+    return () => {
+      navigator.mediaDevices?.removeEventListener?.("devicechange", refreshOutputs);
+      unsub?.();
+    };
+  }, [refreshOutputs, fallBackToLocal]);
 
   const clearError = useCallback(() => setError(null), []);
 
@@ -682,7 +924,11 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
     scheduleReconnectRef.current = scheduleReconnect;
 
+    const airplayOwnsRadio = () =>
+      airplayModeRef.current && mediaRef.current?.kind === "radio";
+
     const onError = () => {
+      if (airplayOwnsRadio()) return;
       if (!intendedPlayingRef.current) {
         setError("Stream unavailable");
         setIsPlaying(false);
@@ -696,6 +942,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     };
 
     const onEnded = () => {
+      if (airplayOwnsRadio()) return;
       if (intendedPlayingRef.current) scheduleReconnect();
     };
 
@@ -740,6 +987,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     };
 
     const onPause = (e: Event) => {
+      // Silencing the web element when the AirPlay helper takes over isn't a user pause.
+      if (airplayOwnsRadio()) return;
       const target = e.target as HTMLMediaElement;
       const expectingVideo = mediaRef.current?.kind === "tv";
       if (expectingVideo && target !== video) return;
@@ -790,6 +1039,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         if (!current) return;
         if (current.kind === "tv") {
           void videoRef.current?.play();
+        } else if (airplayModeRef.current) {
+          play(current.station);
         } else {
           void audioRef.current?.play();
         }
@@ -808,7 +1059,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         /* noop */
       }
     };
-  }, [pause]);
+  }, [pause, play]);
 
   useEffect(() => {
     if (!media || typeof navigator === "undefined" || !("mediaSession" in navigator))
@@ -910,6 +1161,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         closeTvModal,
         requestVideoFullscreen,
         getVideoElement,
+        outputs,
+        outputId,
+        airplayAvailable,
+        airplaySpeakers,
+        outputError,
+        outputSelectionSupported,
+        selectOutput,
+        refreshOutputs,
       }}
     >
       {children}

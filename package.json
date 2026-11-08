@@ -17,6 +17,7 @@
     "channels:fetch": "node scripts/fetch-mjh-channels.js",
     "build:desktop": "bash scripts/build-desktop.sh",
     "electron:dev": "concurrently -k -n next,electron -c blue,magenta \"next dev -p 4173 -H 127.0.0.1\" \"bash scripts/electron-dev.sh\"",
+    "airplay:setup": "bash scripts/setup-airplay.sh",
     "electron:pack": "npm run build:desktop && electron-builder --mac"
   },
   "dependencies": {
@@ -61,6 +62,9 @@
       "desktop/**/*",
       "package.json",
       "!**/node_modules/**/*"
+    ],
+    "asarUnpack": [
+      "desktop/airplay/**"
     ],
     "extraResources": [
       {
