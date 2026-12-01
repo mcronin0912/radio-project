@@ -13,6 +13,8 @@ const STORAGE_KEY = "community-tv-favourites";
 
 type TvFavouritesContextValue = {
   favourites: ReadonlySet<string>;
+  /** False until saved favourites have been read from storage. */
+  ready: boolean;
   toggleFavourite: (slug: string) => void;
   isFavourite: (slug: string) => boolean;
 };
@@ -62,6 +64,7 @@ export function TvFavouritesProvider({
   const [favourites, setFavourites] = useState<Set<string>>(
     () => new Set()
   );
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -88,6 +91,7 @@ export function TvFavouritesProvider({
 
       if (!cancelled) {
         setFavourites(new Set(slugs));
+        setReady(true);
       }
     }
 
@@ -115,8 +119,8 @@ export function TvFavouritesProvider({
   );
 
   const value = useMemo<TvFavouritesContextValue>(
-    () => ({ favourites, toggleFavourite, isFavourite }),
-    [favourites, toggleFavourite, isFavourite]
+    () => ({ favourites, ready, toggleFavourite, isFavourite }),
+    [favourites, ready, toggleFavourite, isFavourite]
   );
 
   return (

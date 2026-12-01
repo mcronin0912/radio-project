@@ -34,18 +34,30 @@ function toChannel(row: ChannelRow): Channel {
 }
 
 export function TvHomePageClient() {
-  const { favourites } = useTvFavourites();
+  const { favourites, ready: favouritesReady } = useTvFavourites();
   const { openTvModal } = usePlayer();
   const [channels, setChannels] = useState<Channel[]>([]);
   const [loading, setLoading] = useState(true);
   const [allChannels, setAllChannels] = useState<ChannelRow[] | null>(null);
+  const [favouritesDefaultApplied, setFavouritesDefaultApplied] = useState(false);
   const [filters, setFilters] = useState<ChannelFilterState>({
     search: "",
     category: "",
     network: "",
-    state: "NSW",
+    state: "",
     favouritesOnly: true,
   });
+
+  // Favourites load after first paint. Decide the default only once that
+  // read finishes, so an empty initial set does not flash the full list.
+  if (favouritesReady && !favouritesDefaultApplied) {
+    setFavouritesDefaultApplied(true);
+    if (favourites.size === 0) {
+      setFilters((prev) =>
+        prev.favouritesOnly ? { ...prev, favouritesOnly: false } : prev
+      );
+    }
+  }
 
   useEffect(() => {
     fetch(`${BASE}/channels-from-api.json`)
@@ -55,7 +67,7 @@ export function TvHomePageClient() {
   }, []);
 
   const applyFilters = useCallback(() => {
-    if (!allChannels) {
+    if (!allChannels || !favouritesDefaultApplied) {
       setLoading(true);
       return;
     }
@@ -70,7 +82,7 @@ export function TvHomePageClient() {
       filtered = filtered.filter((r) => favourites.has(r.slug));
     }
     setChannels(filtered.map((r) => toChannel(r)));
-  }, [allChannels, filters, favourites]);
+  }, [allChannels, filters, favourites, favouritesDefaultApplied]);
 
   useEffect(() => {
     applyFilters();
@@ -96,6 +108,7 @@ export function TvHomePageClient() {
         states={filterOptions.states}
         filters={filters}
         onFiltersChange={setFilters}
+        hasFavourites={!favouritesDefaultApplied || favourites.size > 0}
         className="mb-6"
       />
       {loading ? (

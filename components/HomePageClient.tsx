@@ -55,11 +55,12 @@ interface HomePageClientProps {
 }
 
 export function HomePageClient({ states, genres }: HomePageClientProps) {
-  const { favourites } = useFavourites();
+  const { favourites, ready: favouritesReady } = useFavourites();
   const [stations, setStations] = useState<Station[]>([]);
   const [loading, setLoading] = useState(true);
   const [allStations, setAllStations] = useState<StationRow[] | null>(null);
   const [selectedStationSlug, setSelectedStationSlug] = useState<string | null>(null);
+  const [favouritesDefaultApplied, setFavouritesDefaultApplied] = useState(false);
   const [filters, setFilters] = useState<FilterState>({
     search: "",
     state: "",
@@ -67,6 +68,17 @@ export function HomePageClient({ states, genres }: HomePageClientProps) {
     indigenous: false,
     favouritesOnly: true,
   });
+
+  // Favourites load after first paint. Decide the default only once that
+  // read finishes, so an empty initial set does not flash the full list.
+  if (favouritesReady && !favouritesDefaultApplied) {
+    setFavouritesDefaultApplied(true);
+    if (favourites.size === 0) {
+      setFilters((prev) =>
+        prev.favouritesOnly ? { ...prev, favouritesOnly: false } : prev
+      );
+    }
+  }
 
   useEffect(() => {
     fetch(`${BASE}/stations-from-api.json`)
@@ -76,7 +88,7 @@ export function HomePageClient({ states, genres }: HomePageClientProps) {
   }, []);
 
   const fetchStations = useCallback(() => {
-    if (!allStations) {
+    if (!allStations || !favouritesDefaultApplied) {
       setLoading(true);
       return;
     }
@@ -91,7 +103,7 @@ export function HomePageClient({ states, genres }: HomePageClientProps) {
       filtered = filtered.filter((r) => favourites.has(r.slug));
     }
     setStations(filtered.map((r) => toStation(r)));
-  }, [allStations, filters, favourites]);
+  }, [allStations, filters, favourites, favouritesDefaultApplied]);
 
   useEffect(() => {
     fetchStations();
@@ -134,6 +146,7 @@ export function HomePageClient({ states, genres }: HomePageClientProps) {
         genres={filterOptions.genres}
         filters={filters}
         onFiltersChange={setFilters}
+        hasFavourites={!favouritesDefaultApplied || favourites.size > 0}
         className="mb-6"
       />
       {loading ? (

@@ -13,6 +13,8 @@ const STORAGE_KEY = "community-radio-favourites";
 
 type FavouritesContextValue = {
   favourites: ReadonlySet<string>;
+  /** False until saved favourites have been read from storage. */
+  ready: boolean;
   toggleFavourite: (slug: string) => void;
   isFavourite: (slug: string) => boolean;
 };
@@ -66,6 +68,7 @@ async function persist(slugs: string[]) {
 
 export function FavouritesProvider({ children }: { children: React.ReactNode }) {
   const [favourites, setFavourites] = useState<Set<string>>(() => new Set());
+  const [ready, setReady] = useState(false);
 
   useEffect(() => {
     let cancelled = false;
@@ -91,6 +94,7 @@ export function FavouritesProvider({ children }: { children: React.ReactNode }) 
 
       if (!cancelled) {
         setFavourites(new Set(slugs));
+        setReady(true);
       }
     }
 
@@ -120,10 +124,11 @@ export function FavouritesProvider({ children }: { children: React.ReactNode }) 
   const value = useMemo<FavouritesContextValue>(
     () => ({
       favourites,
+      ready,
       toggleFavourite,
       isFavourite,
     }),
-    [favourites, toggleFavourite, isFavourite]
+    [favourites, ready, toggleFavourite, isFavourite]
   );
 
   return (

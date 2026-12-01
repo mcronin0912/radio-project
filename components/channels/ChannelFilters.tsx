@@ -26,6 +26,8 @@ interface ChannelFiltersProps {
   states: string[];
   filters: ChannelFilterState;
   onFiltersChange: (filters: ChannelFilterState) => void;
+  /** When false, the full list is the default, so Favourites off is not a pending filter. */
+  hasFavourites?: boolean;
   className?: string;
 }
 
@@ -48,6 +50,7 @@ export function ChannelFilters({
   states,
   filters,
   onFiltersChange,
+  hasFavourites = true,
   className,
 }: ChannelFiltersProps) {
   const [searchInput, setSearchInput] = useState(filters.search);
@@ -82,8 +85,8 @@ export function ChannelFilters({
       search: "",
       category: "",
       network: "",
-      state: "NSW",
-      favouritesOnly: true,
+      state: "",
+      favouritesOnly: hasFavourites,
     };
     setSearchInput("");
     onFiltersChange(cleared);
@@ -93,8 +96,8 @@ export function ChannelFilters({
     filters.search ||
     filters.category ||
     filters.network ||
-    (filters.state && filters.state !== "NSW") ||
-    !filters.favouritesOnly;
+    filters.state ||
+    filters.favouritesOnly !== hasFavourites;
 
   return (
     <div className={cn("space-y-2", className)}>

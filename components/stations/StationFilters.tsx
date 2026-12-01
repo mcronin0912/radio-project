@@ -24,6 +24,8 @@ interface StationFiltersProps {
   genreGroups: FilterOptionGroup[];
   filters: FilterState;
   onFiltersChange: (filters: FilterState) => void;
+  /** When false, the full list is the default, so Favourites off is not a pending filter. */
+  hasFavourites?: boolean;
   className?: string;
 }
 
@@ -36,6 +38,7 @@ export function StationFilters({
   genreGroups,
   filters,
   onFiltersChange,
+  hasFavourites = true,
   className,
 }: StationFiltersProps) {
   const [searchInput, setSearchInput] = useState(filters.search);
@@ -71,7 +74,7 @@ export function StationFilters({
       state: "",
       genre: "",
       indigenous: false,
-      favouritesOnly: true,
+      favouritesOnly: hasFavourites,
     };
     setSearchInput("");
     onFiltersChange(cleared);
@@ -82,7 +85,7 @@ export function StationFilters({
     filters.state ||
     filters.genre ||
     filters.indigenous ||
-    !filters.favouritesOnly;
+    filters.favouritesOnly !== hasFavourites;
 
   return (
     <div className={cn("space-y-2", className)}>
