@@ -19063,20 +19063,40 @@
   {
     "slug": "kglw-bootleg-radio",
     "callsign": "KGLW",
-    "name": "KGLW Bootleg Radio",
+    "name": "Gizz Radio - KGLW Bootleg Rock",
     "frequency": null,
     "city": "",
     "state": "",
-    "description": null,
-    "website": "http://46.101.110.184/public/kglw_bootleg_radio",
-    "streamUrl": "http://46.101.110.184/listen/kglw_bootleg_radio/radio.mp3",
+    "description": "The rock side of Gizz Radio, playing King Gizzard & The Lizard Wizard live bootlegs.",
+    "website": "https://gizzradio.live/",
+    "streamUrl": "https://radio.gizzradio.live/listen/rock/radio.mp3",
     "streamFormat": "MP3",
-    "streamBitrate": 192,
+    "streamBitrate": 320,
     "metadataTier": 0,
-    "metadataUrl": null,
-    "logoUrl": null,
+    "metadataUrl": "https://radio.gizzradio.live/api/nowplaying/rock",
+    "logoUrl": "https://gizzradio.live/favicon.png",
     "genres": [
       "psychedelic rock"
+    ],
+    "indigenous": false
+  },
+  {
+    "slug": "gizz-radio-rave",
+    "callsign": "KGLW",
+    "name": "Gizz Radio - KGLW Bootleg Rave",
+    "frequency": null,
+    "city": "",
+    "state": "",
+    "description": "The rave side of Gizz Radio, playing King Gizzard & The Lizard Wizard live rave sets.",
+    "website": "https://gizzradio.live/",
+    "streamUrl": "https://radio.gizzradio.live/listen/rave/radio.mp3",
+    "streamFormat": "MP3",
+    "streamBitrate": 320,
+    "metadataTier": 0,
+    "metadataUrl": "https://radio.gizzradio.live/api/nowplaying/rave",
+    "logoUrl": "https://gizzradio.live/favicon.png",
+    "genres": [
+      "electronic"
     ],
     "indigenous": false
   },
