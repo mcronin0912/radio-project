@@ -1,0 +1,120 @@
+{
+  "slug": "us-hi-yah-1080p",
+  "epgId": "HiYAH.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:43:35.000Z",
+      "stop": "2026-12-23T01:26:17.000Z",
+      "title": "Max Cloud",
+      "subtitle": null,
+      "description": "When Sarah opens a portal into her favorite video game, she becomes trapped in an virtual prison.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-22T23:43:35.000Z",
+      "stop": "2026-12-23T01:26:17.000Z",
+      "title": "Max Cloud",
+      "subtitle": null,
+      "description": "When Sarah opens a portal into her favorite video game, she becomes trapped in an virtual prison.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:26:17.000Z",
+      "stop": "2026-12-23T03:16:54.000Z",
+      "title": "Enter The Fat Dragon",
+      "subtitle": null,
+      "description": "A police officer investigates the mysterious death of a suspect who was in his custody.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T03:16:54.000Z",
+      "stop": "2026-12-23T04:59:06.000Z",
+      "title": "A Janitor",
+      "subtitle": null,
+      "description": "A professional assassin goes undercover as a school's janitor to protect the daughter of a Yakuza boss.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T04:59:06.000Z",
+      "stop": "2026-12-23T07:17:00.000Z",
+      "title": "Train to Busan",
+      "subtitle": null,
+      "description": "A man and his daughter become trapped on a speeding train during a zombie outbreak in South Korea.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-23T07:17:00.000Z",
+      "stop": "2026-12-23T09:03:54.000Z",
+      "title": "Kung Fu Stuntmen",
+      "subtitle": null,
+      "description": "Revisit the golden age of kung fu stuntmen and action directors in Hong Kong during the 1960s-'80s.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T09:03:54.000Z",
+      "stop": "2026-12-23T10:46:36.000Z",
+      "title": "Max Cloud",
+      "subtitle": null,
+      "description": "When Sarah opens a portal into her favorite video game, she becomes trapped in an virtual prison.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:46:36.000Z",
+      "stop": "2026-12-23T12:37:13.000Z",
+      "title": "Enter The Fat Dragon",
+      "subtitle": null,
+      "description": "A police officer investigates the mysterious death of a suspect who was in his custody.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T12:37:13.000Z",
+      "stop": "2026-12-23T14:19:25.000Z",
+      "title": "A Janitor",
+      "subtitle": null,
+      "description": "A professional assassin goes undercover as a school's janitor to protect the daughter of a Yakuza boss.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T14:19:25.000Z",
+      "stop": "2026-12-23T16:08:28.000Z",
+      "title": "Baby Assassins",
+      "subtitle": null,
+      "description": "Two highly trained teenage assassins have to get \"real\" jobs as a cover, and become roommates.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T16:08:28.000Z",
+      "stop": "2026-12-23T18:07:56.000Z",
+      "title": "Baby Assassins 2",
+      "subtitle": null,
+      "description": "Suspended teenage assassins face aspiring rivals, leading to a lightning-fast showdown.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:07:56.000Z",
+      "stop": "2026-12-23T20:01:09.000Z",
+      "title": "Furie",
+      "subtitle": null,
+      "description": "When traffickers kidnap her daughter, Hai Phuong returns to Saigon to take down the abductors.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:01:09.000Z",
+      "stop": "2026-12-23T22:22:42.000Z",
+      "title": "The Villainess",
+      "subtitle": null,
+      "description": "A female assassin leaves a trail of bodies behind her.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T22:22:42.000Z",
+      "stop": "2026-12-24T01:24:02.000Z",
+      "title": "The Legend of Tomiris",
+      "subtitle": null,
+      "description": "Based on historical heroine Queen Tomiris and her cadre of female warriors.",
+      "category": "War"
+    }
+  ]
+}

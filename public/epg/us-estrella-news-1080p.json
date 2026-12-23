@@ -1,0 +1,288 @@
+{
+  "slug": "us-estrella-news-1080p",
+  "epgId": "EstrellaNews.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Noticiero Estrella TV",
+      "subtitle": null,
+      "description": "Las noticias mas importantes de EU y el mundo con un gran equipo de corresponsales",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Noticias 62",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Alarma TV",
+      "subtitle": null,
+      "description": "Impactantes e increíbles videos tomados desde diferentes partes del mundo real.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Estrella News Miami",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Sin Filtro Los Angeles",
+      "subtitle": null,
+      "description": "Sin Filtro es un espacio de debate directo donde se analizan sin rodeos los temas que marcan la actualidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Noticias 62",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Estrella News Miami",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Estrella News Texas",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Noticias 62",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "Noticias 62",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Noticiero Estrella TV",
+      "subtitle": null,
+      "description": "Las noticias mas importantes de EU y el mundo con un gran equipo de corresponsales",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "Noticias 62",
+      "subtitle": null,
+      "description": "Mantente informado de los acontecimientos mas importantes de tu localidad y del mundo",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Noticiero Estrella TV",
+      "subtitle": null,
+      "description": "Las noticias mas importantes de EU y el mundo con un gran equipo de corresponsales",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Noticiero Cierre de Edición",
+      "subtitle": null,
+      "description": "Jose Armando Ronstadt presenta noticias y temas actuales importantes para la comunidad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Alarma TV",
+      "subtitle": null,
+      "description": "Impactantes e increíbles videos tomados desde diferentes partes del mundo real.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Noticiero Estrella TV",
+      "subtitle": null,
+      "description": "Las noticias mas importantes de EU y el mundo con un gran equipo de corresponsales",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "24 Horas",
+      "subtitle": null,
+      "description": "24 horas, acceso constante a las noticias más importantes para la comunidad Latina en EE. UU. y el mundo.",
+      "category": "En Español"
+    }
+  ]
+}

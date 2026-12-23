@@ -1,0 +1,200 @@
+{
+  "slug": "us-thegrio-tv-720p",
+  "epgId": "TheGrioTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "The First Family",
+      "subtitle": "The First Class President",
+      "description": "William convinces unwilling Charles to run for class president.",
+      "category": "Sitcom"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": "MASTERS OF THE GAME 406",
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": null,
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "The Grio Weekly With Natasha Alford",
+      "subtitle": null,
+      "description": "Natasha Alford reports the latest in news, culture and entertainment.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Dear Culture With Panama Jackson",
+      "subtitle": "Is Singer Brandy the Creator of the Vocal Bible?",
+      "description": "Panama Jackson and music journalist Dai Poole discuss the title that has been given to Brandy Norwood several times throughout the years, the \"vocal bible.\"",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Dear Culture With Panama Jackson",
+      "subtitle": "Hisotrically Black ... Everything With Anthony Anderson",
+      "description": "Actor Anthony Anderson joins Panama Jackson to chat everything from HBCUs to sneaker collections, slavery and Anderson's latest project, \"A Dream Delivered.\"",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Dear Culture With Panama Jackson",
+      "subtitle": "Is Usher a True R&B Legend?",
+      "description": "Following the popularity of his \"Tiny Desk\" appearance, many are analyzing the music catalog of Usher; Panama Jackson is joined by music writer Matthew Allen to discuss whether Usher is an R&B legend.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Dear Culture With Panama Jackson",
+      "subtitle": "Boomerang: The Movie vs. the Soundtrack",
+      "description": "A discussion of whether the movie \"Boomerang,\" at its 30th anniversary, is still the cult classic it once was or if the soundtrack hits harder than the movie; author Bassey Ikpi joins Panama Jackson to talk about it.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Mr. Box Office",
+      "subtitle": "That's the Ticket",
+      "description": "Marcus loses the teachers' winning ticket in the state lottery.",
+      "category": "Sitcom"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": "MASTERS OF THE GAME 406",
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": null,
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "The Grio Weekly With Natasha Alford",
+      "subtitle": null,
+      "description": "Natasha Alford reports the latest in news, culture and entertainment.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "The First Family",
+      "subtitle": "The First Upset",
+      "description": "Olivia causes an accident while playing ping-pong, which leads to a table-tennis grudge match between William and his arch rival.",
+      "category": "Sitcom"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": null,
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Masters of the Game",
+      "subtitle": null,
+      "description": "Touré interviews living legends about their craft, brilliance, and road to become successful masters.",
+      "category": "Interview"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "The Grio Weekly With Natasha Alford",
+      "subtitle": null,
+      "description": "Natasha Alford reports the latest in news, culture and entertainment.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:30:00.000Z",
+      "title": "Writing Black With Maiysha Kai",
+      "subtitle": null,
+      "description": "Maiysha Kai talks with Black storytellers across the diaspora, speaking candidly about process, popular culture, publishing and how race inherently inspires and informs their work.",
+      "category": "Talk"
+    }
+  ]
+}

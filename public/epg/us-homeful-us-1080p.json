@@ -1,0 +1,280 @@
+{
+  "slug": "us-homeful-us-1080p",
+  "epgId": "Homeful.ca@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:15:00.000Z",
+      "stop": "2026-12-23T01:14:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "O-fence-ive",
+      "description": "Mike and the crew help a neighborhood that has been ripped off by a fencing contractor.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:14:00.000Z",
+      "stop": "2026-12-23T02:12:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "House Arrest",
+      "description": "A planned three-month renovation turns into a year and a half with no end in sight.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:12:00.000Z",
+      "stop": "2026-12-23T03:11:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Falling Flat",
+      "description": "A photographer wants to build a garage-type structure in his backyard that will serve as his photo studio.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:11:00.000Z",
+      "stop": "2026-12-23T04:06:00.000Z",
+      "title": "Holmes Makes It Right",
+      "subtitle": "High Water",
+      "description": "Rebuilding a home after a flood.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:06:00.000Z",
+      "stop": "2026-12-23T05:01:00.000Z",
+      "title": "Holmes Makes It Right",
+      "subtitle": "A Tear in the Fabric",
+      "description": "Water damage reaches every level.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:01:00.000Z",
+      "stop": "2026-12-23T05:55:00.000Z",
+      "title": "Holmes Makes It Right",
+      "subtitle": "Here in Spirit",
+      "description": "After a woman passes away from suspected mold exposure in her attic, her partner contacts Mike Holmes for help clearing out the problem.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:55:00.000Z",
+      "stop": "2026-12-23T06:49:00.000Z",
+      "title": "Holmes Makes It Right",
+      "subtitle": "Lawn and Order",
+      "description": "Dan and Sarah want to extend their home's existing deck, and they receive a quote that turns out to be too good to be true for a job that turns out to be bigger than anticipated; Mike arrives on the scene in time to avoid a major catastrophe.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:55:00.000Z",
+      "stop": "2026-12-23T06:49:00.000Z",
+      "title": "Holmes Makes It Right",
+      "subtitle": "Lawn and Order",
+      "description": "Dan and Sarah want to extend their home's existing deck, and they receive a quote that turns out to be too good to be true for a job that turns out to be bigger than anticipated; Mike arrives on the scene in time to avoid a major catastrophe.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:49:00.000Z",
+      "stop": "2026-12-23T07:44:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "Exhausting the Issue",
+      "description": "Flipped house.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:44:00.000Z",
+      "stop": "2026-12-23T08:38:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "Go With the Flow",
+      "description": "The inspector missed something important when inspecting the fireplaces.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:38:00.000Z",
+      "stop": "2026-12-23T09:33:00.000Z",
+      "title": "Build Your Dream Home in the Country",
+      "subtitle": "Scotland Timber Self Build",
+      "description": "Builder Mark Millar helps families around Britain who are taking the extraordinary step of building their own dream homes; the dream homes cover a wide range of budgets and all types of homes in beautiful country locations.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:33:00.000Z",
+      "stop": "2026-12-23T10:28:00.000Z",
+      "title": "Build Your Dream Home in the Country",
+      "subtitle": "Tiny House DIY Build, Cotswolds",
+      "description": "Builder Mark Millar helps families around Britain who are taking the extraordinary step of building their own dream homes; the dream homes cover a wide range of budgets and all types of homes in beautiful country locations.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:28:00.000Z",
+      "stop": "2026-12-23T11:23:00.000Z",
+      "title": "Build Your Dream Home in the Country",
+      "subtitle": "big home",
+      "description": "Mark helps a family in Surrey who want to make their big home bigger - before discovering they have to pull down a million-pound house. With family in Ukraine fleeing the war, a novice project manager, two children under.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:23:00.000Z",
+      "stop": "2026-12-23T11:54:00.000Z",
+      "title": "Best Cake Wins",
+      "subtitle": "Theatre-Major-Minor",
+      "description": "Tait loves everything about Hollywood and the design for her ultimate birthday cake shows it.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:54:00.000Z",
+      "stop": "2026-12-23T12:26:00.000Z",
+      "title": "Best Cake Wins",
+      "subtitle": "Greek Mythology",
+      "description": "The ladies must prepare a suitable masterpiece for a kid who dreams of Greek myths and legends.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:54:00.000Z",
+      "stop": "2026-12-23T12:26:00.000Z",
+      "title": "Best Cake Wins",
+      "subtitle": "Greek Mythology",
+      "description": "The ladies must prepare a suitable masterpiece for a kid who dreams of Greek myths and legends.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:26:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Best Cake Wins",
+      "subtitle": "Dragon Writer",
+      "description": "A Viking-and-dragon cake comes to life.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:54:00.000Z",
+      "title": "Holmes & Holmes",
+      "subtitle": "Game Changer",
+      "description": "Mike's vision for the suburban house hits a structural snag, and MJ attempts to rein him in before the budget takes another hit; Mike throws another curveball at MJ that could have serious repercussions for their business plan.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:54:00.000Z",
+      "stop": "2026-12-23T14:48:00.000Z",
+      "title": "Holmes & Holmes",
+      "subtitle": "Here We Go Again",
+      "description": "Mike and MJ are welcomed back to the river house by a river of muck; they rush to get the house closed in before winter; they purchase a new property, but Mike throws a monkey wrench into their renovation plan and budget.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:48:00.000Z",
+      "stop": "2026-12-23T15:42:00.000Z",
+      "title": "Holmes & Holmes",
+      "subtitle": "Trouble at the Finish",
+      "description": "MJ runs into financial setbacks, tiling troubles and door debates with his father; as tensions mount, MJ must come to a decision that has repercussions for the completion of his home.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:42:00.000Z",
+      "stop": "2026-12-23T16:36:00.000Z",
+      "title": "Holmes & Holmes",
+      "subtitle": "Holmes Sweet Home",
+      "description": "Emotions are high as MJ delivers his custom table to an unsuspecting friend; everyone pitches in for the final push to complete the house before the big reveal.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:36:00.000Z",
+      "stop": "2026-12-23T17:31:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "Troubled Waters",
+      "description": "Learning how a home inspection dampened Kim and Daniel's plan to buy a cozy house where their two girls could grow up; Mike takes a thorough look and finds the source of all this humidity, then creates a dry, safe haven for the family.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:31:00.000Z",
+      "stop": "2026-12-23T18:26:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "Full of Surprises",
+      "description": "When the pipes in the laundry room froze and the drain backed up, Mike and Tricia call Mike Holmes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:31:00.000Z",
+      "stop": "2026-12-23T18:26:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "Full of Surprises",
+      "description": "When the pipes in the laundry room froze and the drain backed up, Mike and Tricia call Mike Holmes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:26:00.000Z",
+      "stop": "2026-12-23T19:20:00.000Z",
+      "title": "Holmes Inspection",
+      "subtitle": "No More Down and Out",
+      "description": "A rotten roof discovered accidentally by a satellite dish installer; Mike ponders ways to stretch Keith and Caitlin's repair budget as the team work to fill the gaps left in their previous inspection report.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:20:00.000Z",
+      "stop": "2026-12-23T19:50:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Soggy Sorority",
+      "description": "Mike learns about sorority life while installing a flat roof and rooftop deck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:50:00.000Z",
+      "stop": "2026-12-23T20:19:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Botched Basement",
+      "description": "A basement tile system and electrical wiring need repairs after a leak.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:19:00.000Z",
+      "stop": "2026-12-23T20:48:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Attica! Attica!; Crappy Capping",
+      "description": "Attic repairs; repairing windows.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:48:00.000Z",
+      "stop": "2026-12-23T21:18:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Cold Comfort",
+      "description": "Repairs and insulation for a ceiling.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:18:00.000Z",
+      "stop": "2026-12-23T21:47:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Flimsy Floor",
+      "description": "Mike Holmes fixes a floor by securing floor joists and adding braces.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:47:00.000Z",
+      "stop": "2026-12-23T22:17:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Kitchen Catastrophe",
+      "description": "After gutting out a kitchen a contractor stalls for over two months.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:17:00.000Z",
+      "stop": "2026-12-23T22:46:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Window Pain",
+      "description": "Mike Holmes restructures a roof.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:46:00.000Z",
+      "stop": "2026-12-23T23:43:00.000Z",
+      "title": "Holmes for the Holidays",
+      "subtitle": null,
+      "description": "Mike turns a family's shell of a home into a Christmas miracle.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:43:00.000Z",
+      "stop": "2026-12-24T00:11:00.000Z",
+      "title": "Holmes on Homes",
+      "subtitle": "Sweet Home Abandoned",
+      "description": "With the house unfinished, a contractor flees with almost $200,000 of a couple's money, and they are now forced to live in a motor home on their front driveway.",
+      "category": null
+    }
+  ]
+}

@@ -1,0 +1,64 @@
+{
+  "slug": "us-bloomberg-originals-1080p",
+  "epgId": "BloombergOriginals.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T00:59:59.000Z",
+      "title": "Take the Lead",
+      "subtitle": "Episode 1",
+      "description": "The people and companies impacting your money.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T00:59:59.000Z",
+      "stop": "2026-12-23T12:59:59.000Z",
+      "title": "Bloomberg Originals",
+      "subtitle": "Episode 1",
+      "description": "Make sense of today’s biggest stories from the world’s largest newsroom. Watch live news and docu-series.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T12:59:59.000Z",
+      "stop": "2026-12-23T13:59:59.000Z",
+      "title": "Bloomberg Originals",
+      "subtitle": "Episode 1",
+      "description": "Make sense of today’s biggest stories from the world’s largest newsroom. Watch live news and docu-series.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T13:59:59.000Z",
+      "stop": "2026-12-23T16:59:59.000Z",
+      "title": "Take Charge",
+      "subtitle": "Episode 1",
+      "description": "The morning’s global headlines impacting your day.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T16:59:59.000Z",
+      "stop": "2026-12-23T20:59:59.000Z",
+      "title": "Take a Break",
+      "subtitle": "Episode 1",
+      "description": "Midday snapshot at the stories making news around the world.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T20:59:59.000Z",
+      "stop": "2026-12-23T21:29:59.000Z",
+      "title": "Quicktake Geo",
+      "subtitle": "Episode 1",
+      "description": "The most interesting story of the news cycle, through a global lens.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T21:29:59.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Take the Lead",
+      "subtitle": "Episode 1",
+      "description": "The people and companies impacting your money.",
+      "category": "News"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "slug": "us-stadium-1080p",
+  "epgId": "Stadium.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T22:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "BKFC 34",
+      "subtitle": "Episode 1",
+      "description": "Features Luis Palomino vs. Tom Shoaff for BKFC lightweight title, and David Mundell vs. Francesco Ricci for vacant BKFC middleweight title from Hollywood, Florida. From Dec. 3, 2022.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-22T22:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "BKFC 34",
+      "subtitle": "Episode 1",
+      "description": "Features Luis Palomino vs. Tom Shoaff for BKFC lightweight title, and David Mundell vs. Francesco Ricci for vacant BKFC middleweight title from Hollywood, Florida. From Dec. 3, 2022.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "BKFC 35",
+      "subtitle": "Episode 1",
+      "description": "Features Gorjan Slaveski vs. Yosdenis Cedeno, and Keith Richardson vs. Justin Scoggins in bare knuckle boxing action from Myrtle Beach, S.C. From Jan. 27, 2023.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "BKFC 18: Beltran vs. Shewmaker",
+      "subtitle": "Episode 1",
+      "description": "BKFC title bouts featuring Joey Beltran vs. Sam Shewmaker, Hector Lombard vs. Joe Riggs, Luis Palomino vs. Tyler Goodjohn, and Thiago Alves vs. Ulysses Diaz in bare knuckle boxing action from Miami, Florida. From June 26, 2021.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Bellator MMA",
+      "subtitle": "Episode 1",
+      "description": "Usman Nurmagomedov vs. Benson Henderson, lightweight world championship; Tofiq Musayev vs. Alexander Shabliy; Valentin Moldavsky vs. Linton Vassell. From March 10, 2023, at SAP Center in San Jose, Calif.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Bellator MMA",
+      "subtitle": "Episode 1",
+      "description": "From March 31, 2023, at Pechanga Resort & Casino in Temecula, Calif.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "United Fight Alliance",
+      "subtitle": "Episode 1",
+      "description": "United Fight Alliance showcases top-ranked and emerging fighters across combat sports, presenting action and footage from MMA, boxing, kickboxing, bare-knuckle boxing and Muay Thai.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "United Fight Alliance",
+      "subtitle": "Episode 1",
+      "description": "Letryle Pearson makes his pro debut, faces Louis Vasquez in the super-middleweight division.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "United Fight Alliance",
+      "subtitle": "Episode 1",
+      "description": "United Fight Alliance showcases top-ranked and emerging fighters across combat sports, presenting action and footage from MMA, boxing, kickboxing, bare-knuckle boxing and Muay Thai.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Bare Knuckle Boxing",
+      "subtitle": "Episode 1",
+      "description": "Replay from November 19, 2022, at Florida State Fairgrounds in Tampa, Fla.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "International Brawling Championship 1",
+      "subtitle": "Episode 1",
+      "description": "From Gold Coast, Queensland, Australia on Aug. 28, 2025.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "International Brawling Championship 3",
+      "subtitle": "Episode 1",
+      "description": "Fighters spar in a hybrid striking competition, combining the intensity of MMA with the precision of boxing.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-24T02:00:00.000Z",
+      "title": "BKFC 23",
+      "subtitle": "Episode 1",
+      "description": "From April 8, 2022.",
+      "category": "Sports"
+    }
+  ]
+}

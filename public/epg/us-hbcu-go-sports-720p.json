@@ -1,0 +1,136 @@
+{
+  "slug": "us-hbcu-go-sports-720p",
+  "epgId": "HBCUGOSports.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "SZNS",
+      "subtitle": null,
+      "description": "A dramedy following the lives of four young professionals Symone, Zoey, Noah and Shawn — navigating life, relationships, and the daily struggles of adulthood in their 20s in Atlanta.",
+      "category": null
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "SZNS",
+      "subtitle": null,
+      "description": "A dramedy following the lives of four young professionals Symone, Zoey, Noah and Shawn — navigating life, relationships, and the daily struggles of adulthood in their 20s in Atlanta.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Crowned",
+      "subtitle": "The Crowning",
+      "description": "CROWNED is an unscripted docuseries following seven Texas Southern University students competing for the titles of Mister and Miss TSU during the university's landmark 99th year on the Road to 100.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "HBCU First Look Film: Let's Talk!",
+      "subtitle": "Hidden Figures",
+      "description": null,
+      "category": "Entertainment"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "College Basketball",
+      "subtitle": "SWAC Tournament: Jackson State vs. Florida A&M",
+      "description": "Second Quarterfinal.",
+      "category": "Playoff sports"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "College Football",
+      "subtitle": "Florida Classic 2004",
+      "description": "Classic football games.",
+      "category": "Football"
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Accelerating Brilliance",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Polaris Conversations",
+      "subtitle": "Big Daddy Kane",
+      "description": null,
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Bowie State at Fayetteville State",
+      "description": "From Felton J. Capel Arena in Fayetteville, Ark.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Albany State at Fort Valley State",
+      "description": "Women's college basketball coverage.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Shaw at Johnson C. Smith",
+      "description": "Women's college basketball coverage.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Alabama A&M at Texas Southern",
+      "description": "From Health and Physical Education Arena in Houston, Tex.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Florida A&M at Bethune-Cookman",
+      "description": "From Moore Gymnasium in Daytona Beach, Fla.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Women's College Basketball",
+      "subtitle": "Bowie State at Fayetteville State",
+      "description": "From Felton J. Capel Arena in Fayetteville, Ark.",
+      "category": "Basketball"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "Coco & Breezy",
+      "subtitle": null,
+      "description": "Identical twin sisters Coco & Breezy discuss their rise to prominence in founding their sunglasses company and how they set their eyewear apart from other brands.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Portraits N Colors",
+      "subtitle": "Danielle Truitt",
+      "description": null,
+      "category": "Documentary"
+    }
+  ]
+}

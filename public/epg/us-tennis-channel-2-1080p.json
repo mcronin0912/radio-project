@@ -1,0 +1,112 @@
+{
+  "slug": "us-tennis-channel-2-1080p",
+  "epgId": "TennisChannel.us@Plus2",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "ATP Washington DC 2026",
+      "subtitle": "2026 ATP Washington DC",
+      "description": "Final Taylor Fritz (USA) vs. Raphael Jodar (ESP)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "ATP Washington DC 2026",
+      "subtitle": "2026 ATP Washington DC",
+      "description": "Final Taylor Fritz (USA) vs. Raphael Jodar (ESP)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "WTA Washington DC 2026",
+      "subtitle": "2026 WTA Washington DC",
+      "description": "Final Alexandra Eala (PHL) vs. Jessica Pegula (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "ATP Canada 2026",
+      "subtitle": "2026 ATP Canada",
+      "description": "Final Ben Shelton (USA) vs. Brandon Nakashima (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "ATP Washington DC 2026",
+      "subtitle": "2026 ATP Washington DC",
+      "description": "Final Taylor Fritz (USA) vs. Raphael Jodar (ESP)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "WTA Washington DC 2026",
+      "subtitle": "2026 WTA Washington DC",
+      "description": "Final Alexandra Eala (PHL) vs. Jessica Pegula (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Academy Life",
+      "subtitle": "IMG Academy",
+      "description": "A tour of the IMG Academy",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "ATP Washington DC 2026",
+      "subtitle": "2026 ATP Washington DC",
+      "description": "Final Taylor Fritz (USA) vs. Raphael Jodar (ESP)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "WTA Washington DC 2026",
+      "subtitle": "2026 WTA Washington DC",
+      "description": "Final Alexandra Eala (PHL) vs. Jessica Pegula (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "WTA Cincinnati 2026",
+      "subtitle": "2026 WTA Cincinnati",
+      "description": "Final Coco Gauff (USA) vs. Jessica Pegula (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "ATP Canada 2026",
+      "subtitle": "2026 ATP Canada",
+      "description": "Final Ben Shelton (USA) vs. Brandon Nakashima (USA)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "ATP Washington DC 2026",
+      "subtitle": "2026 ATP Washington DC",
+      "description": "Final Taylor Fritz (USA) vs. Raphael Jodar (ESP)",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "WTA Washington DC 2026",
+      "subtitle": "2026 WTA Washington DC",
+      "description": "Final Alexandra Eala (PHL) vs. Jessica Pegula (USA)",
+      "category": "Sports"
+    }
+  ]
+}

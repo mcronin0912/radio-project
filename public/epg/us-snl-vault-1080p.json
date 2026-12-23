@@ -1,0 +1,216 @@
+{
+  "slug": "us-snl-vault-1080p",
+  "epgId": "SNLVault.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:27:00.000Z",
+      "stop": "2026-12-23T01:20:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 14",
+      "description": "Sketches include \"Chad,\" \"Jingleheimer Junction,\" \"Bern Your Enthusiasm\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:20:00.000Z",
+      "stop": "2026-12-23T02:08:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 15",
+      "description": "Sketches include \"MacGruber,\" \"The Love-ahs,\" \"Spelling Bee\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:08:00.000Z",
+      "stop": "2026-12-23T03:02:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 16",
+      "description": "Sketches include \"Baby Toupee,\" \"Spartan Cheerleaders,\" \"Potato Chip,\" \"Surprise Home Makeover\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:02:00.000Z",
+      "stop": "2026-12-23T03:49:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 17",
+      "description": "Sketches include Leslie Jones on \"Weekend Update,\" \"Brian Fellow's Safari Planet\", \"Wells for Boys\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:49:00.000Z",
+      "stop": "2026-12-23T04:44:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 18",
+      "description": "\"SNL's\" funniest sketches, like Pete Davidson on Weekend Update, The Corporal, me-Harmony and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:44:00.000Z",
+      "stop": "2026-12-23T05:37:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 19",
+      "description": "\"SNL's\" funniest sketches, like Happy Fun Ball, Doctor's Orders, Casablanca and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:37:00.000Z",
+      "stop": "2026-12-23T06:32:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 20",
+      "description": "\"SNL's\" funniest sketches, like the SNL Digital Short: J*** in My Pants, Stefon on Weekend Update, Chia Head and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:32:00.000Z",
+      "stop": "2026-12-23T07:35:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Halloween Volume 1",
+      "description": "Funniest Halloween sketches, like A Girl's Halloween, Vincent Price's Halloween Special, The Clintons' Halloween Party and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:35:00.000Z",
+      "stop": "2026-12-23T08:25:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Halloween Volume 2",
+      "description": "Funniest Halloween sketches, like Trick or Treat with Jon Hamm, Kellywise, Graveyard Song and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:25:00.000Z",
+      "stop": "2026-12-23T09:21:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 21",
+      "description": "SNL's funniest sketches, including \"Brian Fellow's Safari Planet,\" \"Biden Victory Cold Open\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:21:00.000Z",
+      "stop": "2026-12-23T10:15:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 22",
+      "description": "SNL's funniest sketches, including \"Eddie Murphy Monologue,\" \"Tracy's Back,\" \"The U.E.S.\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:15:00.000Z",
+      "stop": "2026-12-23T11:11:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 23",
+      "description": "SNL's funniest sketches, including \"Getting Freaky With CeeLo,\" \"Pimp Chat: Pretty Tony\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:11:00.000Z",
+      "stop": "2026-12-23T12:04:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 24",
+      "description": "SNL's funniest sketches, including \"Bronx Beat,\" \"Raheem,\" \"Love and Leslie,\" \"Maurice\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:04:00.000Z",
+      "stop": "2026-12-23T12:58:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 25",
+      "description": "SNL's funniest sketches, including \"Good Times,\" \"Mister Robinson's Neighborhood: Ransom\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:58:00.000Z",
+      "stop": "2026-12-23T14:02:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 26",
+      "description": "SNL's funniest sketches, including \"Weekend Update: Leslie Jones,\" \"Can I Play That?\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:02:00.000Z",
+      "stop": "2026-12-23T14:52:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 27",
+      "description": "SNL's funniest sketches, including \"Chris Rock Monologue,\" \"Buckwheat Jeans,\" \"Uncle Ben\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:52:00.000Z",
+      "stop": "2026-12-23T15:46:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 28",
+      "description": "SNL's funniest sketches, including \"Weekend Update: Gumby Returns,\" \"Cha Cha Slide,\" \"Lunch Run\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T15:46:00.000Z",
+      "stop": "2026-12-23T16:33:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 29",
+      "description": "SNL's funniest sketches, including \"Thirsty Cops,\" \"Speaking Freely: James Brown\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:33:00.000Z",
+      "stop": "2026-12-23T17:28:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 30",
+      "description": "SNL's funniest sketches, including \"Them Trumps,\" \"I'm Chillin',\" \"Dionne Warwick Talk Show\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T17:28:00.000Z",
+      "stop": "2026-12-23T18:20:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 31",
+      "description": "SNL's funniest sketches, including \"Kevin Hart's Son,\" \"Chris Rock Open,\" \"The Ladies Man\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:20:00.000Z",
+      "stop": "2026-12-23T19:17:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 32",
+      "description": "SNL's funniest sketches, including \"The Jay Pharoah Show,\" \"Kimye Talk Show,\" \"Zoom Church\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:17:00.000Z",
+      "stop": "2026-12-23T20:20:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 33",
+      "description": "SNL's funniest sketches, including \"Vlog With Taraji P. Henson,\" \"Weekend Update: Tyler Perry\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T20:20:00.000Z",
+      "stop": "2026-12-23T21:19:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 34",
+      "description": "SNL's funniest sketches, including \"Principal Frey: Holiday Jam,\" \"Fresh Prince,\" \"Mr. H\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:19:00.000Z",
+      "stop": "2026-12-23T22:20:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 35",
+      "description": "SNL's funniest sketches, including \"How's He Doing With Chris Rock,\" \"Russell & Tate\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:20:00.000Z",
+      "stop": "2026-12-23T23:19:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 36",
+      "description": "SNL's funniest sketches, including \"Come Back, Barack,\" \"The Katt Williams Show,\" \"Dance Vlog\" and more.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:19:00.000Z",
+      "stop": "2026-12-24T00:16:00.000Z",
+      "title": "Saturday Night Live",
+      "subtitle": "SNL Vault: Volume 37",
+      "description": "SNL's funniest sketches, including \"Bill Swerski's Superfans,\" \"Romance Bookstore\" and more.",
+      "category": "Comedy"
+    }
+  ]
+}

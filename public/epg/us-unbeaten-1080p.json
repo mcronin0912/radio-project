@@ -1,0 +1,144 @@
+{
+  "slug": "us-unbeaten-1080p",
+  "epgId": "Unbeaten.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:02:00.000Z",
+      "title": "UIPM Modern Pentathlon",
+      "subtitle": "Junior World Champs - Women's SF A",
+      "description": "Junior women compete in semi final A at championships",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:02:00.000Z",
+      "title": "UIPM Modern Pentathlon",
+      "subtitle": "Junior World Champs - Women's SF A",
+      "description": "Junior women compete in semi final A at championships",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:02:00.000Z",
+      "stop": "2026-12-23T01:32:00.000Z",
+      "title": "World Downhill Skateboarding",
+      "subtitle": "R2 Ramsey, Isle of Man - Highlights",
+      "description": "Skateboarding highlights from Isle of Man",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:32:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Circa Survivor",
+      "subtitle": "The Pick That Destroyed Nearly Half the Contest",
+      "description": "One pick.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T04:20:00.000Z",
+      "title": "AMMA",
+      "subtitle": "San Antonio - September 13",
+      "description": "Medieval cage fighting championship with steel weapons and armor in San Antonio, TX",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:20:00.000Z",
+      "stop": "2026-12-23T06:07:00.000Z",
+      "title": "Intennse",
+      "subtitle": "East: Rise v Freeze",
+      "description": "Intense tennis action unfolds in Rise v Freeze",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:07:00.000Z",
+      "stop": "2026-12-23T06:38:00.000Z",
+      "title": "Nedbank Gravel Burn",
+      "subtitle": "Ned Bank Gravel 2026 - Stage 2 Highlights",
+      "description": "Nedbank Gravel Burn is a seven-day, 750km gravel stage race set entirely in South Africa’s Eastern Cape.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:38:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Reaction Sports",
+      "subtitle": "Nov 2026 Edition",
+      "description": "Reaction Sports 2026 – November",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T10:16:00.000Z",
+      "title": "Ultimate Frisbee",
+      "subtitle": "Final: Minnesota v Oakland",
+      "description": "Minnesota Wind Chill face Oakland Spiders for the 2026 UFA Championship in Madison, Wisconsin.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T10:16:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Spartan Sprint & 100m World Champs",
+      "subtitle": "Morzine - Highlights",
+      "description": "Spartan Ultra World Championship from Morzine France",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T14:05:37.000Z",
+      "title": "AA Baseball",
+      "subtitle": "Sioux Falls v Fargo-Moorhead",
+      "description": "Sioux Falls and Fargo-Moorhead clash in a hard-fought American Association baseball battle.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:05:37.000Z",
+      "stop": "2026-12-23T14:54:00.000Z",
+      "title": "Imola",
+      "subtitle": null,
+      "description": "Watch the full A2RL race as autonomous cars take on the legendary Imola circuit in Italy.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:54:00.000Z",
+      "stop": "2026-12-23T17:04:36.000Z",
+      "title": "STIHL Timbersports",
+      "subtitle": "US Champs - Men's Pro - Part 2",
+      "description": "US Mens Pro Championship from Milwaukee",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T17:04:36.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Tennis Premier League",
+      "subtitle": "G20 Gujarat v Mumbai",
+      "description": "Gujarat Panthers face Mumbai Royals in Game 20 of Season 8 of the Kia Tennis Premier League.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Australasian PGA Golf Series",
+      "subtitle": "Victoria C'ship - Final Day",
+      "description": "Final-round action from the 2026 Victoria PGA at Moonah Links.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:02:00.000Z",
+      "title": "Jet Ski World Series",
+      "subtitle": "R1 - Bulgaria",
+      "description": "The Jet Ski World Series opens its 2026 season with Round 1 in Bulgaria.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T23:02:00.000Z",
+      "stop": "2026-12-24T00:22:00.000Z",
+      "title": "STIHL Timbersports",
+      "subtitle": "British Women's Championship",
+      "description": "STIHL Timbersports showcases the 2026 British Women’s Championship in Malvern with axe athletes.",
+      "category": "Sports"
+    }
+  ]
+}

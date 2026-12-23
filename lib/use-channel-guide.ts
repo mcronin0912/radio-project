@@ -89,7 +89,8 @@ export function useChannelGuide(
   // One shared download for every row. Baked JSON is preferred while it
   // still covers "now"; otherwise the live programmes replace it.
   useEffect(() => {
-    if (!channelId) {
+    // USA guides are baked per channel. The live refresh feed is Australian.
+    if (!channelId || channelId.startsWith("us:")) {
       setLiveProgrammes(null);
       setLiveState("idle");
       return;

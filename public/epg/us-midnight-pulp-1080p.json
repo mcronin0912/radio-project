@@ -1,0 +1,120 @@
+{
+  "slug": "us-midnight-pulp-1080p",
+  "epgId": "MidnightPulp.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T22:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Hollywood Dreams & Nightmares: The Robert Englund Story",
+      "subtitle": null,
+      "description": "Classically trained actor Robert Englund becomes a horror icon with his portrayal of Freddy Krueger, the burned, razor-clawed boogeyman in the \"Nightmare on Elm Street\" franchise.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-22T22:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Hollywood Dreams & Nightmares: The Robert Englund Story",
+      "subtitle": null,
+      "description": "Classically trained actor Robert Englund becomes a horror icon with his portrayal of Freddy Krueger, the burned, razor-clawed boogeyman in the \"Nightmare on Elm Street\" franchise.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T03:14:00.000Z",
+      "title": "No Escape",
+      "subtitle": null,
+      "description": "The warden of a 2022 prison sends an ex-Marine (Ray Liotta) to a jungle island where inmates are left to die.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T03:14:00.000Z",
+      "stop": "2026-12-23T04:59:00.000Z",
+      "title": "Double Threat",
+      "subtitle": null,
+      "description": "After skimming money from the mob, a beautiful, well-trained fighter finds herself on the run with a kind, naive accountant whose life is about to get more thrilling than he ever could have imagined.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T04:59:00.000Z",
+      "stop": "2026-12-23T07:14:00.000Z",
+      "title": "No Escape",
+      "subtitle": null,
+      "description": "The warden of a 2022 prison sends an ex-Marine (Ray Liotta) to a jungle island where inmates are left to die.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T07:14:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Double Threat",
+      "subtitle": null,
+      "description": "After skimming money from the mob, a beautiful, well-trained fighter finds herself on the run with a kind, naive accountant whose life is about to get more thrilling than he ever could have imagined.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:54:00.000Z",
+      "title": "Dakota",
+      "subtitle": null,
+      "description": "A Dutch pilot risks everything to keep his plane in the air.",
+      "category": "Adventure"
+    },
+    {
+      "start": "2026-12-23T10:54:00.000Z",
+      "stop": "2026-12-23T12:45:00.000Z",
+      "title": "The Blood of Fu Manchu",
+      "subtitle": null,
+      "description": "Dr. Fu Manchu plots world conquest by placing a poisonous kiss of death on 10 selected world leaders.",
+      "category": "Adventure"
+    },
+    {
+      "start": "2026-12-23T12:45:00.000Z",
+      "stop": "2026-12-23T14:58:00.000Z",
+      "title": "High Forces",
+      "subtitle": null,
+      "description": "Gao Haojun, an international security expert, is hijacked by gunmen on the first flight of the A380 airliner, and his blind daughter is one of the undercover hostages, a fact that he doesn't know.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T14:58:00.000Z",
+      "stop": "2026-12-23T16:40:00.000Z",
+      "title": "The Bouncer",
+      "subtitle": null,
+      "description": "A bouncer agrees to help Interpol hunt down a crime boss so that he can regain custody of his daughter from social services.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T16:40:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Extraordinary Mission",
+      "subtitle": null,
+      "description": "Police officer Lin Kai receives an assignment to infiltrate a drug cartel called Twin Eagles. His operation starts to spiral out of control when he slowly but unwillingly becomes an addict while trying to gain the leader's trust.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T21:10:00.000Z",
+      "title": "Shock Wave",
+      "subtitle": null,
+      "description": "An explosive ordnance disposal officer has to bring a bomber to justice.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T21:10:00.000Z",
+      "stop": "2026-12-23T23:27:00.000Z",
+      "title": "Shock Wave 2",
+      "subtitle": null,
+      "description": "A bomb disposal officer becomes a suspect in a terrorist attack.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T23:27:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "Hakaider",
+      "subtitle": null,
+      "description": "After fighting with bikers in a utopian town of the future, an android regains his memory with the help of a rebel leader (Yuki Kishimoto).",
+      "category": "Science fiction"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "us-real-wild-1080p",
+  "epgId": "RealWild.uk@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:44:17.000Z",
+      "stop": "2026-12-23T01:39:30.000Z",
+      "title": "Wild Italy: Top Predators",
+      "subtitle": "The Predators of the River Tiber",
+      "description": "Two large water birds are experiencing an unstoppable demographic boom.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:39:30.000Z",
+      "stop": "2026-12-23T02:37:30.000Z",
+      "title": "Wild Italy: Top Predators",
+      "subtitle": "Mantis: The Queen of the Waterless River",
+      "description": "Praying mantis, born in the dry grasslands of Southern Italy.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T02:37:30.000Z",
+      "stop": "2026-12-23T03:32:37.000Z",
+      "title": "Wild Italy: Top Predators",
+      "subtitle": "Rome City Strikers",
+      "description": "Peregrine falcons and Herring gull have settled in the center of Rome, now nesting in large numbers.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T03:32:37.000Z",
+      "stop": "2026-12-23T04:33:00.000Z",
+      "title": "Wild Switzerland",
+      "subtitle": null,
+      "description": "Swiss Alps host ibex, deer and marmots as winter nears, rivers carve rock and wildlife prepares.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:33:00.000Z",
+      "stop": "2026-12-23T05:33:58.000Z",
+      "title": "Beak & Brain - Genius Birds From Down Under",
+      "subtitle": null,
+      "description": "These child prodigies of the animal kingdom have feathers and beaks - and very special skills!",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T05:33:58.000Z",
+      "stop": "2026-12-23T06:24:39.000Z",
+      "title": "Hunt for the Tasmanian Tiger",
+      "subtitle": "Episode 01",
+      "description": "Scientists search Tasmania's wild frontier for proof the Tasmanian tiger still survives.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T06:24:39.000Z",
+      "stop": "2026-12-23T07:15:16.000Z",
+      "title": "Hunt for the Tasmanian Tiger",
+      "subtitle": "Episode 02",
+      "description": "Scientists in Tasmania search rugged wilds for the possibly surviving thylacine.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T07:15:16.000Z",
+      "stop": "2026-12-23T08:16:11.000Z",
+      "title": "Wildest Places",
+      "subtitle": "Episode 09",
+      "description": "Australia's ancient land and harsh climate shaped unique life and landscapes.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T08:16:11.000Z",
+      "stop": "2026-12-23T09:17:10.000Z",
+      "title": "Wildest Places",
+      "subtitle": "Barrier Reefs",
+      "description": "A colossal reef system off Australia, visible from space and counted among natural wonders.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:17:10.000Z",
+      "stop": "2026-12-23T10:16:02.000Z",
+      "title": "Hidden Australia",
+      "subtitle": null,
+      "description": "Known for its sun kissed beaches, the 2500 miles between the coasts are made up of a patchwork of contrasting tropical rainforests snow-capped mountains dry woodlands giant wetlands tropical reefs and hostile desert.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T10:16:02.000Z",
+      "stop": "2026-12-23T11:15:00.000Z",
+      "title": "Hidden Russia",
+      "subtitle": null,
+      "description": "Russia spans diverse regions, from subtropics to Arctic, with lakes, volcanoes, and vast forests.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T11:15:00.000Z",
+      "stop": "2026-12-23T12:13:56.000Z",
+      "title": "Hidden Spain",
+      "subtitle": null,
+      "description": null,
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T12:13:56.000Z",
+      "stop": "2026-12-23T13:12:11.000Z",
+      "title": "Wild India",
+      "subtitle": "Episode 04",
+      "description": "Thar Desert wildlife and traditions thrive through crane migrations and strong human-nature bonds.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T13:12:11.000Z",
+      "stop": "2026-12-23T14:10:31.000Z",
+      "title": "Wild India",
+      "subtitle": "Episode 05",
+      "description": "Himalayas and geology shaped Ladakh, home to snow leopards and Buddhist heritage.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T14:10:31.000Z",
+      "stop": "2026-12-23T15:09:05.000Z",
+      "title": "Wild India",
+      "subtitle": "Episode 06",
+      "description": "Southern India's forests are home to the rare lion-tailed macaque and its unique habitat.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T15:09:05.000Z",
+      "stop": "2026-12-23T16:04:04.000Z",
+      "title": "Japan: The Sense Of Season",
+      "subtitle": "Fall and Winter",
+      "description": "Japan offers cherry blossoms, Okinawa beaches, Kyoto's autumn, and Hokkaido's powder snow.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:04:04.000Z",
+      "stop": "2026-12-23T16:59:31.000Z",
+      "title": "Japan: The Sense Of Season",
+      "subtitle": "Spring and Summer",
+      "description": "Japan offers cherry blossoms, Okinawa beaches, Kyoto's autumn, and Hokkaido's powder snow.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:59:31.000Z",
+      "stop": "2026-12-23T17:58:28.000Z",
+      "title": "Borneo, The Ancestral Forest",
+      "subtitle": null,
+      "description": "An expedition deep into the heart of Borneo's primary rainforest, traveling via rivers from the coast up into the mountainous regions.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T17:58:28.000Z",
+      "stop": "2026-12-23T18:59:31.000Z",
+      "title": "Monkey Revolution - Thailand's Diving Macaques",
+      "subtitle": null,
+      "description": "Tool-using macaques in the Andaman Sea overharvest molluscs, revealing rare behavior.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T18:59:31.000Z",
+      "stop": "2026-12-23T20:01:02.000Z",
+      "title": "World's Most Toxic Animals",
+      "subtitle": "Deserts & Oceans",
+      "description": "Australia's deadliest creatures include a venomous snake and the deadly, hidden stonefish.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T20:01:02.000Z",
+      "stop": "2026-12-23T21:02:28.000Z",
+      "title": "World's Most Toxic Animals",
+      "subtitle": "Forest & Grasslands",
+      "description": "A poisonous rainforest frog and Australia's highly venomous spider rank among deadly creatures.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T21:02:28.000Z",
+      "stop": "2026-12-23T22:03:56.000Z",
+      "title": "Wildest Places",
+      "subtitle": "The Bush",
+      "description": "Australia's fire-shaped ecosystems sustain unique marsupials like koalas and kangaroos.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T22:03:56.000Z",
+      "stop": "2026-12-23T23:05:38.000Z",
+      "title": "Wild Heart of Europe - The Return of the Ancient Forest",
+      "subtitle": null,
+      "description": "Bavarian Forest thrives naturally, where untouched forests support wildlife and inspire conservation.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T23:05:38.000Z",
+      "stop": "2026-12-24T00:07:27.000Z",
+      "title": "Wild Prague",
+      "subtitle": null,
+      "description": "Prague hides rich urban wildlife, where animals adapt and survive year-round near city landmarks.",
+      "category": "Explore"
+    }
+  ]
+}

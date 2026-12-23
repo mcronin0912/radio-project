@@ -1,0 +1,376 @@
+{
+  "slug": "us-the-design-network-1080p",
+  "epgId": "TheDesignNetwork.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "A Lifelong Collector's Beautifully Curated NYC Apartment",
+      "description": "Step into the Sutton Place sanctuary of Robert Rufino, the legendary design editor behind New York's most iconic window displays; after fifteen years, this residence stands as a masterfully curated world entirely his own.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "Urban Milan Style: Pink Bedroom + Blue Kitchen",
+      "description": "Step inside the beautiful Milanese home of interior designer and fashion icon, Enrica Stabile; reflecting the same impeccable eye found in her celebrated design store, Enrica's residence is a Mediterranean escape tucked in the heart of the city.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "Collected Chic: Genevieve Gorder's NYC Apartment",
+      "description": "Step into Manhattan's Chelsea neighborhood for a look inside designer Genevieve Gorder's home; in her most ambitious project yet, Genevieve combined two neighboring apartments into a singular, soul-filled home for herself and her daughter.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "London Living With a Fashion Icon",
+      "description": "Step inside the London home of fashion designer Wiggy Hindmarch, a sanctuary celebrated for its use of print, texture and color; every room acts as a playful narrative, blending the property's storied history with Wiggy's own expressive flair.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "DIY-Inspired Brooklyn Townhome",
+      "description": "Travel to the Brooklyn townhouse of hair & makeup artist and interior designer Kim White; using her signature flair and a penchant for high-end DIY, Kim has transformed her space into a masterclass in colorful, small-scale living.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "Rustic Meets Refined",
+      "description": "Courtney Cahoon calls Kylie for a DIY House Call to help transform her blank dining room into a warm Mediterranean-inspired gathering space; with lime-washed columns and timeless furniture, Kylie creates a homey, elevated room designed for hosting.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "This Girls' Room Feels Like a Fairytale",
+      "description": "Ashie wants a bedroom her daughters will never forget, and Kylie brings the magic to life; with patterned wallpaper, dreamy canopies and a custom closet makeover, the room transforms into a warm, playful space full of fairytale vibes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Norman Fenton: The Art of Latin Flavors",
+      "description": "Matthew travels to Chicago to meet Michelin-starred Chef Norman Fenton at Cariño; Chef Norman makes fresh dough for his signature Huitlacoche Ravioli; at the bar, Raymond crafts a custom Tejuino cocktail featuring Reserva De La Familia Tequila.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Fariyal Abdullahi: From Ethiopia to the Met Gala",
+      "description": "Matthew meets culinary powerhouse and Ethiopian-born Chef Fariyal Abdullahi for an exclusive tour of Hav & Mar, the sizzling seafood spot where she is the Executive Chef and gets a hands-on lesson in creating their signature dish, Doro Wat.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "Urban Milan Style: Pink Bedroom + Blue Kitchen",
+      "description": "Step inside the beautiful Milanese home of interior designer and fashion icon, Enrica Stabile; reflecting the same impeccable eye found in her celebrated design store, Enrica's residence is a Mediterranean escape tucked in the heart of the city.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "Collected Chic: Genevieve Gorder's NYC Apartment",
+      "description": "Step into Manhattan's Chelsea neighborhood for a look inside designer Genevieve Gorder's home; in her most ambitious project yet, Genevieve combined two neighboring apartments into a singular, soul-filled home for herself and her daughter.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "London Living With a Fashion Icon",
+      "description": "Step inside the London home of fashion designer Wiggy Hindmarch, a sanctuary celebrated for its use of print, texture and color; every room acts as a playful narrative, blending the property's storied history with Wiggy's own expressive flair.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "DIY-Inspired Brooklyn Townhome",
+      "description": "Travel to the Brooklyn townhouse of hair & makeup artist and interior designer Kim White; using her signature flair and a penchant for high-end DIY, Kim has transformed her space into a masterclass in colorful, small-scale living.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "Rustic Meets Refined",
+      "description": "Courtney Cahoon calls Kylie for a DIY House Call to help transform her blank dining room into a warm Mediterranean-inspired gathering space; with lime-washed columns and timeless furniture, Kylie creates a homey, elevated room designed for hosting.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "This Girls' Room Feels Like a Fairytale",
+      "description": "Ashie wants a bedroom her daughters will never forget, and Kylie brings the magic to life; with patterned wallpaper, dreamy canopies and a custom closet makeover, the room transforms into a warm, playful space full of fairytale vibes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Norman Fenton: The Art of Latin Flavors",
+      "description": "Matthew travels to Chicago to meet Michelin-starred Chef Norman Fenton at Cariño; Chef Norman makes fresh dough for his signature Huitlacoche Ravioli; at the bar, Raymond crafts a custom Tejuino cocktail featuring Reserva De La Familia Tequila.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Fariyal Abdullahi: From Ethiopia to the Met Gala",
+      "description": "Matthew meets culinary powerhouse and Ethiopian-born Chef Fariyal Abdullahi for an exclusive tour of Hav & Mar, the sizzling seafood spot where she is the Executive Chef and gets a hands-on lesson in creating their signature dish, Doro Wat.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "Desert Beginnings",
+      "description": "DIYer Rachel Metz heads to the desert to claim her first-ever solo home; Rachel tours her Joshua Tree ranch and begins transforming the fixer-upper into a dream homestead, starting with a custom bed frame built from wood stumps found on her new land.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "Concrete Chaos & Joshua Tree Charm",
+      "description": "Rachel tackles her first official guest bedroom makeover, where she finds her flow with a custom plant wall; when a layout snag changes her plans, she pivots to build an integrated headboard and a floating bed that lights up the desert night.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "Building Through Heartbreak and Healing",
+      "description": "Rachel installs a glass door that connects the guest suite to the ranch's vast views; when tragedy strikes with the loss of her beloved bulldog, Rachel creates a special outdoor tribute and pushes on to finish the guest bedroom.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "Living With Leo",
+      "description": "Rachel welcomes Leo the pig to the ranch, complete with a custom-built outdoor habitat; she is joined by her partner, Aaron, a fellow builder who helps her start to blend their lives and styles together with collaborative mini makeovers.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "A Ton of Potential",
+      "description": "Rachel and Aaron find their rhythm with a DIY custom hay feeder for their horse Mouse; they dive into a massive living room overhaul-tackling popcorn ceilings, painting, and creating a stunning, hand-laid fireplace.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Living to DIY With Rachel Metz",
+      "subtitle": "Anchored in Stone",
+      "description": "Rachel and Aaron face a design dilemma when their fireplace grout doesn't go as planned; after a celebratory sunset hike, they dive into personalizing the living room by building custom floating shelves and a record credenza.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "The Design Fix: Holiday",
+      "subtitle": "Festive Thresholds & Holiday Styling Secrets",
+      "description": "Designer Ashley Childers kicks off the festive season by transforming her front porch into a classic Christmas showpiece; step-by-step, Ashley reveals how to hang and layer lush garlands; she unpacks her top eight holiday styling secrets.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "The Design Fix: Holiday",
+      "subtitle": "Holiday Hosting Made Simple: Christmas Brunch & DIY Decor",
+      "description": "Designer Ashley Childers shares holiday entertaining ideas and DIYs; watch as she builds a snack bar and sets a cozy Christmas brunch table; learn how to prepare her signature mulled wine alongside budget-friendly holiday DIY projects.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "Home Made for the Holidays",
+      "subtitle": "Holiday Spice",
+      "description": "Brandie, Ryan and Shannon bring holiday spice to the Hwang-Jin family.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Home Made for the Holidays",
+      "subtitle": "Classic Christmas",
+      "description": "Brandie, Ryan and Shannon give the Johnston family a classic Christmas.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "Home Made for the Holidays",
+      "subtitle": "Peppermint Lane",
+      "description": "Brandie, Ryan and Shannon create a Peppermint Lane Christmas for the Wyatt family.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "The Cutest DIY Play Closet Ever",
+      "description": "Kylie tackles her own home and creates a whimsical movie room and play closet designed especially for her daughters; the once-cluttered space transforms into a magical room built for family movie nights, creativity and playtime adventures.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "Velvet, Vintage & Very Extra",
+      "description": "Kylie helps her friend Lucy transform her bedroom into a warm retreat filled with velvet textures and bold personality; from a custom DIY headboard to a dream closet makeover, the space becomes a stylish reflection of Lucy's creative life.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "A Lifelong Collector's Beautifully Curated NYC Apartment",
+      "description": "Step into the Sutton Place sanctuary of Robert Rufino, the legendary design editor behind New York's most iconic window displays; after fifteen years, this residence stands as a masterfully curated world entirely his own.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Homeworthy: The Collection",
+      "subtitle": "Urban Milan Style: Pink Bedroom + Blue Kitchen",
+      "description": "Step inside the beautiful Milanese home of interior designer and fashion icon, Enrica Stabile; reflecting the same impeccable eye found in her celebrated design store, Enrica's residence is a Mediterranean escape tucked in the heart of the city.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "Bright Moments",
+      "subtitle": "Fall Table Flavors: Pumpkin Loaf & Homemade Coffee Syrups",
+      "description": "Lauren shares her favorite fall treats. First, she bakes a pumpkin sourdough discard loaf with chocolate chips and cinnamon streusel; she shares her secrets for homemade caramel apples and builds an autumn coffee bar.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Tiny BNB",
+      "subtitle": "Hocking Hills Hideaways",
+      "description": "Levi heads to Ohio to explore two modern studio cabins; Star Meadow in Logan is a serene sanctuary designed for nature lovers; Levi visits The Everwoods Alpine, a romantic escape that mixes contemporary design with a deep forest feel.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Tiny BNB",
+      "subtitle": "Innovation and Inlets",
+      "description": "Levi explores the Sunshine State to find unique stays; he starts in Orlando at the Micro House, the state's first 3D-printed micro home; then, he heads to Key Largo to board Stay Ombi, a floating bungalow anchored in Buttonwood Sound.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Tiny BNB",
+      "subtitle": "Ridge-Top Rituals and Riverfront Rejuvenation",
+      "description": "In Rockbridge, Ohio, Levi tours The Pine at Dunlap Ridge which features a wall of windows that overlooks towering pines and farmland; then in Newry, Maine, Levi discovers The Cabin at Bear River, a luxurious escape inspired by Japandi design.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Burgers and Babka: Viral Sensations",
+      "description": "Matthew meets two culinary trailblazers; first, he visits Matthew McIvor, the genius behind Proudly Serving's legendary smashburger and then dives into the art of babka with the one and only King of Babka himself, Chef Shimi Aaron.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Fame to Table",
+      "subtitle": "Norman Fenton: The Art of Latin Flavors",
+      "description": "Matthew travels to Chicago to meet Michelin-starred Chef Norman Fenton at Cariño; Chef Norman makes fresh dough for his signature Huitlacoche Ravioli; at the bar, Raymond crafts a custom Tejuino cocktail featuring Reserva De La Familia Tequila.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "Date My House",
+      "subtitle": "Margot & Josh's Teal Transformation",
+      "description": "Margot and Josh spent years perfecting every room in the house but overlooked the bedroom they use daily; Drew steps in with some bedroom inspiration, transforming their space on a series of creative dates.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Date My House",
+      "subtitle": "Fran & Theresa's Family-Friendly Haven",
+      "description": "Fran and Theresa's brand-new home is bustling - especially with 13 grandkids; their mission is to create a safe, family-friendly haven; with a long list of upgrades and no idea where to start, they need a hand.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "Rustic Meets Refined",
+      "description": "Courtney Cahoon calls Kylie for a DIY House Call to help transform her blank dining room into a warm Mediterranean-inspired gathering space; with lime-washed columns and timeless furniture, Kylie creates a homey, elevated room designed for hosting.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "The Cutest DIY Play Closet Ever",
+      "description": "Kylie tackles her own home and creates a whimsical movie room and play closet designed especially for her daughters; the once-cluttered space transforms into a magical room built for family movie nights, creativity and playtime adventures.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "DIY House Call With Kylie Katich",
+      "subtitle": "This Girls' Room Feels Like a Fairytale",
+      "description": "Ashie wants a bedroom her daughters will never forget, and Kylie brings the magic to life; with patterned wallpaper, dreamy canopies and a custom closet makeover, the room transforms into a warm, playful space full of fairytale vibes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "First Home Holiday",
+      "subtitle": "Modern Classic Christmas & Merry Modern Farmhouse",
+      "description": "Cortney LaCorte brings stunning makeovers to couples sharing their first holiday in their new home.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "The Design Fix: Holiday",
+      "subtitle": "Festive Thresholds & Holiday Styling Secrets",
+      "description": "Designer Ashley Childers kicks off the festive season by transforming her front porch into a classic Christmas showpiece; step-by-step, Ashley reveals how to hang and layer lush garlands; she unpacks her top eight holiday styling secrets.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "The Design Fix: Holiday",
+      "subtitle": "Holiday Hosting Made Simple: Christmas Brunch & DIY Decor",
+      "description": "Designer Ashley Childers shares holiday entertaining ideas and DIYs; watch as she builds a snack bar and sets a cozy Christmas brunch table; learn how to prepare her signature mulled wine alongside budget-friendly holiday DIY projects.",
+      "category": null
+    }
+  ]
+}

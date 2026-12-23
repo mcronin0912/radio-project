@@ -1,0 +1,168 @@
+{
+  "slug": "us-nbc-news-now-1080p",
+  "epgId": "NBCNewsNOW.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Top Story With Tom Llamas",
+      "subtitle": null,
+      "description": "Reporting of breaking news and developing stories in real time.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Hallie Jackson NOW",
+      "subtitle": null,
+      "description": "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Top Story With Tom Llamas",
+      "subtitle": null,
+      "description": "Reporting of breaking news and developing stories in real time.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "NBC Nightly News With Tom Llamas",
+      "subtitle": null,
+      "description": "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Hallie Jackson NOW",
+      "subtitle": null,
+      "description": "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "NBC Nightly News With Tom Llamas",
+      "subtitle": null,
+      "description": "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Top Story With Tom Llamas",
+      "subtitle": null,
+      "description": "Reporting of breaking news and developing stories in real time.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "NBC Nightly News With Tom Llamas",
+      "subtitle": null,
+      "description": "Tom Llamas anchors the latest news, going beyond the headlines to see how lives are affected by the world around them.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Reckless",
+      "description": "A teenager is convicted of encouraging her boyfriend to kill himself; exclusive interviews with those on both sides of the case.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "A Gathering Storm",
+      "description": "As Hurricane Charley ravages a small town in Florida, a man trying to avoid his past hides out in a hotel room.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Early Today",
+      "subtitle": null,
+      "description": "Featuring general national and international news stories, financial and entertainment news, off-beat stories, national weather forecasts and sports highlights.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "NBC News NOW",
+      "subtitle": null,
+      "description": "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "NBC News NOW",
+      "subtitle": null,
+      "description": "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Current With Christine Romans",
+      "subtitle": null,
+      "description": "Christine gets you current - from breaking news, to the economy, to politics, to global events; real news, real context, right now.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "NBC News Daily With Vicky Nguyen",
+      "subtitle": null,
+      "description": "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "NBC News Daily With Vicky Nguyen",
+      "subtitle": null,
+      "description": "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "NBC News Daily With Kate Snow and Zinhle Essamuah",
+      "subtitle": null,
+      "description": "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "NBC News Daily With Kate Snow and Zinhle Essamuah",
+      "subtitle": null,
+      "description": "NBC News provides viewers with the latest national and international news; consumer, health and personal finance reporting; up-to-the-minute local news.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Meet the Press NOW",
+      "subtitle": null,
+      "description": "Looking at the key stories of the day with political newsmakers.",
+      "category": "Talk"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Hallie Jackson NOW",
+      "subtitle": null,
+      "description": "Reporting breaking news and developing stories in real time; covering the most important stories of the day and taking deep dives on issues.",
+      "category": "News"
+    }
+  ]
+}

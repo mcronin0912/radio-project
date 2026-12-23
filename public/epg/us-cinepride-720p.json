@@ -1,0 +1,16 @@
+{
+  "slug": "us-cinepride-720p",
+  "epgId": "CinePride.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "CINEPRIDE",
+      "subtitle": null,
+      "description": "Award winning LGBTQ cinema, from critically acclaimed dramas to underground cult hits.",
+      "category": "Food + Home + Culture"
+    }
+  ]
+}

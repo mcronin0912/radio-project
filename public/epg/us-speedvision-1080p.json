@@ -1,0 +1,408 @@
+{
+  "slug": "us-speedvision-1080p",
+  "epgId": "SPEEDVISION.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:08.000Z",
+      "stop": "2026-12-23T01:00:08.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 206",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:08.000Z",
+      "stop": "2026-12-23T01:30:08.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 207",
+      "description": "Promoters of the prestigious Amelia Island Concourse have called on Dale to develop a show and field bikes for an \"Orphan Bike\" show. They have defined orphan bike as extremely rare, non Harley or Indian machines.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:30:08.000Z",
+      "stop": "2026-12-23T02:00:08.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 208",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:08.000Z",
+      "stop": "2026-12-23T02:30:08.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 111",
+      "description": "Delaware's Loaded Gun takes on a Triton; Chicago's Ace Motorcycle & Scooter stick to tradition when it comes to their Norton; Big Sid showcases his life's work in building a Vincati, and the real life dangers of testing mix and match motorcycles.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:30:08.000Z",
+      "stop": "2026-12-23T03:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 112",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:10.000Z",
+      "stop": "2026-12-23T03:30:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 113",
+      "description": "Mid-Ohio plays host for a challenge that proves you can build a café bike for under a thousand dollars",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:30:10.000Z",
+      "stop": "2026-12-23T04:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 201",
+      "description": "Hot Rod builder Brian Fullers chops a 60's era Honda to create a one off café custom and British café king Dave Degens reveals his customizing secrets.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:10.000Z",
+      "stop": "2026-12-23T04:30:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 202",
+      "description": "Comedian Alonzo Bodden rides his Ducati superbike; Fullers Hot Rod Honda takes shape; the history of England's transport cafes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:10.000Z",
+      "stop": "2026-12-23T05:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 203",
+      "description": "The story of Britain's 59 Club; a 1960s Honda is rebuilt and track tested at Barber Motorsports Park.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:10.000Z",
+      "stop": "2026-12-23T05:30:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 101",
+      "description": "A California collector gambles on a big payday from his Crocker/Caddy combo.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:10.000Z",
+      "stop": "2026-12-23T06:00:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 102",
+      "description": "\"The Century Race\": Dale believes he found the bike that will help him beat a rival in an annual race of 100 year old motorcycles. But will it run?",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:10.000Z",
+      "stop": "2026-12-23T06:00:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 102",
+      "description": "\"The Century Race\": Dale believes he found the bike that will help him beat a rival in an annual race of 100 year old motorcycles. But will it run?",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:10.000Z",
+      "stop": "2026-12-23T06:30:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 103",
+      "description": "\"A Motorcycle Crime Story\": The horrific tale of a double murder over money and motorcycles.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:10.000Z",
+      "stop": "2026-12-23T07:00:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 104",
+      "description": "\"Yes, Dale there is a 100 Year Old Harley\": Dale hopes his labor of love becomes a prized possession when a six-figure Harley goes to auction.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:10.000Z",
+      "stop": "2026-12-23T07:30:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 105",
+      "description": "A thousand bulging barns of choppers, bobbers, and board trackers are emptied and on display in the Quad Cities.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:30:10.000Z",
+      "stop": "2026-12-23T08:00:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 106",
+      "description": "A vague tip leads Matt and Dale into a WWII era military warehouse and beyond.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:00:10.000Z",
+      "stop": "2026-12-23T08:30:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 107",
+      "description": "A cross-country race to lay claim to some of the world's most sought after works specials.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:30:10.000Z",
+      "stop": "2026-12-23T09:00:10.000Z",
+      "title": "What's in the Barn",
+      "subtitle": "What's in the Barn 108",
+      "description": "\"12hrs. & Running\": Dale turns a surprise 60th birthday party into a challenge to his guests to start 120 of the rarest motorcycles in the world.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:10.000Z",
+      "stop": "2026-12-23T09:30:10.000Z",
+      "title": "Rutter's Detailin Garage",
+      "subtitle": "Paint Scratch Repair",
+      "description": "Nick Rutter teaches how to repair common scratches in automotive paint",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:30:10.000Z",
+      "stop": "2026-12-23T10:00:10.000Z",
+      "title": "Rutter's Detailin Garage",
+      "subtitle": "Wheel & Tire Care",
+      "description": "Nick Rutter shows you how to properly care for your wheels and tires",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:10.000Z",
+      "stop": "2026-12-23T10:30:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Vintage CJ",
+      "description": "Bruno and Matt find a vintage CJ Jeep and see if they can transform it back to its former glory.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:10.000Z",
+      "stop": "2026-12-23T11:00:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Bruno Goes Racing",
+      "description": "Bruno goes racing in Charlotte, North Carolina. First, he finds out how a NASCAR team is run at Michael Waltrip Racing; then he checks out a NHRA test session at zMAX Dragway.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:10.000Z",
+      "stop": "2026-12-23T11:30:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Wired and Fired",
+      "description": "Every Project starts with a Cab and Chassis. On Truck U will show you what to look for when finding the right cab and get a small block engine wired and fired.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:10.000Z",
+      "stop": "2026-12-23T12:00:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Daily Driver",
+      "description": "Matt and Bruno completely overhaul the bed of a 1966 Chevy truck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:10.000Z",
+      "stop": "2026-12-23T12:00:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Daily Driver",
+      "description": "Matt and Bruno completely overhaul the bed of a 1966 Chevy truck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:10.000Z",
+      "stop": "2026-12-23T12:30:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Food Truck",
+      "description": "The world's largest food truck rally comes to Truck U. Matt and Bruno find a Food Truck that is need of some repair and in the process give the truck a whole new look.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:30:10.000Z",
+      "stop": "2026-12-23T13:00:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Fisherman's Fleet",
+      "description": "A local seafood distributor is ready to grow his business and Truck U is ready to help. Matt and Bruno find a truck, find a work bed and fill it up with seafood.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:10.000Z",
+      "stop": "2026-12-23T13:30:10.000Z",
+      "title": "Truck U",
+      "subtitle": "UTV Fun",
+      "description": "Can Am Commanders are perfect for work and play. On Truck U we do a little of both.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:30:10.000Z",
+      "stop": "2026-12-23T14:00:10.000Z",
+      "title": "Truck U",
+      "subtitle": "Signature Series Jeep",
+      "description": "When 4 Wheel Parts ask Truck U to build a signature series Jeep, we said yes. We'll add a long arm suspension kit with 37 inch tires and take the new JK off-road.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:10.000Z",
+      "stop": "2026-12-23T14:30:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 204",
+      "description": "Idaho's Union Motorcycles dissect an old BSA streetbike; the pompadour haircut's origins are explored and singer/songwriter Butch Walker goes vintage.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:30:10.000Z",
+      "stop": "2026-12-23T15:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 205",
+      "description": "An Idaho shop builds a BSA and Billy Joel opens his café collection to the world!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:10.000Z",
+      "stop": "2026-12-23T15:30:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 206",
+      "description": "A NY metals artist builds a bike for under a thousand bucks; Motocross legend Bob Hannah test's Union's BSA twin.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:30:10.000Z",
+      "stop": "2026-12-23T16:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 207",
+      "description": "A high-tech engineering firm switches from jets to motorbikes; the best place to buy parts and a Michigan team completes a surprise 1960s Honda.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:00:10.000Z",
+      "stop": "2026-12-23T16:30:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 208",
+      "description": "A junkyard chopper cradles a hidden gem; defense contractors tackle café racers; and a NY artist tries to exercise some two-stroke demons.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:30:10.000Z",
+      "stop": "2026-12-23T17:00:10.000Z",
+      "title": "Cafe Racer",
+      "subtitle": "Cafe Racer 209",
+      "description": "Santiago Choppers makes history with a Harley café and Speedway World Champion Billy Hamil puts a Joker to the test!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:10.000Z",
+      "stop": "2026-12-23T17:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Hollywood's Cars Come to Life at Picture Car Productions",
+      "description": "Covert cars that slipped into the U.S.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:30:10.000Z",
+      "stop": "2026-12-23T18:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Rickey Gadson Stares Down a Steep Learning Curve at Rd. Atl",
+      "description": "\"Go Fast Girl\" Katherne Legge's Model A Racer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:30:10.000Z",
+      "stop": "2026-12-23T18:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Rickey Gadson Stares Down a Steep Learning Curve at Rd. Atl",
+      "description": "\"Go Fast Girl\" Katherne Legge's Model A Racer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:10.000Z",
+      "stop": "2026-12-23T18:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "A Sneak Peak at a Premier, Private Collection",
+      "description": "Mecum Auction's push for a $15,000,000 sale.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:30:10.000Z",
+      "stop": "2026-12-23T19:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "The World's Largest Monthly Car Show Goes Up for Sale to the Highest Bidder",
+      "description": "Doubling down for cars and coffee.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:10.000Z",
+      "stop": "2026-12-23T19:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Landscaping a Home with a Nod to Automotive",
+      "description": "British Invasion through the decades.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:30:10.000Z",
+      "stop": "2026-12-23T20:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "The Fertile Car Grounds in the North Georgia Mountains",
+      "description": "Due diligence on custom builds and their quirky builders.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:10.000Z",
+      "stop": "2026-12-23T20:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Cars and Coffee Takes Center Stage on Amelia Island",
+      "description": "The Concourse d'lemons celebrates the oddball, mundane, & truly awful of the automotive world.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:30:10.000Z",
+      "stop": "2026-12-23T21:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Concourse d'lemons: One Man's Trash Is a Car Enthusiast's Treasure",
+      "description": "Rickey, Bryan and Adam explore all the cars that should never have been built at Concourse d'lemons.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:10.000Z",
+      "stop": "2026-12-23T21:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Super Cars at Course d'Elegance",
+      "description": "One of a kind cars at Amelia Island Caffeine & Octane.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:30:10.000Z",
+      "stop": "2026-12-23T22:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "A New Generation Takes over Amelia Island Caffeine & Octane",
+      "description": "Caffeine & Octane at Ameilia Island have everything from classic to extraterrestrial.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:10.000Z",
+      "stop": "2026-12-23T22:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Voices: Blackberry Smoke",
+      "description": "A new season kicks off with some big numbers: Featuring the world's fastest C8 Corvette, an overpowered Cortina Mark I, and a Buick Regal with over 1,700 horsepower",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:30:10.000Z",
+      "stop": "2026-12-23T23:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Voices: Bishop Rob Wright",
+      "description": "C & O: North America's most diverse car show: Featuring custom Bugs, John Kaase fire breathing '56 Fords, and Chevy Silverados touching 1000HP",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:10.000Z",
+      "stop": "2026-12-23T23:30:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Brumos Collection with Hurley",
+      "description": "C & O Jacksonville: Featuring Hurley Haywood's Brumos Porsches, a street legal Indy car, and a dynamic '60 Olds",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:30:10.000Z",
+      "stop": "2026-12-24T00:00:10.000Z",
+      "title": "Caffeine & Octane",
+      "subtitle": "Graffiti Artist KBMER",
+      "description": "Jacksonville's C & O's colorful and quirky car culture.",
+      "category": null
+    }
+  ]
+}

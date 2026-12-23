@@ -1,0 +1,872 @@
+{
+  "slug": "us-mr-bean-animated-1080p",
+  "epgId": "MrBeanAnimated.uk@English",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:34:45.000Z",
+      "stop": "2026-12-23T00:47:57.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T00:47:57.000Z",
+      "stop": "2026-12-23T01:00:58.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:00:58.000Z",
+      "stop": "2026-12-23T01:13:57.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:13:57.000Z",
+      "stop": "2026-12-23T01:27:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:27:10.000Z",
+      "stop": "2026-12-23T01:40:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:40:10.000Z",
+      "stop": "2026-12-23T01:53:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T01:53:10.000Z",
+      "stop": "2026-12-23T02:06:22.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:06:22.000Z",
+      "stop": "2026-12-23T02:19:22.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:19:22.000Z",
+      "stop": "2026-12-23T02:32:22.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:32:22.000Z",
+      "stop": "2026-12-23T02:45:34.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:45:34.000Z",
+      "stop": "2026-12-23T02:58:35.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:58:35.000Z",
+      "stop": "2026-12-23T03:11:34.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:11:34.000Z",
+      "stop": "2026-12-23T03:24:47.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:24:47.000Z",
+      "stop": "2026-12-23T03:37:47.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:37:47.000Z",
+      "stop": "2026-12-23T03:50:47.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T03:50:47.000Z",
+      "stop": "2026-12-23T04:03:59.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:03:59.000Z",
+      "stop": "2026-12-23T04:17:00.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:17:00.000Z",
+      "stop": "2026-12-23T04:29:59.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:29:59.000Z",
+      "stop": "2026-12-23T04:43:11.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:43:11.000Z",
+      "stop": "2026-12-23T04:56:12.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:56:12.000Z",
+      "stop": "2026-12-23T05:09:11.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:09:11.000Z",
+      "stop": "2026-12-23T05:22:24.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:22:24.000Z",
+      "stop": "2026-12-23T05:35:24.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:35:24.000Z",
+      "stop": "2026-12-23T05:48:24.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:48:24.000Z",
+      "stop": "2026-12-23T06:01:36.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:01:36.000Z",
+      "stop": "2026-12-23T06:14:37.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:14:37.000Z",
+      "stop": "2026-12-23T06:27:36.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:27:36.000Z",
+      "stop": "2026-12-23T06:40:49.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:40:49.000Z",
+      "stop": "2026-12-23T06:53:49.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:53:49.000Z",
+      "stop": "2026-12-23T07:06:49.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:06:49.000Z",
+      "stop": "2026-12-23T07:20:01.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:20:01.000Z",
+      "stop": "2026-12-23T07:33:01.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:33:01.000Z",
+      "stop": "2026-12-23T07:46:01.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:46:01.000Z",
+      "stop": "2026-12-23T07:59:13.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T07:59:13.000Z",
+      "stop": "2026-12-23T08:12:14.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:12:14.000Z",
+      "stop": "2026-12-23T08:25:13.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:25:13.000Z",
+      "stop": "2026-12-23T08:38:26.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:38:26.000Z",
+      "stop": "2026-12-23T08:51:26.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:51:26.000Z",
+      "stop": "2026-12-23T09:04:26.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:04:26.000Z",
+      "stop": "2026-12-23T09:17:38.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:17:38.000Z",
+      "stop": "2026-12-23T09:30:38.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:30:38.000Z",
+      "stop": "2026-12-23T09:43:38.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:43:38.000Z",
+      "stop": "2026-12-23T09:56:50.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:56:50.000Z",
+      "stop": "2026-12-23T10:09:51.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:09:51.000Z",
+      "stop": "2026-12-23T10:22:50.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:22:50.000Z",
+      "stop": "2026-12-23T10:36:03.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:36:03.000Z",
+      "stop": "2026-12-23T10:49:03.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:49:03.000Z",
+      "stop": "2026-12-23T11:02:03.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:02:03.000Z",
+      "stop": "2026-12-23T11:15:15.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:15:15.000Z",
+      "stop": "2026-12-23T11:28:16.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:28:16.000Z",
+      "stop": "2026-12-23T11:41:15.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:41:15.000Z",
+      "stop": "2026-12-23T11:54:27.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T11:54:27.000Z",
+      "stop": "2026-12-23T12:07:28.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:07:28.000Z",
+      "stop": "2026-12-23T12:20:27.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:20:27.000Z",
+      "stop": "2026-12-23T12:33:40.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:33:40.000Z",
+      "stop": "2026-12-23T12:46:40.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:46:40.000Z",
+      "stop": "2026-12-23T12:59:40.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:59:40.000Z",
+      "stop": "2026-12-23T13:12:52.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T13:12:52.000Z",
+      "stop": "2026-12-23T13:25:53.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T13:25:53.000Z",
+      "stop": "2026-12-23T13:38:52.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T13:38:52.000Z",
+      "stop": "2026-12-23T13:52:04.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T13:52:04.000Z",
+      "stop": "2026-12-23T14:05:05.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:05:05.000Z",
+      "stop": "2026-12-23T14:18:05.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:18:05.000Z",
+      "stop": "2026-12-23T14:31:17.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:31:17.000Z",
+      "stop": "2026-12-23T14:44:17.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:44:17.000Z",
+      "stop": "2026-12-23T14:57:17.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:57:17.000Z",
+      "stop": "2026-12-23T15:10:29.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T15:10:29.000Z",
+      "stop": "2026-12-23T15:23:30.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T15:23:30.000Z",
+      "stop": "2026-12-23T15:36:29.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T15:36:29.000Z",
+      "stop": "2026-12-23T15:49:42.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T15:49:42.000Z",
+      "stop": "2026-12-23T16:02:42.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:02:42.000Z",
+      "stop": "2026-12-23T16:15:42.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:15:42.000Z",
+      "stop": "2026-12-23T16:28:54.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:28:54.000Z",
+      "stop": "2026-12-23T16:41:54.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:41:54.000Z",
+      "stop": "2026-12-23T16:54:54.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:54:54.000Z",
+      "stop": "2026-12-23T17:08:06.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T17:08:06.000Z",
+      "stop": "2026-12-23T17:21:07.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T17:21:07.000Z",
+      "stop": "2026-12-23T17:34:06.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T17:34:06.000Z",
+      "stop": "2026-12-23T17:47:19.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T17:47:19.000Z",
+      "stop": "2026-12-23T18:00:19.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:00:19.000Z",
+      "stop": "2026-12-23T18:13:19.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:13:19.000Z",
+      "stop": "2026-12-23T18:26:31.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:26:31.000Z",
+      "stop": "2026-12-23T18:39:31.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:39:31.000Z",
+      "stop": "2026-12-23T18:52:31.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:52:31.000Z",
+      "stop": "2026-12-23T19:05:43.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:05:43.000Z",
+      "stop": "2026-12-23T19:18:44.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:18:44.000Z",
+      "stop": "2026-12-23T19:31:43.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:31:43.000Z",
+      "stop": "2026-12-23T19:44:56.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:44:56.000Z",
+      "stop": "2026-12-23T19:57:56.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T19:57:56.000Z",
+      "stop": "2026-12-23T20:10:56.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T20:10:56.000Z",
+      "stop": "2026-12-23T20:24:08.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T20:24:08.000Z",
+      "stop": "2026-12-23T20:37:09.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T20:37:09.000Z",
+      "stop": "2026-12-23T20:50:08.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T20:50:08.000Z",
+      "stop": "2026-12-23T21:03:20.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:03:20.000Z",
+      "stop": "2026-12-23T21:16:21.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:16:21.000Z",
+      "stop": "2026-12-23T21:29:20.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:29:20.000Z",
+      "stop": "2026-12-23T21:42:33.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:42:33.000Z",
+      "stop": "2026-12-23T21:55:33.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T21:55:33.000Z",
+      "stop": "2026-12-23T22:08:33.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:08:33.000Z",
+      "stop": "2026-12-23T22:21:45.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:21:45.000Z",
+      "stop": "2026-12-23T22:34:46.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:34:46.000Z",
+      "stop": "2026-12-23T22:47:45.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:47:45.000Z",
+      "stop": "2026-12-23T23:00:58.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:00:58.000Z",
+      "stop": "2026-12-23T23:13:58.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:13:58.000Z",
+      "stop": "2026-12-23T23:26:58.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:26:58.000Z",
+      "stop": "2026-12-23T23:40:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Young Bean",
+      "description": "Mr Bean takes a trip down Memory Lane.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:40:10.000Z",
+      "stop": "2026-12-23T23:53:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "Green Bean",
+      "description": "Mr. Bean's electricity is cut off so he decides to build a wind turbine.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:53:10.000Z",
+      "stop": "2026-12-24T00:06:10.000Z",
+      "title": "Mr Bean",
+      "subtitle": "The Big Freeze",
+      "description": "Mr. Bean wakes up on a freezing cold winter’s morning to discover that the boiler is broken.",
+      "category": "Comedy"
+    }
+  ]
+}

@@ -1,0 +1,144 @@
+{
+  "slug": "us-qvc2-720p",
+  "epgId": "QVC2.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Home Clearance",
+      "subtitle": null,
+      "description": "Quality home decor and accents at low prices.",
+      "category": null
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Home Clearance",
+      "subtitle": null,
+      "description": "Quality home decor and accents at low prices.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Susan Graver Style Clearance",
+      "subtitle": null,
+      "description": "Easy-to-wear designer fashions.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Me by Jennie Garth - Fashion",
+      "subtitle": null,
+      "description": "Capsule collections with an effortless yet chic California vibe, inspired by the colors and textures of the actress' favorite US locations.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Temp-tations Presentable Kitchen",
+      "subtitle": null,
+      "description": "Versatile ceramic ovenware, dinnerware and accessories.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Shopping",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Shopping",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Shopping",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Shopping",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Peace Love World Clearance - Fashion",
+      "subtitle": null,
+      "description": "Casual-cool fashion with inspirational messages at clearance prices.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Women with Control by Renee Greenstein",
+      "subtitle": null,
+      "description": "Fashionable Tops and Bottoms to Give Attitude and Confidence.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "LOGO by Lori Goldstein Clearance",
+      "subtitle": null,
+      "description": "Contemporary fashion and accessories from a leading stylist at low clearance prices.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Diamonique Italia Collection -- Jewelry",
+      "subtitle": null,
+      "description": "Distinctive jewelry made and designed in Italy and featuring the world's finest cubic zirconia.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Affinity Gems",
+      "subtitle": null,
+      "description": "Signature collection of precious, semiprecious, opaque and exotic gemstones, all set in precious metals.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Affinity Diamond Jewelry",
+      "subtitle": null,
+      "description": "Signature brand of quality, diamond jewelry.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Facets of Diamonique Jewelry",
+      "subtitle": null,
+      "description": "Simulated diamond and gemstone jewelry.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Paid Programming",
+      "subtitle": null,
+      "description": "Paid programming.",
+      "category": null
+    }
+  ]
+}

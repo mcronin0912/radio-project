@@ -1,0 +1,168 @@
+{
+  "slug": "us-pga-tour-1080p",
+  "epgId": "PGATour.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T03:20:00.000Z",
+      "title": "2026 Charles Schwab Cup Championship - Final Round",
+      "subtitle": "Episode 1",
+      "description": "Watch Stewart Cink and Zach Johnson, the top two in the standings, battle for the 2026 Charles Schwab Cup.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T03:20:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "2026 Korn Ferry Tour Championship - Final Round",
+      "subtitle": "Episode 1",
+      "description": "The final event of the season to determine the 20 players moving to the PGA Tour in 2027.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "PGA Tour Backspin",
+      "subtitle": "Episode 1",
+      "description": "Watch the latest highlights from the best players in the world from courses around the PGA Tour.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "PGA Tour Rewind",
+      "subtitle": "Wyndham Clark wins 2024 AT&T Pebble Beach Pro-Am",
+      "description": "Wyndham Clark gets his third career win at a weather-shortened 2024 AT&T Pebble Beach Pro-Am.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "PGA Tour Rewind",
+      "subtitle": "Russell Henley wins the 2026 Charles Schwab Challenge",
+      "description": "Russell Henley birdies his last four holes to win in a playoff at Colonial Country Club in Fort Worth, TX.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "PGA Tour Rewind",
+      "subtitle": "Scottie Scheffler wins the 2026 American Express",
+      "description": "Scottie Scheffler becomes the second fastest to register 20 TOUR wins in La Quinta, CA.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "J.J. Spaun wins the 2022 Valero Texas Open",
+      "subtitle": "Episode 1",
+      "description": "In 2022 Valero Texas Open, J.J. Spaun claims his first win on the PGA TOUR",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "PGA Tour Rewind",
+      "subtitle": "Billy Horschel wins Corales Puntacana",
+      "description": "Billy Horschel captures his eighth career victory after winning the 2024 Corales Puntacana Championship.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "2026 PGA Tour Year in Review",
+      "subtitle": "Episode 1",
+      "description": "The 2026 PGA Tour Year in Review looks back at the biggest moments and best stories on Tour in 2026.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "The Turn: 2026 Q-School",
+      "subtitle": "Episode 1",
+      "description": "Watch players battle the elements, multiple courses, and a field of 161 players for a 2027 PGA Tour card.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Golf Digest | Every Hole at the 2026 Majors",
+      "subtitle": "Episode 1",
+      "description": "Fly over the courses that hosted the 2026 major championships.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Fitz 26",
+      "subtitle": "Episode 1",
+      "description": "Matt's 3 PGA Tour wins and Alex's win on the DP World Tour created a life-changing year for the Fitzpatricks.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Tiger 2000",
+      "subtitle": "Episode 1",
+      "description": "TIGER 2000 presented by Genesis is an exclusive look at one of the most iconic seasons in golf.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "The Showdown at the Grant Thornton Invitational",
+      "subtitle": "Episode 1",
+      "description": "PGA Tour pro Jackson Koivun and LPGA Tour pro Kiara Romero are featured in this team competition.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "2026 PGA Tour Year in Review",
+      "subtitle": "Episode 1",
+      "description": "The 2026 PGA Tour Year in Review looks back at the biggest moments and best stories on Tour in 2026.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "2026 Presidents Cup Official Film",
+      "subtitle": "Episode 1",
+      "description": "Relive the drama of an unforgettable week in Chicago, Illinois, with the 2026 Presidents Cup Official Film.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "2026 FedExCup Playoffs Official Film",
+      "subtitle": "Episode 1",
+      "description": "Highlights from all the drama surrounding the final three events of the PGA Tour season",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Tiger 2000",
+      "subtitle": "Episode 1",
+      "description": "TIGER 2000 presented by Genesis is an exclusive look at one of the most iconic seasons in golf.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Fitz 26",
+      "subtitle": "Episode 1",
+      "description": "Matt's 3 PGA Tour wins and Alex's win on the DP World Tour created a life-changing year for the Fitzpatricks.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "PGA Tour Rewind",
+      "subtitle": "Episode 1",
+      "description": "Watch the latest PGA TOUR champion's incredible shotmaking and winning moments as he takes home the trophy.",
+      "category": "Sports"
+    }
+  ]
+}

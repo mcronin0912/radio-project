@@ -1,0 +1,128 @@
+{
+  "slug": "us-women-s-sports-network-1080p",
+  "epgId": "WomensSportsNetwork.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:20:05.000Z",
+      "stop": "2026-12-23T00:52:13.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Former NWSL goalkeeper turned social media star Brittany Isenhour talks pivoting from soccer pro to content creation!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T00:20:05.000Z",
+      "stop": "2026-12-23T00:52:13.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Former NWSL goalkeeper turned social media star Brittany Isenhour talks pivoting from soccer pro to content creation!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T00:52:13.000Z",
+      "stop": "2026-12-23T01:24:11.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Gotham FC forward Mak Witham joins the show to talk about her NWSL journey, turning pro at 14, and what it really means to carve your own path in the game",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T00:52:13.000Z",
+      "stop": "2026-12-23T01:24:11.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Gotham FC forward Mak Witham joins the show to talk about her NWSL journey, turning pro at 14, and what it really means to carve your own path in the game",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:24:11.000Z",
+      "stop": "2026-12-23T03:48:20.000Z",
+      "title": "2025 Red Bull Rampage",
+      "subtitle": "2025 Red Bull Rampage",
+      "description": "Short Description",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:24:11.000Z",
+      "stop": "2026-12-23T03:48:20.000Z",
+      "title": "2025 Red Bull Rampage",
+      "subtitle": "2025 Red Bull Rampage",
+      "description": "Short Description",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T03:48:20.000Z",
+      "stop": "2026-12-23T04:20:18.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Gotham FC forward Mak Witham joins the show to talk about her NWSL journey, turning pro at 14, and what it really means to carve your own path in the game",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T03:48:20.000Z",
+      "stop": "2026-12-23T04:20:18.000Z",
+      "title": "The SoccerGirl Podcast",
+      "subtitle": "The Soccer Girl Podcast",
+      "description": "Gotham FC forward Mak Witham joins the show to talk about her NWSL journey, turning pro at 14, and what it really means to carve your own path in the game",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:20:18.000Z",
+      "stop": "2026-12-23T05:19:21.000Z",
+      "title": "Grip It and Rip It",
+      "subtitle": "Grip It and Rip It with Brittany Lincicome: 2018 LPGA CME Group Tour",
+      "description": "Eight-time LPGA Tournament winner Brittany Lincicome discusses life on Tour, competition, and behind-the-scenes insight about competing in the 2018 CME Group Tour Championship.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:20:18.000Z",
+      "stop": "2026-12-23T05:19:21.000Z",
+      "title": "Grip It and Rip It",
+      "subtitle": "Grip It and Rip It with Brittany Lincicome: 2018 LPGA CME Group Tour",
+      "description": "Eight-time LPGA Tournament winner Brittany Lincicome discusses life on Tour, competition, and behind-the-scenes insight about competing in the 2018 CME Group Tour Championship.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T05:19:21.000Z",
+      "stop": "2026-12-23T08:19:15.000Z",
+      "title": "LOVB",
+      "subtitle": "League One Volleyball",
+      "description": "Weekend with LOVB - Madison v Atlanta",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T05:19:21.000Z",
+      "stop": "2026-12-23T08:19:15.000Z",
+      "title": "LOVB",
+      "subtitle": "League One Volleyball",
+      "description": "Weekend with LOVB - Madison v Atlanta",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T08:19:15.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "Women's Sports Network",
+      "subtitle": "Women's Sports Network",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T08:19:15.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "Women's Sports Network",
+      "subtitle": "Women's Sports Network",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "Women's Sports Network",
+      "subtitle": "Women's Sports Network",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

@@ -1,0 +1,232 @@
+{
+  "slug": "us-ryan-and-friends-1080p",
+  "epgId": "RyanandFriends.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| School's In Session!",
+      "description": "School's in session in Ryan's World, and Ryan can't wait! Tag along for wacky classroom challenges and games.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Toys and Colors",
+      "subtitle": "| Crafty Careers!",
+      "description": "Toys and Colors teaches kids life skills, letters, numbers, and more – all in a fun and family-friendly way!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Kids Diana Show",
+      "subtitle": "| Color Crew!",
+      "description": "Tune in for a holiday pretend play adventure with Diana, the Princess of Play, and her brother, Roma!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Roblox Escape!",
+      "description": "Ryan is back in Roblox with the Ryan's World crew, escaping submarines, bad guys and even the Wild West!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Family Gametime Fun!",
+      "description": "Fun runs in the family! Ryan and Mommy play classic kids' games, challenges, and make a little playtime magic.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Jason Vlogs",
+      "subtitle": "| Safety Fun For Kids!",
+      "description": "Pull on your knee pads! Jason and Alex learn the importance of safety, plus even more fun lessons for kids.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Playtime Fun!",
+      "description": "Ryan and his family step out into the world for the ultimate day of play, from arcades to indoor playgrounds!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Jason Vlogs",
+      "subtitle": "| Educational Exploits!",
+      "description": "Jason and Alex hit the road! The brothers visit a kids museum, the zoo, get their eyesight checked and more.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Box Fort Bonanza!",
+      "description": "Ryan shows off his box fort know-how with his DIY box fort vending machine, an arcade box fort maze and more!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| School Daze!",
+      "description": "Head to school with Ryan for a day of DIY crafts and pretend play! Plus, get ready with Gus the Gummy Gator.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Jason Vlogs",
+      "subtitle": "| Friendly Family Fun!",
+      "description": "Jason and his family learn to play together in this special that's full of family fun and games for kids!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Gaming Galore!",
+      "description": "Ryan and the Ryan's World crew play Giant Survival in Roblox, Snipperclips, and more!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Challenge Grab Bag!",
+      "description": "Ryan and the gang face off in I'll Buy What You Can Spell, Squishy Vs. Real, and a 24 Hour Challenge!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Jason Vlogs",
+      "subtitle": "| Yummy Healthy Habits!",
+      "description": "Jason and Alex wash their hands for supper, then dig in to some delicious lessons about healthy eating habits!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Ryan Gets School'd!",
+      "description": "Ryan packs his backpack and heads off to school for a day of classroom challenges with his friends and family!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "KidCity",
+      "subtitle": "| Daring DIYs!",
+      "description": "Play along with the KidCity family —Little Flash, Ava, DadCity, and MomCity— in all their kid-friendly games!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "Gus the Gummy Gator | Picnic Play!",
+      "description": "Gus the Gummy Gator and his Ryan's World friends go on learning adventures through the cartoon and IRL worlds!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Toys and Colors",
+      "subtitle": "| Cook & Learn!",
+      "description": "Toys and Colors teaches kids life skills, letters, numbers, and more – all in a fun and family-friendly way!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| School Daze!",
+      "description": "Head to school with Ryan for a day of DIY crafts and pretend play! Plus, get ready with Gus the Gummy Gator.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "Hudson's Playground",
+      "subtitle": "| Mud and Hay!",
+      "description": "Hudson's Playground follows Hudson and his sister Holly as they play, learn, and grow on their family farm!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Like Nastya",
+      "subtitle": "| Beach Toys",
+      "description": "Welcome to Nastya's universe, where Nastya and her parents play, learn, sing and share their life experiences.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Gaming Galore!",
+      "description": "Ryan and the Ryan's World crew play Giant Survival in Roblox, Snipperclips, and more!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Challenge Grab Bag!",
+      "description": "Ryan and the gang face off in I'll Buy What You Can Spell, Squishy Vs. Real, and a 24 Hour Challenge!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Jason Vlogs",
+      "subtitle": "| Friendly Family Fun!",
+      "description": "Jason and his family learn to play together in this special that's full of family fun and games for kids!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Ryan's World",
+      "subtitle": "| Ryan Gets School'd!",
+      "description": "Ryan packs his backpack and heads off to school for a day of classroom challenges with his friends and family!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "KidCity",
+      "subtitle": "| Daring DIYs!",
+      "description": "Play along with the KidCity family —Little Flash, Ava, DadCity, and MomCity— in all their kid-friendly games!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "Ryan's Mystery Playdate",
+      "subtitle": "Ryan's Kick-Flipping Playdate; Ryan's Experimental Playdate",
+      "description": "Ryan completes challenges to discover who his mystery playdate is.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "The Stella Show",
+      "subtitle": "| Dare or Dare!",
+      "description": "The Stella Show is a family vlog that follows the adventures of kid video star Stella and her brother Jameson!",
+      "category": "Kids + Family"
+    }
+  ]
+}

@@ -1,0 +1,376 @@
+{
+  "slug": "us-news12-new-york-1080p-1",
+  "epgId": "News12NewYork.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "7:30PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "8PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "8:30PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "9PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "9:30PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Haunted Tri-State visits Tarrytown House Estate, where eerie footsteps and restless spirits are said to remain. Explore chilling sites where ghost hunters reveal eerie legends and unexplained paranormal activity.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "A historic inn where a string of past tragedies can still be felt by those who dare to visit today.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Crime Files",
+      "subtitle": "Episode 1",
+      "description": "Stephanie Parze was the victim of domestic violence, her family now fights for legislation and awareness.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Crime Files",
+      "subtitle": "Episode 1",
+      "description": "Revealing details about one of the saddest crimes in music history, the murder of John Lennon.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "This former speakeasy during prohibition welcomed infamous gangsters. Do their spirits continue to congregate?",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Librarians believe strange occurrences in the book stacks and the offices could be messages from spirits past.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Kristie & Nine Lives Paranormal visit NJ's Rahway Cemetery to find answers to a 140-year-old murder mystery.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Step inside The Milleridge Inn to uncover the history & spirits said to linger in this Long Island landmark.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Kristie visits a Paranormal Museum to experience a collection of haunted objects like a spirited wedding dress.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Haunted Tri-State",
+      "subtitle": "Episode 1",
+      "description": "Kristie explores a century-old NJ theater where unexplained footsteps and mysterious presences are legendary.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "Uncover the history of NYC's garbage, and see how the city was shaped, literally and figuratively, by trash!",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "Lincoln Center is a cultural hub that transformed NYC, uniting top talents in music, opera, dance and theater.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "Revealed uncovers the history behind the places and things that make NY, NJ and CT what they're known for.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "Step inside Yankee Stadium and uncover the legends, lore and legacy behind the pinstripes.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "Discover the story of how an abandoned rail line became New York City's iconic park in the sky. Revealed uncovers the history behind the places and things that make NY, NJ and CT what they're known for.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Revealed",
+      "subtitle": "Episode 1",
+      "description": "From royalty to rock stars, go inside the legend of the Waldorf Astoria hotel.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "7AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Stay informed with the latest breaking news and headlines.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "7:30AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Stay informed with the latest breaking news and headlines.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "8AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "8:30AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "9AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut including regional weather and exclusive originals.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "9:30AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "10AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "10:30AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "11AM Morning Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Be Well",
+      "subtitle": "Episode 1",
+      "description": "Comedian Margaret Cho's telling us how she manifested her Broadway debut plus retro toys.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "12PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "12:30PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines and local stories from New York, New Jersey and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "1PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines and local stories from New York, New Jersey and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "1:30PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "2PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "2:30PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines and local stories from New York, New Jersey and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "3PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines and local stories from New York, New Jersey and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "3:30PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "4PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "4:30PM Afternoon Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "5PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "5:30PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "6PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "6:30PM Evening Headlines",
+      "subtitle": "Episode 1",
+      "description": "Breaking news, headlines, and local stories from New York, New Jersey, and Connecticut.",
+      "category": "News"
+    }
+  ]
+}

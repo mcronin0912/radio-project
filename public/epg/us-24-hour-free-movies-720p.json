@@ -1,0 +1,24 @@
+{
+  "slug": "us-24-hour-free-movies-720p",
+  "epgId": "24HourFreeMovies.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:21:19.000Z",
+      "stop": "2026-12-23T02:49:37.000Z",
+      "title": "Alongside Night",
+      "subtitle": null,
+      "description": "In a collapsing near-future U.S., brilliant high-school senior Elliot Vreeland's search for his famous missing economist father and family puts him between an out-of-control federal government and a revolutionary anarchist underground. Starring Kevin Sorbo, Christian Kramme and Reid Cox.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T02:49:37.000Z",
+      "stop": "2026-12-24T00:49:37.000Z",
+      "title": "24 Hour Free Movies",
+      "subtitle": null,
+      "description": "24 Hour Free Movies brings you a growing collection of popular movies and TV shows from around the world. Always Free & Always Fun",
+      "category": "Movies"
+    }
+  ]
+}

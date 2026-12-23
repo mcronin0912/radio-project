@@ -1,0 +1,16 @@
+{
+  "slug": "us-britbox-mysteries-1080p",
+  "epgId": "BritBoxMysteries.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "BritBox Mysteries",
+      "subtitle": "Episode 1",
+      "description": "Looking for the best in British mystery? Get a clue and join these iconic investigators on the beat as they pit their wits against injustice.",
+      "category": "Bingeworthy"
+    }
+  ]
+}

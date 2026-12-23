@@ -1,0 +1,16 @@
+{
+  "slug": "us-ninja-kidz-tv-1080p",
+  "epgId": "NinjaKidzTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:33:56.000Z",
+      "stop": "2026-12-24T00:33:56.000Z",
+      "title": "Ninja Kidz TV",
+      "subtitle": null,
+      "description": "Awesome family-friendly channel for all ages featuring action parodies, amazing adventures and lessons to master your skills!",
+      "category": "Kids + Family"
+    }
+  ]
+}

@@ -1,0 +1,200 @@
+{
+  "slug": "us-ion-plus-1080p",
+  "epgId": "627e347795b0f50af26d78f9",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Flesh and Blood",
+      "description": "Prentiss faces her past when the BAU is sent to investigate the murders of prominent businessmen, all of whom are missing their hearts; Prentiss plans a romantic first date with Mendoza, but the evening is cut short by an urgent call from Rossi.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Night Lights",
+      "description": "The BAU team heads to Portland, Ore., to investigate a chilling abduction that may be linked to a local couple who were killed in their home a week earlier.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Hamelin",
+      "description": "The BAU team flies to Iowa to investigate the disappearance of three 10-year-old children who appear to have been abducted from their homes, with surveillance video from a park as their only lead to finding the children's whereabouts.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Chameleon",
+      "description": "Rossi questions his actions in the aftermath of a struggle with a serial killer who appears to have outsmarted the BAU.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Sick and Evil",
+      "description": "The BAU investigates a string of murders taking place in supposedly haunted houses in Lewiston, Maine.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Truth or Dare",
+      "description": "Rossi prepares to marry Krystall; the team investigates a series of fatal shootings following car accidents.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Criminal Minds",
+      "subtitle": "Under the Skin",
+      "description": "The BAU team investigates an unsub with striking similarities to Rossi's latest obsession, \"The Chameleon.\"",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Smoke and Mirrors",
+      "description": "A magic act goes horribly wrong when an investment guru is killed; Becker scrutinizes Toby.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Game Over",
+      "description": "On the eve of his new video game release, Dev's former friend is murdered.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Man in the Mirror",
+      "description": "Toby faces a mentally unstable suspect in the murder investigation of a psychiatrist.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "White Whale",
+      "description": "A mayoral candidate is questioned for murder after Becker becomes interested in Toby's gift.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "The Fugitive",
+      "description": "The team must find a treasure in order to solve the murder of a man responsible for a coin heist.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Amuse Bouch",
+      "description": "The team investigates the murder of a cooking show contestant, poisoned on live television.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Family Secrets",
+      "description": "While investigating the murder of a billionaire playboy, Toby's curiosities about his family arise.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "Zero Recall",
+      "description": "After being drugged, Toby is implicated in an armed kidnapping.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "An Innocent Man",
+      "description": "Toby goes undercover when he believes an innocent man is taking the fall for a murder.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "In Our Midst",
+      "description": "Becker's involvement in a criminal conspiracy sparks an investigation by Toby, Michelle and Dev.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "The Listener",
+      "subtitle": "I'm an Adult Now",
+      "description": "Toby rescues a woman who has been in a car accident and uses his abilities to solve a kidnapping.",
+      "category": "Crime drama"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Mason + Cable + Choices",
+      "description": "A cunning new adversary's carefully crafted plans force Mac to make an impossible choice: save the life of a friend or save the lives of hundreds of innocents; Mac receives new information that will drive a wedge between him and his father.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Treason + Heartbreak + Gum",
+      "description": "Matty's ex-husband, Ethan, asks her for help when a criminal organization kidnaps his wife and daughter; Matty must decide if she's willing to commit treason to help Ethan; Riley joins Billy Colton and Mama Colton on a mission to Paris.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Fire + Ashes + Legacy = Phoenix",
+      "description": "Ex-MI6 agent Russ Taylor recruits former Phoenix Foundation members Mac, Riley, Bozer, Matty and Desi to hunt down a bioweapon that's planned to be used by a mysterious organization for a devastating attack on a major US city.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Red Cell + Quantum + Cold + Committed",
+      "description": "Gen. John Acosta recruits MacGyver to steal a highly classified project from a military lab to find flaws in its security.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Kid + Plane + Cable + Truck",
+      "description": "MacGyver and the team are on a plane that's in the air when the pilot has a heart attack.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "MacGyver",
+      "subtitle": "Windmill + Acetone + Celluloid + Firing Pin",
+      "description": "As MacGyver works quickly to rescue survivors from a collapsed building in Germany, he discovers a new safety threat -- an undetonated bomb from World War II is hidden beneath the rubble.",
+      "category": "Drama"
+    }
+  ]
+}

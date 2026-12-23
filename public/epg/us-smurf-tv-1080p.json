@@ -1,0 +1,608 @@
+{
+  "slug": "us-smurf-tv-1080p",
+  "epgId": "639b8d803f4612cc150a5721",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:44:48.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Gargamel's Quest",
+      "description": "The Village of the Smurfs is protected from intruders by a spell that makes it impossible for anyone to reach it if a Smurf does not lead them there. But this spell is going to lapse in a few hours and the evil wizard Gargamel is on the prowl.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:24:40.000Z",
+      "title": "The Smurfs",
+      "subtitle": "All Hallowseve",
+      "description": "While out on a mischief-making mission to destroy the Smurfs' Happy Halloween party, Gargamel and Hogatha catch Lazy who has been accidentally turned red by Mother Nature. Papa and the Smurfs help Lazy escape while Mother Nature has Father Time help turn Lazy's red into blue just in time for the Halloween party.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:24:40.000Z",
+      "stop": "2026-12-23T01:49:11.000Z",
+      "title": "The Smurfs",
+      "subtitle": "A Loss Of Smurfs",
+      "description": "When the emergency call rings, all the Smurfs in the Village drop what they are doing and run to hear the news. But when Vanity Smurf calls for an assembly so that the Smurfs can admire his new hat, it is too much. They send him on his way out of the village, and Vanity has the bad luck of meeting Lofty, the Elf, who suggests a horrible mud bath...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:49:11.000Z",
+      "stop": "2026-12-23T02:13:54.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Last Smurfberry",
+      "description": "Papa Smurf organizes a crew to sail to Smurfberry Island because Gargamel has killed all of the trees except one to trap the Smurfs. Gargamel follows them, but once more fails to catch them because the Witch of Smurfberry Island sends her nose-eating seagulls after them.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:13:54.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "A Little Smurf Confidence",
+      "description": "Papa Smurf gives Weakling a special cream to wear that will restore his strength. Shortly after, he is awarded for his daring deeds of strength and his confidence really soars when he realizes the cream is smurfberry jam.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T02:44:47.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Monster Smurfs",
+      "description": "This is spook-a-Smurf eve, and all the Smurfs get ready for the fancy dress party… But Brainy Smurf gets hold of Papa Smurf's Book of Magic, and all the Smurfs are changed into hideous but funny creatures. Yet danger lurks...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:44:47.000Z",
+      "stop": "2026-12-23T02:59:35.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The World According To Smurflings",
+      "description": "Mother Nature's not as she used to be, and now her back gives out on her. Who is going to carry on her chores while Grandpa Smurf is restoring her to health? She gives her magic wand to Nat, who is soon in touch with natural things. But there is trouble on the horizon, for the other Smurflings take it into their heads to help Nat.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:59:35.000Z",
+      "stop": "2026-12-23T03:14:49.000Z",
+      "title": "The Smurfs",
+      "subtitle": "All The News That's Fit To Smurf",
+      "description": "Curious Smurf has an idea: why not print a sheet with all the Village news? He's sure to interest all his readers of the Smurf Tattler. But things don't go exactly to plan when Papa finds super smurfberries.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T03:14:49.000Z",
+      "stop": "2026-12-23T03:29:47.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Hefty's Rival",
+      "description": "Oh, the sad plight of Hefty Smurf! He used to be the strongest and the best trained of all the Smurfs. But since Wild Smurf arrived in the Village, nobody pays attention to Hefty anymore. What can Papa Smurf do?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T03:29:47.000Z",
+      "stop": "2026-12-23T03:43:55.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Garagmel's Time Trip",
+      "description": "Gargamel steals Father Time's hourglass in an effort to travel into the past and destroy the Smurfs, whom he blames for his failure in life. His plans are thwarted when Bigmouth shows up and breaks the spell, which only lasts if Gargamel is not seen by anyone.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T03:43:55.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "A Bell For Azrael",
+      "description": "Gargamel puts a spell on a bell attached to Azrael's tail that will lead the cat to the Smurfs. Papa Smurf outwits him with a counter-spell that leads the wizard to Big Mouth instead of the tasty Smurfs.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:15:08.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Stop And Go Smurfs",
+      "description": "Posing for a sculpture, especially a huge composition like that of Painter Smurf, is very tiring work, and you can't help moving a little. Now Papa Smurf finds a way to keep the posers perfectly still. There are drawbacks though, as the Smurfs will soon realise...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:15:08.000Z",
+      "stop": "2026-12-23T04:40:15.000Z",
+      "title": "The Smurfs",
+      "subtitle": "My Smurfy Valentine",
+      "description": "Smurfette discovers the evil with Chlorhydris's wicked plan to cast \"a world without love\" spell at the magic wishing well. It's a race against time for the Smurfs and Cupid to save the day!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:40:15.000Z",
+      "stop": "2026-12-23T05:05:37.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Gargamel's Sweetheart",
+      "description": "It had to happen. All this living alone, all this madness about capturing the Smurfs finally take their toll. When the evil wizard meets the witch Evelyn, he is smitten with love. He'll do anything for her. Why, he's even going to hunt for Smurfs to give her as a present...?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:05:37.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Smurf A Mile In My Shoes",
+      "description": "The Smurfs band together to retrieve a sea-shell they need to release a hermit imp from the Sea Witch, as she cursed him with ugliness and a language very few understand. The Smurfs return with the sea-shell in time to break the curse and return the hermit to the handsome imp he once was.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T05:45:12.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Grandpa's Fountain Of Youth",
+      "description": "Grandpa has never acted his age, but here he is, younger than ever, after having been touched by the water of the Fountain of Youth. Sassette will have to watch the 1000-year-old kid...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:45:12.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Root Of Evil",
+      "description": "If there is one thing that the evil sorceress Chlorhydris cannot abide, it is other people's happiness. The spectacle of the Smurfs' gentle and song-filled life gets Chlorhydsis' hackles up. She must destroy that tinkling laughter, smother those happy repartees... She plants the root of evil in the forest and soon, no Smurf is on speaking terms with another. Baby Smurf is the only one untouched...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:14:48.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Sassette's Tooth",
+      "description": "Oh dear! Sassette has lost a tooth. Papa Smurf explains that if she puts her tooth under her pillow, the Mouse Fairy will bring her a present in the morning. But the next morning there is no present under the pillow. The Mouse Fairy has not been. She has been captured in one of Gargamel’s Smurf traps. And now the evil wizard is concocting a dreadful plan.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:14:48.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Smurflings' Unsmurfy Friend",
+      "description": "Riffle, the Smurflings' new sprite companion, enjoys playing mean tricks on everybody. But how will Gargamel react when he falls prey to Riffle's warped sense of humour? And won't the Smurflings suffer from this new twist?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T06:45:06.000Z",
+      "title": "The Smurfs",
+      "subtitle": "A Smurf On The Wild Side, Part II",
+      "description": "Disappointed by what they feel is the humdrum life in the Village, the Smurflings leave home and decide to go and live with Wild Smurf and Chitter. Meanwhile, Gargamel comes up with a horrible plan to destroy the Smurfs...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:45:06.000Z",
+      "stop": "2026-12-23T07:10:28.000Z",
+      "title": "The Smurfs",
+      "subtitle": "' Springtime",
+      "description": "The wicked wizard Gargamel asks the sorcerer Balthazar for a recipe to capture the Smurfs. It involves kidnapping Mother Nature to stop the arrival of Spring. Luckily, the Smurfs save the day.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T07:10:28.000Z",
+      "stop": "2026-12-23T07:35:08.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Painter's Egg-Celent Adventure",
+      "description": "It must be something she ate. The chicken that laid the painted eggs now lays plain white eggs. The scene is Old Russia, and the Tsar is going to be mad if the Smurfs don't find a solution.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T07:35:08.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Master Smurf",
+      "description": "There is an evil power in the Titan's crown that Miner Smurf finds underground. And Greedy Smurf is the Smurf to fall victim to it. Then Gargamel comes up with some new schemes to destroy the Smurfs, and everything gets hopelessly tangled.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:14:44.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Clumsy Luck",
+      "description": "The Smurfs learn about superstition when Clumsy breaks Vanity's mirror prior to a meteor shower. When a meteor falls on Clumsy's house, everyone attributes it to bad luck, but realize the foolishness of this philosophy when they see Clumsy was not in the house at the time.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:14:44.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "He Who Smurfs Last",
+      "description": "Jokey's practical jokes go too far when Chlorhydris is the victim of one. She gets her revenge on the Smurfs by creating a spell to steal their sense of humor. Grouchy, who had no sense of humor to begin with, breaks the spell by getting back the humor potion.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T08:44:51.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Foul Weather Smurf",
+      "description": "Handy invents a weather machine that will allow the Smurfs to control their environment at will. Unfortunately, they cannot agree on whether it should rain or be sunny so the machine overloads and explodes.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:44:51.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Forget-Me-Smurfs",
+      "description": "Little Sickly turns into a hero when he forgets his ailments and saves the rest of the Smurfs from the deadly forget-me flowers.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:24:38.000Z",
+      "title": "The Smurfs",
+      "subtitle": "' Time Capsule",
+      "description": "As the Smurfs busily build a time capsule for all of their talents, Papa Smurf frantically tries to unravel an ancient Druid riddle before disaster strikes the forest.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:24:38.000Z",
+      "stop": "2026-12-23T09:50:03.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Scarlet Croaker",
+      "description": "Greenpeedeepee Swamp is the only place you can find Swamp Root, the delicious and necessary ingredient of Greedy Smurf’s famed swamp root stew. Unfortunately, it is also one place where you can find those hideous Wartmongers. Even though Sassette and the Smurfs save a young Wartmonger’s life, they still end up being captured by the others. But the Scarlet Croaker will save them! Maybe.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:50:03.000Z",
+      "stop": "2026-12-23T10:14:36.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Lure Of The Orb",
+      "description": "Allura the Enchantress possesses a very special magic orb whose energy, as she says, can lift spirits and inspire the uninspired! All you have to do is hold the orb between your hands... It is true the orb bestows inspiration, up to a point. But its side effects can be very dangerous, as the Smurfs find out when they become addicted to it...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:14:36.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Locomotive Smurfs",
+      "description": "Handy Smurf has hit on a revolutionary new idea: a sort of smurfless carriage that moves on railroad tracks. He calls it a railsmurfer and it makes for less work in the Village... until Gargamel chances upon it.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T10:44:40.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Smurfing In Sign Language",
+      "description": "The Smurfs meet a woodland elf, who teaches them sign language after Gargamel inflicts a no-speaking potion on them.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:44:40.000Z",
+      "stop": "2026-12-23T10:59:27.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Greedy And The Porridge Pot",
+      "description": "The good fairy, Guinilda gives Greedy a magic porridge pot that Brainy causes to overflow into the village and forest. The good-hearted fairy hurries to the rescue and then asks for the pot back to give to an orphanage of hungry children.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:59:27.000Z",
+      "stop": "2026-12-23T11:14:35.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Smurflings' Unsmurfy Friend",
+      "description": "Riffle, the Smurflings' new sprite companion, enjoys playing mean tricks on everybody. But how will Gargamel react when he falls prey to Riffle's warped sense of humour? And won't the Smurflings suffer from this new twist?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:14:35.000Z",
+      "stop": "2026-12-23T11:29:48.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Most Unsmurfy Games",
+      "description": "To prove the worth of his Big Book of Wilderness Survival, Brainy takes the Smurflings to the swamp. Where, thanks to his expert advice, the tiny group gets totally lost, is then caught in quicklime and trapped by King Bullrush of the Wartmongers. Fortunately, Bullrush is in a playful mood and devises a Smurf hunt. Unfortunately, Brainy believes he is a born leader...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:29:48.000Z",
+      "stop": "2026-12-23T11:44:36.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Hogatha's Hearththrob",
+      "description": "Hogatha the witch promises Gargamel a magical whistle if he will introduce her to the warlock of her dreams. But they are both deceived by each other's trickery: Gargamel dresses up as the warlock, and Hogatha's magical whistle is only a birdcall.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:44:36.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Snappy's Puppet",
+      "description": "Snappy has a new trick: he frightens everybody, or tries to, with his hand-puppet dragon. But it gets, shall we say, out of hand when Papa Smurf's magic liquid falls on the puppet and it comes alive. Alive and kicking, what's more, endangering Snappy...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:14:51.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Magical Meanie",
+      "description": "The Smurfs find a \"meanie genie\" that refuses to grant them their wishes until they call out the magic word. Unfortunately, Gargamel does some research in his library and finds that \"pumpernickel pickles\" will send the genie on a magical errand to capture the Smurfs. After Gargamel uses up his three wishes, Papa Smurf sings out the same magic word and the genie has to grant his commands to free the Smurfs, toss Gargamel into the river and bottle himself up forever.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:14:51.000Z",
+      "stop": "2026-12-23T12:40:13.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Clockwork Smurfette",
+      "description": "Clockwork Smurf is feeling so lonely that, out of compassion, Handy Smurf builds a female companion for him. The trouble is, Clockwork Smurfette does not know she's supposed to have eyes only for her mechanical counterpart, or that she should avoid Gargamel....",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:40:13.000Z",
+      "stop": "2026-12-23T13:05:39.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Chlorhydris' Lost Love",
+      "description": "Smurf Friendship Day is that time in the year when, more than ever, the Smurfs show friendliness to one another. But won't Chlorhydris destroy those good feelings? And how can the Smurfs find a way to exchange Cupid's arrows for something nicer?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:05:39.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Golden Smurf Award",
+      "description": "Hogatha disguises herself as the Golden Smurf Award to catch the Smurfs in order to use them as the main ingredient in her beauty cream. Vanity convinces her to try his recipe and before long, the wicked sorceress is covered with mud and sent careening over the hills into Gargamel's house.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T13:44:48.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Traveller",
+      "description": "A dragon terrorizes the Village of the Smurfs. To put the dragon to rest, the Smurfs must find the noted Chinese traveler. Fortunately, Papa Smurf is able to understand the strange customs of the stranger, and even to speak a few words.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:44:48.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Crying Smurfs",
+      "description": "Everybody can make a mistake. Take Papa Smurf, for instance. His new perfume-enhancing spray makes a rose smell like a thousand roses...but due to a whole series of misadventures it also makes all the Smurfs cry, moved to tears by the slightest of pretexts. While they sob, bawl, wail moan and whimper, the evil wizard Gargamel does not stand still...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:14:43.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Calling Dr Smurf",
+      "description": "As his name implies, Dabbler Smurf is incapable of staying put in any one activity. He goes from one pursuit to another with the greatest of ease and never finishes what he's begun. But suddenly here he is smitten by the love of the medical profession. Dabbler wants to become a doctor and all of the Smurfs, with Papa Smurf in the lead, are going to help him to achieve his wish.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:14:43.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "And The Money Tree",
+      "description": "The wicked wizard Gargamel has come up with yet another diabolical plan with the help of his mother, who isn't much nicer than him. He wants to tempt the Smurfs with money of which they have no notion. Will Greedy take the bait?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T14:44:51.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Magic Egg",
+      "description": "Gargamel's magic egg ends up in the Smurf Village where the little blue people make one zany wish after another, causing total chaos. Papa Smurf has to outwit both Gargamel and Bigmouth before his magic potions undo the egg's damage and the smurfyness can return to normal.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:44:51.000Z",
+      "stop": "2026-12-23T15:09:31.000Z",
+      "title": "The Smurfs",
+      "subtitle": "All Hallowseve",
+      "description": "While out on a mischief-making mission to destroy the Smurfs' Happy Halloween party, Gargamel and Hogatha catch Lazy who has been accidentally turned red by Mother Nature. Papa and the Smurfs help Lazy escape while Mother Nature has Father Time help turn Lazy's red into blue just in time for the Halloween party.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:09:31.000Z",
+      "stop": "2026-12-23T15:34:05.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Master Smurf",
+      "description": "There is an evil power in the Titan's crown that Miner Smurf finds underground. And Greedy Smurf is the Smurf to fall victim to it. Then Gargamel comes up with some new schemes to destroy the Smurfs, and everything gets hopelessly tangled.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:34:05.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Little Orange Horse With Gold Shoes",
+      "description": "Sliding down a rainbow, a little winged horse loses a golden shoe. He meets the Smurfette and she helps him look for his lost horseshoe. They fall in love somehow, for who could be unmoved by the charm of a little orange horse... Or of a Smurfette?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:15:14.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Smurfing For Gold",
+      "description": "Gargamel the evil wizard is in trouble again. If he can't find an enormous amount of gold by sundown, all his possessions will be taken away from him. But the Smurfs are going to help their arch-enemy... Up to a point.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:15:14.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Jokey's Cloak",
+      "description": "What is in the box that's been found by Jokey Smurf? A cloak belonging to Wizlow the Magician gnome. And what sort of cloak? Jokey learns that it's a cloak of invisibility. Whoever wears it has a great opportunity of playing practical jokes... And guess what havoc an invisible Jokey is able to wreak on the Village. Yet if Wizlow parted with the cloak, there must be a reason...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T16:45:08.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Smurfy Verdict",
+      "description": "Here goes Brainy Smurf again. When Baby Smurf gets lost whilst in the charge of Clumsy, Brainy insists that a trial be organized. How can poor Clumsy defend himself? How can Brainy forget that he was the one in charge of Baby Smurf originally? How will it all end?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:45:08.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Trojan Smurf",
+      "description": "Gargamel, the evil wizard, has devised a new plan to capture the Smurfs: he builds a giant statue in the shape of Papa Smurf. Thus, he hopes, the Smurfs are going to drag the statue into their Village.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:24:49.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Golden Rhino",
+      "description": "While the Smurfs are in Africa they meet Prince Bakuri, who can change anything into gold with a magical statuette of a rhinoceros. But a greedy trader steals the amulet and Brainy...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:24:49.000Z",
+      "stop": "2026-12-23T17:49:32.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Last Smurfberry",
+      "description": "Papa Smurf organizes a crew to sail to Smurfberry Island because Gargamel has killed all of the trees except one to trap the Smurfs. Gargamel follows them, but once more fails to catch them because the Witch of Smurfberry Island sends her nose-eating seagulls after them.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:49:32.000Z",
+      "stop": "2026-12-23T18:14:15.000Z",
+      "title": "The Smurfs",
+      "subtitle": "All's Smurfy That Ends Smurfy",
+      "description": "Gargamel's theft of the Fairies' gold almost brings a state of war between the Fairies and the Smurfs.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:14:15.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Magic Stick",
+      "description": "With a borrowed recipe from Homnibus, Papa Smurf creates a magic stick that Clumsy takes and loses in the woods. Soon after, Bigmouth comes for a visit and before he eats all the smurfberries, Papa Smurf finds the magic stick and whisks the giant away.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T18:43:28.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Smurf Apprentice",
+      "description": "Clumsy, wanting to be popular, steals one of Gargamel's magic spells but it backfires and turns him into a dragon. It takes all of the little blue people and Papa Smurf to sneak back to the wizard's castle to find the antidote that turns Clumsy back to his normal smurfy self.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:43:28.000Z",
+      "stop": "2026-12-23T18:58:37.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Prince Smurf",
+      "description": "Hefty's bravery and generosity are rewarded when he saves Princess Gertha from disaster and her father, King of the Trokels, insists that he marry her and become Prince. But poor Hefty does not feel so eager to be a member of a royal family...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:58:37.000Z",
+      "stop": "2026-12-23T19:13:23.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Smurf On The Run",
+      "description": "Little things can sometimes bring about big effects. In trying to catch Sassette, Gargamel upsets the Balance of Truth, and from then on everybody in the world tells lies. Even Papa Smurf is changed into a pathological liar. What is more, the Spirit of the Scales chain Gargamel and Sassette to each other, and together they have to replace the Topaz of Truth....",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:13:23.000Z",
+      "stop": "2026-12-23T19:27:11.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Heavenly Smurfs",
+      "description": "Once again, Gargamel's infallible plan to catch the Smurfs has been foiled. But the Smurfs play a trick on him: disguised as tiny blue angels, they will teach him to mend his ways...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:27:11.000Z",
+      "stop": "2026-12-23T19:41:52.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Baby's New Toy",
+      "description": "Baby Smurf has lost all interest in toys. Even Jokey's surprises fail to amuse the tiny tyke. Grandpa Smurf suggests they go and pay a visit to the Toymaker, the one who makes toys for children all over the world. Or rather used to make: the Toymaker is tired of the lack of appreciation his toys receive from those who receive them.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:41:52.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Farmer's Genie",
+      "description": "As Farmer Smurf says, what's a gourd doing in the melon patch, when it should be by the rutabagas? But when Farmer Smurf pulls the gourd out of the ground he frees a genie, which calls him Master and insists on granting him wishes. The genie, called Gourdy, is going to be more of a hindrance than a help in his eagerness to please Farmer Smurf.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:14:48.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Secret Of The Village Well",
+      "description": "Why is Clumsy Smurf waiting day and night near the Village well? What is the wish that he wants to be kept secret? How is Gargamel going to be mixed up in this mysterious affair? Is Gargamel going to catch the Smurfs at last?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:14:48.000Z",
+      "stop": "2026-12-23T20:39:28.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Three Smurfketeers",
+      "description": "In another Smurf theatrical super-production based – very loosely – on Alexandre Dumas' characters, a masterpiece of the stage is created, with a few lines from Romeo and Juliet thrown in.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:39:28.000Z",
+      "stop": "2026-12-23T21:04:23.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Mummy Dearest",
+      "description": "In Egypt there is a cat pharaoh called Azrael and the name rings a bell with the Smurfs. As does the cruel taskmaster's name! Gargahotep wants to enslave the Smurfs to build a pyramid...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:04:23.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Every Picture Smurfs A Story",
+      "description": "The evil Maestro's magical paints have the power to transport his models onto canvas – forever! Papa Smurf directs Painter to switch his paints and before long, Maestro is enshrined in a picture next to his dream girl, Smurfette.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T21:45:06.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Cut-Up Smurfs",
+      "description": "There's nothing Sassette enjoys more than cutting up paper dolls. She does it with flair and gusto. But Papa Smurf's revitalisation formula somehow gets sprinkled on Sassette's parchment creations with unforeseen results...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:45:06.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "It Came From Outer Smurf",
+      "description": "Dreamy wants to encounter beings from outer space so much that no one believes him when he talks of having met one. Yet the arrival of this extraterrestrial is going to wreak havoc in the Smurf Village...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:14:43.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Smurf Box Derby",
+      "description": "Handy Smurf makes another invention: the Smurfmobile. Each Smurf has his – or her – customized vehicle and all, or almost all, the Smurfs enjoy a little spin... But then the evil wizard Gargamel gets hold of the idea and starts making trouble for the Smurfs...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:14:43.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Bignose Dilemma",
+      "description": "Vanity dislikes having the same blue nose as any other Smurf. What he needs is something special... Bignose, Bigmouth's fiancée, also wants to change her nose. And so, by the way, does Gargamel. Some nose exchanging takes place...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T22:44:46.000Z",
+      "title": "The Smurfs",
+      "subtitle": "The Chief Record Smurf",
+      "description": "Due to a wild experiment Clumsy is able to store endless knowledge into his memory. Gargamel captures him, trying to unlock Papa Smurf's invisibility formula, but at the last minute, Clumsy tricks him with the wrong ingredients.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:44:46.000Z",
+      "stop": "2026-12-23T23:09:27.000Z",
+      "title": "The Smurfs",
+      "subtitle": "A Mere Truffle",
+      "description": "The Smurfs love truffles but truffles belong to the Trolls and the Trolls live under Truffle Troll Mountain, where in the shadows of the lake lurks the Thing with No Name...",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:09:27.000Z",
+      "stop": "2026-12-23T23:33:59.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Never Smurf Off Till Tomorrow",
+      "description": "A fierce wind carries the Smurfs' windmill away, with several Smurfs inside. Is Lazy Smurf really at fault or is an injustice being committed? Are the captive Smurfs going to be saved from the volcano's crater? Is Brainy going to smurf up his mouth for a moment?",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:33:59.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "The Smurfs",
+      "subtitle": "Baby's First Christmas",
+      "description": "The wonderful joy of Christmas for Baby Smurf and everyone else is almost ruined by the evil Chlorhydris who puts a spell on Mr. Nicholas to stop him from spreading holiday cheer. Fortunately, Papa Smurf and his little blue creatures break the spell and Christmas spreads over the land once more.",
+      "category": "Kids + Family"
+    }
+  ]
+}

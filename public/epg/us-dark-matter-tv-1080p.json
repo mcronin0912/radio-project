@@ -1,0 +1,120 @@
+{
+  "slug": "us-dark-matter-tv-1080p",
+  "epgId": "DarkMatterTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:38:06.000Z",
+      "stop": "2026-12-23T00:54:23.000Z",
+      "title": "Exes",
+      "subtitle": null,
+      "description": "Exes",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-22T23:38:06.000Z",
+      "stop": "2026-12-23T00:54:23.000Z",
+      "title": "Exes",
+      "subtitle": null,
+      "description": "Exes",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T00:54:23.000Z",
+      "stop": "2026-12-23T02:58:39.000Z",
+      "title": "The Memory Keeper",
+      "subtitle": null,
+      "description": "In a dystopian future where all of humanity's memories have become government-regulated transactional products, mankind's crown-jewel memory is stolen - the answer to where we come from.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T02:58:39.000Z",
+      "stop": "2026-12-23T04:44:43.000Z",
+      "title": "Better Watch Out",
+      "subtitle": "Episode 1",
+      "description": "On a quiet suburban street, a babysitter must defend a twelve-year-old boy from intruders, only to discover it's far from a normal home invasion.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T04:44:43.000Z",
+      "stop": "2026-12-23T06:58:41.000Z",
+      "title": "Let The Right One In",
+      "subtitle": "Episode 1",
+      "description": "Oskar, an overlooked and bullied boy, finds love and revenge through Eli, a beautiful but peculiar girl.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T06:58:41.000Z",
+      "stop": "2026-12-23T08:53:30.000Z",
+      "title": "Kiss Of The Damned",
+      "subtitle": "Episode 1",
+      "description": "A blossoming romance between a vampire and a human is endangered by an unexpected visit.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T08:53:30.000Z",
+      "stop": "2026-12-23T11:07:51.000Z",
+      "title": "Marrowbone",
+      "subtitle": "Episode 1",
+      "description": "A ghostly presence and a lawyer come between four young siblings. They must stand together or be torn apart.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T11:07:51.000Z",
+      "stop": "2026-12-23T13:04:22.000Z",
+      "title": "Tales of Halloween",
+      "subtitle": "Episode 1",
+      "description": "Ten stories from horror's top directors. Ghosts, ghouls, monsters, and the devil delight in terrorizing unsuspecting residents of a suburban neighborhood on Halloween night.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T13:04:22.000Z",
+      "stop": "2026-12-23T14:58:53.000Z",
+      "title": "We Have Always Lived in the Castle",
+      "subtitle": "Episode 1",
+      "description": "Two sisters live in isolation with their deranged uncle following the deaths of the rest of their family. When a cousin comes to visit, family secrets and scandals unravel. Based on the beloved Shirley Jackson novel.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T14:58:53.000Z",
+      "stop": "2026-12-23T17:12:50.000Z",
+      "title": "We Need to Talk About Kevin",
+      "subtitle": "Episode 1",
+      "description": "Eva is mother to the evil Kevin. She contends with her clueless husband and her son's malevolent ways, in this chilling and unforgettable film.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T17:12:50.000Z",
+      "stop": "2026-12-23T19:33:32.000Z",
+      "title": "The Love Witch",
+      "subtitle": "Episode 1",
+      "description": "A modern-day witch uses spells and magic to get men to fall in love with her, in a tribute to 1960s Technicolor thrillers.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T19:33:32.000Z",
+      "stop": "2026-12-23T21:16:30.000Z",
+      "title": "Violet & Daisy",
+      "subtitle": "Episode 1",
+      "description": "Two teenage assassins accept what they think will be a quick-and-easy job, until an unexpected target throws them off their plan.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T21:16:30.000Z",
+      "stop": "2026-12-23T23:06:55.000Z",
+      "title": "The Lodgers",
+      "subtitle": "Episode 1",
+      "description": "A sinister presence haunts twins to endlessly repeat a long-held family curse as punishment for their ancestors’ sins. When a twin finds love, she rebels against the doctrine, urging the other to stop a horrid legacy.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T23:06:55.000Z",
+      "stop": "2026-12-24T01:15:20.000Z",
+      "title": "Freaks",
+      "subtitle": "Episode 1",
+      "description": "Kept locked inside the house by her father, 7-year-old Chloe lives in fear and fascination of the outside world, where Abnormals create a constant threat – or so she believes. When a mysterious stranger offers her a glimpse of what’s really happening outside, Chloe soon finds that while the truth isn’t so simple, the danger is very real.",
+      "category": "Adrenaline + Sci-Fi"
+    }
+  ]
+}

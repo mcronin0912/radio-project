@@ -24,6 +24,7 @@ export function ChannelDetailModal({
   const {
     media,
     isPlaying,
+    error: playerError,
     playChannel,
     registerVideoHost,
     setVideoModalOpen,
@@ -188,6 +189,11 @@ export function ChannelDetailModal({
                   <span className="h-1.5 w-1.5 animate-pulse rounded-full bg-pulse-green" />
                   <span>Live</span>
                 </div>
+              )}
+              {isCurrent && playerError && (
+                <p className="text-[13px] font-normal text-coral-red">
+                  This stream didn&apos;t load. Try another channel.
+                </p>
               )}
             </div>
           </div>

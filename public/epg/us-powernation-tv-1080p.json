@@ -1,0 +1,256 @@
+{
+  "slug": "us-powernation-tv-1080p",
+  "epgId": "PowerNationTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:26:00.000Z",
+      "stop": "2026-12-23T00:51:00.000Z",
+      "title": "Horsepower TV",
+      "subtitle": "Project: LX - Mustang Heads, Intake & Nitrous",
+      "description": "A `92 Mustang with trick flow aluminum heads.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T00:26:00.000Z",
+      "stop": "2026-12-23T00:51:00.000Z",
+      "title": "Horsepower TV",
+      "subtitle": "Project: LX - Mustang Heads, Intake & Nitrous",
+      "description": "A `92 Mustang with trick flow aluminum heads.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T00:51:00.000Z",
+      "stop": "2026-12-23T01:15:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Diesel Swap",
+      "description": "Converting a classic Chevy C10 into a street bruiser; swapping in a Duramax diesel with Allison 6 speed automatic.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T00:51:00.000Z",
+      "stop": "2026-12-23T01:15:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Diesel Swap",
+      "description": "Converting a classic Chevy C10 into a street bruiser; swapping in a Duramax diesel with Allison 6 speed automatic.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:15:00.000Z",
+      "stop": "2026-12-23T01:40:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Paint Repair",
+      "description": "De-laminated paint repair, a cowl hood, weld-in roll pan and new front end treatment for C-10 with Duramax diesel.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:15:00.000Z",
+      "stop": "2026-12-23T01:40:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Paint Repair",
+      "description": "De-laminated paint repair, a cowl hood, weld-in roll pan and new front end treatment for C-10 with Duramax diesel.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:40:00.000Z",
+      "stop": "2026-12-23T02:05:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Boxing the Frame",
+      "description": "How to box a Chevy 1500 frame for the extra power and torque of a modern Duramax diesel V8 engine.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:40:00.000Z",
+      "stop": "2026-12-23T02:05:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project NighTrain: Boxing the Frame",
+      "description": "How to box a Chevy 1500 frame for the extra power and torque of a modern Duramax diesel V8 engine.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:05:00.000Z",
+      "stop": "2026-12-23T02:31:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NightTrain: Suspension",
+      "description": "Team drops and levels Duramax diesel Chevy 1500 with 2/4 suspension kit and swaps out anemic factory 10 bolt rear.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:05:00.000Z",
+      "stop": "2026-12-23T02:31:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NightTrain: Suspension",
+      "description": "Team drops and levels Duramax diesel Chevy 1500 with 2/4 suspension kit and swaps out anemic factory 10 bolt rear.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:31:00.000Z",
+      "stop": "2026-12-23T02:55:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NighTrain: Fire Up",
+      "description": "Fabricating intercooler plumbing, custom fuel lines and custom exhaust to fire up the Duramax diesel.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:31:00.000Z",
+      "stop": "2026-12-23T02:55:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NighTrain: Fire Up",
+      "description": "Fabricating intercooler plumbing, custom fuel lines and custom exhaust to fire up the Duramax diesel.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:55:00.000Z",
+      "stop": "2026-12-23T03:20:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project Basket Case: Fire Up & Nightrain Plumbing",
+      "description": "Firing an EcoBoost in bare chassis; plumb a Duramax cooling system.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:55:00.000Z",
+      "stop": "2026-12-23T03:20:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "Project Basket Case: Fire Up & Nightrain Plumbing",
+      "description": "Firing an EcoBoost in bare chassis; plumb a Duramax cooling system.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:20:00.000Z",
+      "stop": "2026-12-23T03:47:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NighTrain Payoff & Budget Silverado",
+      "description": "Diesel NighTrain hits the strip for a payoff, and tune our Silverado Project White Noize.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:20:00.000Z",
+      "stop": "2026-12-23T03:47:00.000Z",
+      "title": "Truck Tech",
+      "subtitle": "NighTrain Payoff & Budget Silverado",
+      "description": "Diesel NighTrain hits the strip for a payoff, and tune our Silverado Project White Noize.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:47:00.000Z",
+      "stop": "2026-12-23T04:11:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Trucks!",
+      "description": "Featuring how-to projects, truck events and the enthusiast's lifestyle.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:47:00.000Z",
+      "stop": "2026-12-23T04:11:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Trucks!",
+      "description": "Featuring how-to projects, truck events and the enthusiast's lifestyle.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:11:00.000Z",
+      "stop": "2026-12-23T04:37:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Trucks!",
+      "description": "Featuring how-to projects, truck events and the enthusiast's lifestyle.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:11:00.000Z",
+      "stop": "2026-12-23T04:37:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Trucks!",
+      "description": "Featuring how-to projects, truck events and the enthusiast's lifestyle.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:37:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 5: Budget Stroker",
+      "description": "Project Cheep Cherokee returns to get more power.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:37:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 5: Budget Stroker",
+      "description": "Project Cheep Cherokee returns to get more power.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:23:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 6: Budget Stroker Reassembly",
+      "description": "Project Cheep Cherokee is back in the shop so we can do a budget bore and stroke on our four liter straight six for more power; we'll show you how to create more displacement and let it breathe better by port matching the intake and cylinder head.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:23:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 6: Budget Stroker Reassembly",
+      "description": "Project Cheep Cherokee is back in the shop so we can do a budget bore and stroke on our four liter straight six for more power; we'll show you how to create more displacement and let it breathe better by port matching the intake and cylinder head.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:23:00.000Z",
+      "stop": "2026-12-23T05:48:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 7: Short Arm to Long Arm Conversion",
+      "description": "Converting the suspension on Project: Cheep Cherokee.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:23:00.000Z",
+      "stop": "2026-12-23T05:48:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee Part 7: Short Arm to Long Arm Conversion",
+      "description": "Converting the suspension on Project: Cheep Cherokee.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:48:00.000Z",
+      "stop": "2026-12-23T06:14:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee: Final Payoff",
+      "description": "The Cheep Cherokee is tested at Kentucky's Black Mountain Off Road Park to see what it can do.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:48:00.000Z",
+      "stop": "2026-12-23T06:14:00.000Z",
+      "title": "Trucks!",
+      "subtitle": "Cheep Cherokee: Final Payoff",
+      "description": "The Cheep Cherokee is tested at Kentucky's Black Mountain Off Road Park to see what it can do.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T06:14:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "POWERNATION",
+      "subtitle": "POWERNATION",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T06:14:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "POWERNATION",
+      "subtitle": "POWERNATION",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "POWERNATION",
+      "subtitle": "POWERNATION",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

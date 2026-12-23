@@ -1,0 +1,72 @@
+{
+  "slug": "us-accuweather-now-1080p",
+  "epgId": "AccuWeatherNOW.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T21:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "AccuWeather Ahead",
+      "subtitle": null,
+      "description": "End your day with AccuWeather Ahead, giving you more in-depth expert interviews and deep analysis of the top weather news stories of the evening.",
+      "category": null
+    },
+    {
+      "start": "2026-12-22T21:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "AccuWeather Ahead",
+      "subtitle": null,
+      "description": "End your day with AccuWeather Ahead, giving you more in-depth expert interviews and deep analysis of the top weather news stories of the evening.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Ask the Experts",
+      "subtitle": null,
+      "description": "Goes beyond the forecast to give you the how and why about stuff you wanted to ask about weather, space and science.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "AccuWeather All Night",
+      "subtitle": null,
+      "description": "For the AccuWeather All Night owls and early morning risers, get the first look at what to expect for the day and the week ahead.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "AccuWeather Early",
+      "subtitle": null,
+      "description": "Kick-start your morning with AccuWeather Early forecast and coverage from our expert meteorologists.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Ask the Experts",
+      "subtitle": null,
+      "description": "Goes beyond the forecast to give you the how and why about stuff you wanted to ask about weather, space and science.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "AccuWeather Presents",
+      "subtitle": null,
+      "description": "Featuring the most interesting, intense and awe-inspiring weather, space and science videos and stories.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "AccuWeather Ahead",
+      "subtitle": null,
+      "description": "End your day with AccuWeather Ahead, giving you more in-depth expert interviews and deep analysis of the top weather news stories of the evening.",
+      "category": null
+    }
+  ]
+}

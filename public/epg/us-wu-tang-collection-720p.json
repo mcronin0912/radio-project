@@ -1,0 +1,136 @@
+{
+  "slug": "us-wu-tang-collection-720p",
+  "epgId": "WuTangCollection.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:46:36.000Z",
+      "stop": "2026-12-23T01:25:12.000Z",
+      "title": "Wu Tang Collection",
+      "subtitle": null,
+      "description": "The Wu Tang Collection is dedicated to sharing and preserving some of the most unique Martial Arts films in Asian cinema history.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T01:25:12.000Z",
+      "stop": "2026-12-23T03:19:21.000Z",
+      "title": "Horse Boxing Killer",
+      "subtitle": null,
+      "description": "A handsome fighter and a beautiful warrior combine forces to learn horse boxing from a master.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T03:19:21.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Rebel of Shaolin aka Shaolin Traitor",
+      "subtitle": null,
+      "description": "A framed student avenges slain monks and recovers a sacred jade scepter.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:52:40.000Z",
+      "title": "The Conspiracy of Thieves",
+      "subtitle": null,
+      "description": "The Department of State Security sends Capt. Chang to infiltrate a casino run by criminals.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T06:52:40.000Z",
+      "stop": "2026-12-23T08:53:59.000Z",
+      "title": "The Screaming Tiger",
+      "subtitle": null,
+      "description": "A Chinese soldier wanders around Japan searching for a murderer.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T08:53:59.000Z",
+      "stop": "2026-12-23T09:55:30.000Z",
+      "title": "52 Masters",
+      "subtitle": "52 Masters: BENNY \"THE JET\" URQUIDEZ (pt 2)",
+      "description": "Will continues his training with Benny \"The Jet\" Urquidez and sits down for an interview.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T09:55:30.000Z",
+      "stop": "2026-12-23T10:42:42.000Z",
+      "title": "52 Masters",
+      "subtitle": "52 Masters: BENNY \"THE JET\" URQUIDEZ (pt 1)",
+      "description": "Will meets one of his childhood heroes, kickboxing champion Benny the Jet Urquidez.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T10:42:42.000Z",
+      "stop": "2026-12-23T11:37:54.000Z",
+      "title": "Lethal Three - Sanbiki ga Kiru",
+      "subtitle": "Lethal Three - Sanbiki ga Kiru: Episode 17",
+      "description": "After dealing with a gang of local bullies, Sengoku is asked to help a desperate lady, whose husband tried to stop a corrupt mining operation.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T11:37:54.000Z",
+      "stop": "2026-12-23T13:31:10.000Z",
+      "title": "Swift Shaolin Boxer",
+      "subtitle": null,
+      "description": "A fierce female warrior vows to overthrow the bandits of the Black Wind Fortress.",
+      "category": "Fantasy"
+    },
+    {
+      "start": "2026-12-23T13:31:10.000Z",
+      "stop": "2026-12-23T15:17:20.000Z",
+      "title": "Wu Tang Collection",
+      "subtitle": null,
+      "description": "The Wu Tang Collection is dedicated to sharing and preserving some of the most unique Martial Arts films in Asian cinema history.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T15:17:20.000Z",
+      "stop": "2026-12-23T17:17:34.000Z",
+      "title": "Mysterious Footworks of Kung Fu",
+      "subtitle": null,
+      "description": "A young kung fu fanatic is taught by a beggar and a monk so he can restore the peace.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T17:17:34.000Z",
+      "stop": "2026-12-23T19:07:38.000Z",
+      "title": "Final Mission Final aka Who Knows About Me",
+      "subtitle": null,
+      "description": "Sung is determined to go straight rather than fall back into the clutches of leading gang boss Lo.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T19:07:38.000Z",
+      "stop": "2026-12-23T20:54:11.000Z",
+      "title": "The Ultimate Ninja",
+      "subtitle": null,
+      "description": "Two men set out to destroy an evil ninja clan.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T20:54:11.000Z",
+      "stop": "2026-12-23T21:49:24.000Z",
+      "title": "Lethal Three - Sanbiki ga Kiru",
+      "subtitle": "Lethal Three - Sanbiki ga Kiru: Episode 9",
+      "description": "Tako is robbed, Lord doesn't have enough money to pay for the hotel he is staying in, and Sengoku gets stuck assisting a cranky old man. Can the day get any worse?",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T21:49:24.000Z",
+      "stop": "2026-12-23T22:45:13.000Z",
+      "title": "Lone Wolf and Cub",
+      "subtitle": "Lone Wolf and Cub The Final: Episode 6",
+      "description": "Itto and Daigoro arrived in Hida Takayama. Hikosaka, the local magistrate in charge of the village of Tsukada in Takayama, has been taxing the peasants more than the annual tribute and using them as laborers for his own personal use, which has become a problem.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T22:45:13.000Z",
+      "stop": "2026-12-24T00:43:15.000Z",
+      "title": "Dynamo",
+      "subtitle": null,
+      "description": "A cabdriver who knows kung fu goes to work for a Hong Kong ad woman.",
+      "category": "Action"
+    }
+  ]
+}

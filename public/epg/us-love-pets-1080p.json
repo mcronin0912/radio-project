@@ -1,0 +1,320 @@
+{
+  "slug": "us-love-pets-1080p",
+  "epgId": "LovePets.ca@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:39:37.000Z",
+      "stop": "2026-12-23T01:05:55.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Venom Danger",
+      "description": "Chris delivers pups and aids a blind, angry cobra.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:05:55.000Z",
+      "stop": "2026-12-23T01:32:19.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Napoleon Bone-Apart",
+      "description": "Chris chases a pet pig needing sedation, and siblings fight over a guinea pig.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:32:19.000Z",
+      "stop": "2026-12-23T01:58:08.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Honey the Cat Chaser",
+      "description": "A dog takes her feline hatred too far, and a naughty cat is reluctantly adopted.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:58:08.000Z",
+      "stop": "2026-12-23T02:24:17.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Python Problem",
+      "description": "Chris takes on a bizarre python emergency, while a pug faces critical surgery.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T02:24:17.000Z",
+      "stop": "2026-12-23T02:50:25.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Hapless Hooligan",
+      "description": "Chris treats a cockatiel with Pilates, and a terrier’s game of chase goes wrong.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T02:50:25.000Z",
+      "stop": "2026-12-23T03:17:07.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "The New Hope",
+      "description": "Warm up to early arrivals at the clinic and study the plan to save a bald eagle.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T03:17:07.000Z",
+      "stop": "2026-12-23T03:43:21.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Chunk the Seal",
+      "description": "Get a hands-on lesson with vet students and check the windblown deer enclosure.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T03:43:21.000Z",
+      "stop": "2026-12-23T04:09:41.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Winter is for the Birds",
+      "description": "Witness a tragic seal rescue and watch new volunteers get to know a snowy owl.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:09:41.000Z",
+      "stop": "2026-12-23T04:34:25.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Come from Away",
+      "description": "Welcome a fulmar flown in from Ontario and check on the aviary’s star patients.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:34:25.000Z",
+      "stop": "2026-12-23T04:59:57.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Orphan Fox",
+      "description": "Find out the team’s plan for five forsaken foxes and spot a beaver’s hidey-hole.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:59:57.000Z",
+      "stop": "2026-12-23T05:25:10.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Baby boom is here",
+      "description": "Brace for a spring baby boom that arrives before barn construction is finished.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T05:25:10.000Z",
+      "stop": "2026-12-23T06:15:39.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 10",
+      "description": "Tim faces off against a stubborn Galapagos tortoise.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T06:15:39.000Z",
+      "stop": "2026-12-23T07:11:00.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 9",
+      "description": "Track a rescue cat’s radical surgery and meet a barber’s beloved pooch.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T07:11:00.000Z",
+      "stop": "2026-12-23T08:02:11.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 10",
+      "description": "Help out an ailing three-legged Lab and a hedgehog who needs to hit the gym.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T08:02:11.000Z",
+      "stop": "2026-12-23T08:55:37.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 11",
+      "description": "Tackle rural vet life with Dr. Scott, who wrestles a rowdy ram and saves a foal.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T08:55:37.000Z",
+      "stop": "2026-12-23T09:43:33.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 11",
+      "description": "Experience a series of scares that have Chris and the team on high alert.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:43:33.000Z",
+      "stop": "2026-12-23T10:31:18.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 12",
+      "description": "Travel to Queensland to treat a sick chick, and Tim tussles with a tiger snake.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T10:31:18.000Z",
+      "stop": "2026-12-23T11:19:41.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 13",
+      "description": "Meet Faith, the world’s only bipedal dog, and a Pomeranian with big problems.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T11:19:41.000Z",
+      "stop": "2026-12-23T12:08:30.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 14",
+      "description": "Tour a feline refuge and adoption centre, and catch up with a skateboarding dog.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T12:08:30.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 1",
+      "description": "Join Chris as he examines a sickly dolphin and a feisty Tasmanian devil.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:30.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Raccoon Wacky",
+      "description": "Celebrate a fawn’s progress, a goose’s recovery, and 60-plus raccoons in rehab.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T13:30:30.000Z",
+      "stop": "2026-12-23T14:01:00.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "The First Skunk",
+      "description": "See a stinky addition to the rehab, pigeon surgery, and a songbird release.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T14:01:00.000Z",
+      "stop": "2026-12-23T14:31:30.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Orphans no More",
+      "description": "Greet rehab visitors, swoop with starlings, and check on an injured beaver.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T14:31:30.000Z",
+      "stop": "2026-12-23T15:02:00.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Fox in the ER",
+      "description": "Observe a fox’s life-saving surgery, then head outside with the marine mammals.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T15:02:00.000Z",
+      "stop": "2026-12-23T15:33:30.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Doug to the Rescue",
+      "description": "Battle the sea’s fury with Hope’s camera operator to save a beached sunfish.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T15:33:30.000Z",
+      "stop": "2026-12-23T16:05:00.000Z",
+      "title": "Hope For Wildlife",
+      "subtitle": "Bob to the Rescue",
+      "description": "Lead a fawn home with the camera crew and marvel at an eagle’s amazing recovery.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:05:00.000Z",
+      "stop": "2026-12-23T16:30:59.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Poisoned Pet",
+      "description": "Stand by for a pet’s tough night in the ER and go on a penguin mercy mission.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:30:59.000Z",
+      "stop": "2026-12-23T17:27:03.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 15",
+      "description": "Investigate the case of Harry, a tabby cat that needs a sex-change operation.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T17:27:03.000Z",
+      "stop": "2026-12-23T18:21:12.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 16",
+      "description": "Do rounds at a zoo with a Bengal tiger and a donkey in need of risky procedures.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T18:21:12.000Z",
+      "stop": "2026-12-23T19:16:12.000Z",
+      "title": "Vet On The Hill",
+      "subtitle": "Episode 17",
+      "description": "Follow a cat with an eye condition and two canaries looking for a better life.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T19:16:12.000Z",
+      "stop": "2026-12-23T20:05:11.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 18",
+      "description": "Take a trip to Thailand, where homeless and abused animals need urgent care.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T20:05:11.000Z",
+      "stop": "2026-12-23T20:53:41.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Episode 19",
+      "description": "Help solve a medical mystery as a border collie puppy suffers baffling symptoms.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T20:53:41.000Z",
+      "stop": "2026-12-23T21:20:47.000Z",
+      "title": "The Wild Life of Tim Faulkner",
+      "subtitle": "Episode 13",
+      "description": "Visit an old pal at a wildlife park, then learn how to handle venomous snakes.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T21:20:47.000Z",
+      "stop": "2026-12-23T21:49:20.000Z",
+      "title": "The Wild Life of Tim Faulkner",
+      "subtitle": "Episode 14",
+      "description": "Tour the reptile-filled central Australian desert and witness dragon training.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T21:49:20.000Z",
+      "stop": "2026-12-23T22:16:08.000Z",
+      "title": "Bondi Vet",
+      "subtitle": "Scottie the Police Dog",
+      "description": "Examine a mauled terrier and head out with Chris to visit some wild old friends.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T22:16:08.000Z",
+      "stop": "2026-12-23T22:42:12.000Z",
+      "title": "Dr. Lisa to the Rescue",
+      "subtitle": "The Parry Family",
+      "description": "Learn why a mum’s health issues come first in the hunt for a kid-friendly pup.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T22:42:12.000Z",
+      "stop": "2026-12-23T23:08:46.000Z",
+      "title": "Dr. Lisa to the Rescue",
+      "subtitle": "The Borg Family",
+      "description": "Negotiate a backyard fix before a boy finds the fuzzy brother of his dreams.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T23:08:46.000Z",
+      "stop": "2026-12-23T23:35:20.000Z",
+      "title": "Dr. Lisa to the Rescue",
+      "subtitle": "The Jo's Family",
+      "description": "Tag along as a single mum looks for a reasonably sized dog who loves running.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T23:35:20.000Z",
+      "stop": "2026-12-24T00:01:19.000Z",
+      "title": "Dr. Lisa to the Rescue",
+      "subtitle": "The Formosa Family",
+      "description": "Bone up on dogproofing before an only child sets out to find her new bestie.",
+      "category": "Explore"
+    }
+  ]
+}

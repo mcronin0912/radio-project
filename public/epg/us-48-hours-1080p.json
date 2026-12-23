@@ -1,0 +1,144 @@
+{
+  "slug": "us-48-hours-1080p",
+  "epgId": "48Hours.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:59:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Mansion Above Dale Hollow Lake",
+      "description": "A man is murdered, and his wife is found dead, feeding the legend that their \"dream\" retirement home in Tennessee is cursed.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-22T23:59:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Mansion Above Dale Hollow Lake",
+      "description": "A man is murdered, and his wife is found dead, feeding the legend that their \"dream\" retirement home in Tennessee is cursed.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Rodney Alcala: The Killing Game",
+      "description": "Investigating the trail of death left behind by serial killer Rodney Alcala, who used his good looks and ability to blend in to target victims across the country.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Rodney Alcala: The Killing Game",
+      "description": "Investigating the trail of death left behind by serial killer Rodney Alcala, who used his good looks and ability to blend in to target victims across the country.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Mother I Wish I Knew",
+      "description": "The daughter of a woman murdered more than 30 years ago worries she will lose her father when a new investigation ties him to the case.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Mother I Wish I Knew",
+      "description": "The daughter of a woman murdered more than 30 years ago worries she will lose her father when a new investigation ties him to the case.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Jade Benning's Final Call",
+      "description": "A date night between Jade Benning, a Nashville chef, and Blaise Taylor, a former college football star, ends in a murder trial; at the center is a phone call Jade made as she was dying.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Jade Benning's Final Call",
+      "description": "A date night between Jade Benning, a Nashville chef, and Blaise Taylor, a former college football star, ends in a murder trial; at the center is a phone call Jade made as she was dying.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Eye Drop Homicide",
+      "description": "A woman becomes a suspect in her husband's death when an ingredient commonly found in eye drops shows up in his toxicology report.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "The Eye Drop Homicide",
+      "description": "A woman becomes a suspect in her husband's death when an ingredient commonly found in eye drops shows up in his toxicology report.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:59:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "FindJodi",
+      "description": "After more than two decades, investigators find new information in the disappearance of an Iowa television anchor.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:59:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "FindJodi",
+      "description": "After more than two decades, investigators find new information in the disappearance of an Iowa television anchor.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:59:00.000Z",
+      "stop": "2026-12-23T06:59:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Friends for Life",
+      "description": "When an unfaithful husband is murdered, suspicions arise whether his wife and her best friend know more than they let on.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T05:59:00.000Z",
+      "stop": "2026-12-23T06:59:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "Friends for Life",
+      "description": "When an unfaithful husband is murdered, suspicions arise whether his wife and her best friend know more than they let on.",
+      "category": "Reality"
+    },
+    {
+      "start": "2026-12-23T06:59:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "48 Hours",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T06:59:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "48 Hours",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "48 Hours",
+      "subtitle": "48 Hours",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

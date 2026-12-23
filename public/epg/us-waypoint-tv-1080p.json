@@ -1,0 +1,400 @@
+{
+  "slug": "us-waypoint-tv-1080p",
+  "epgId": "WaypointTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Destination Dive",
+      "subtitle": "Discover the Blue Waters of Marathon",
+      "description": "We help eliminate invasive lionfish and explore its stunning reefs and wrecks; artist Jul Jankowski transforms her underwater encounters into breathtaking works of art.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Dirt",
+      "subtitle": "Exploring Japanese Street Food and Local Surfing Spots; Dirt Japan: Kyushu",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Hard Truths Of Conservation",
+      "subtitle": "A European Tradition",
+      "description": "Steeped in history, Dan Cabela travels to Spain and France to learn more about chamois and how hunting helped to recover declining populations. He learns how local development, conservation and brown bear research are funded by regulated hunting.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "The Green Way Outdoors",
+      "subtitle": "Extreme Lake Sturgeon",
+      "description": "A hunting and fishing educational show in which specific species are tracked using specific tactics.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Destination Dive",
+      "subtitle": "Lower Key - Big Pine Key",
+      "description": "THIS WEEK WE ARE IN BEAUTIFUL BIG PINE KEY IN THE LOWER FLORIDA KEYS. BIG PINE KEY IS ONE OF THE MOST CHARMING AND UNIQUE SPOTS IN THE FLORIDA KEYS, AND IT'S GOT A VIBE THAT REALLY SETS IT APART FROM OTHER ISLANDS IN THE REGION.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Stomping Grounds",
+      "subtitle": "Fishing Florida's Backcountry Wilderness",
+      "description": "Host Ryan McVinney explores Florida flats fishing deep in the backcountry of Islamorada; featuring Captain Eric Lund, a Wall Street broker turned backcountry fishing guide; revealing the key design features of flats skiffs and how they are built.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Fox Hollow Outdoors",
+      "subtitle": "The Beginning",
+      "description": "Spending a full day on the water with his son, Larkin; teaching him, watching him learn and seeing the joy on his face; from chasing Bull Reds to sharing the places that shaped me growing up.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Goin' Coastal",
+      "subtitle": "The Family Catch",
+      "description": "A day of fishing doesn't go exactly as planned when the weather takes a turn, but Josh and his family make the most of it, finishing the day with fresh fish on the grill at a family cookout.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Dean Partridge's Canadian Whitetail",
+      "subtitle": "New Dirt",
+      "description": "Magnus Partridge coming off a HUGE velvet drop-tine monster heads back into the Saskatchewan Deer woods to try to line up on another Mature buck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "Flight Proven",
+      "description": "Highlighting the stories and people who have made the shooting sports and hunting lifestyle a part of their lives.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "The Colonel & the Olympian",
+      "description": "Highlighting the stories and people who have made the shooting sports and hunting lifestyle a part of their lives.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "Midwest Monarchs",
+      "description": "Highlighting the stories and people who have made the shooting sports and hunting lifestyle a part of their lives.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "Lovesick Longbeards",
+      "description": "Highlighting the stories and people who have made the shooting sports and hunting lifestyle a part of their lives.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Wilderness Chronicles",
+      "subtitle": "Wilderness Chronicles - The Legend Of Michigan Dogman",
+      "description": "There's something out there in the woods. People say it walks on two legs, has the body of a man and the head of a wolf. They call it... the Dogman. In this episode of Wilderness Chronicles, Kyle dives into one of the most talked-about cryptids.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T07:42:00.000Z",
+      "title": "Wilderness Chronicles",
+      "subtitle": "Wilderness Chronicles - Killer Croc's Warning The True Story Of Brett Mann",
+      "description": "In 2003, Brett Mann and two friends were stranded in the flooded wilds of northern Australia. When Brett swam for help, he was taken by a massive crocodile. But the true horror came next. For nearly 24 hours, the crocodile returned again.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:42:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Wilderness Chronicles",
+      "subtitle": "Wilderness Chronicles - Are Dinosaurs Still Alive In The African Congo?",
+      "description": "Could dinosaurs still walk the Earth? Deep in the Congo, legends say yes. In this episode of The Wilderness Chronicles, Kyle Green investigates the chilling reports of Mokele-mbembe, a dinosaur-like creature said.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:29:00.000Z",
+      "title": "The Green Way Outdoors",
+      "subtitle": "South Dakota Pheasant",
+      "description": "Kyle and Jeff hunt wild pheasants in South Dakota with their friends from BOSS.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:29:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "The Green Way Outdoors",
+      "subtitle": "Great Lakes Extreme Fishing",
+      "description": "Kyle explores the Great Lakes on his Sea-Doo in search of walleye and lake trout.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:29:00.000Z",
+      "title": "The Journey Within",
+      "subtitle": "The Journey Within - British Columbia Stone Sheep Hunt",
+      "description": "In this episode, follow along as Mark Peterson sets out on his second attempt in British Columbia for a Stone Sheep with his Gunwerks muzzleloader, after dealing with terrible weather and not many sheep encounters on his first hunt.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:29:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Mark Peterson's The Journey Within",
+      "subtitle": "South America Upland Slam-La Pampa",
+      "description": "On day three of Mark Peterson's South America Upland Slam, the team is snowed in while waiting for better weather in La Pampa. Once cleared to fly, they arrive and head straight to the field.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "The Journey Within",
+      "subtitle": "The Journey Within - Giant Kentucky Velvet Whitetails",
+      "description": "About 2–3 months ago Mark purchased a 300+ acre farm in Kentucky. After running trail cameras and putting food plots on the farm, Mark now has the chance to get in the stand on opening day of Kentucky's bow season.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "The Bearded Buck",
+      "subtitle": "The Bearded Buck - Full Farm Tour With Kip Adams",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "American Heroes Outdoors",
+      "subtitle": "Sturgeon Fishing on the Rainy River With Gary Guggenberger",
+      "description": "Traveling north to the Rainy River for sturgeon fishing with Vietnam veteran Gary Guggenberger, AHO ambassador Samantha Birrenkott and co-host Mike Worden; Gary checks off a bucket list item by catching a sturgeon, and he discusses being a veteran.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "American Heroes Outdoors",
+      "subtitle": "Williston Rural Fire Department Walleye Tournament",
+      "description": "The Williston Fire Department Fishing tournament on Lake Sakakawea; sharing stories of the nation's firefighters.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Operation Healing Heroes",
+      "subtitle": "Kristina Hoyer",
+      "description": "In a predominantly male profession, U.S. Navy veteran Kristina Hoyer recounts her incredible challenges while becoming a Navy rescue swimmer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Operation Healing Heroes",
+      "subtitle": "Danay & Lucas DePierre",
+      "description": "Watch as Danay and Lucas DePierre, an Army and Air Force husband and wife, recount how the military shaped them into the people and parents they are today.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:26:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "The WoodHaven Way - Iowa 6X6",
+      "description": "Late October is one of the best times of the season to make a move, and Owen Reigler with Midwest Whitetail did just that on a great Iowa buck he calls the 6x6. With an active scrape line, an untouched clover plot.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:26:00.000Z",
+      "stop": "2026-12-23T13:56:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "The WoodHaven Way - Missouri Rut Hunt",
+      "description": "November treated Michael Hunsucker of Heartland Bowhunter right in Missouri! After battling light and variable winds for several days, Mike finally got the steady northwest breeze he needed to slip into a transition area.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:56:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "The WoodHaven Way - South Dakota Public Land",
+      "description": "South Dakota public land produces an action-packed hunt as Greg from The Hunting Public hits the ground looking for a mature whitetail! With the rut heating up and bucks ready to fight, Greg gets aggressive with the grunt call.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T14:48:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "Ground Level In Iowa",
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:48:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "HEART ATTACK TURKEY HUNT",
+      "description": "Mark Scroggins and his family are in Oklahoma and spot a big gobbler from the road. They are pretty sure they can get in position to call him in, but they have to be quick without being seen. His step-daughter Destiny is behind the trigger.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "Reel Animals",
+      "subtitle": "Deckhand",
+      "description": "Mike fishes his home waters with special guest Leiza Fitzgerald from CCA Florida.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Reel Animals",
+      "subtitle": "Mike's Best",
+      "description": "Mike retells some of his favorite memories from the past several years of Reel Animals history.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "Goin' Coastal",
+      "subtitle": "Captain's Choice",
+      "description": "Capt. Josh heads offshore with Marcus Castro for a day of fishing, hoping to reel in the perfect catch for tonight's family dinner.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Goin' Coastal",
+      "subtitle": null,
+      "description": "Anglers showcase different fishing techniques, share valuable tips, and uncover hidden hotspots.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "Flats Class",
+      "subtitle": "No Water? No Problem",
+      "description": "Learning the fundamentals of flats fishing and the advanced tactics used by proven tournament anglers.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Flats Class",
+      "subtitle": "Palm Beach BBQ",
+      "description": "Low country barbecue and Redfish.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Flats Class",
+      "subtitle": "Low Country Beatdown (Part 1)",
+      "description": "Learning the fundamentals of flats fishing and the advanced tactics used by proven tournament anglers.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Flats Class",
+      "subtitle": "Low Country Beatdown (Part 2)",
+      "description": "Learning the fundamentals of flats fishing and the advanced tactics used by proven tournament anglers.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "Wildbound by Forloh",
+      "subtitle": "Wildbound -- UK Part 2",
+      "description": "Andy visits the land of Scotland; he is introduced to Scottish deer stalking, a type of hunting that is full of history and etiquette.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Wildbound by Forloh",
+      "subtitle": "New Zealand",
+      "description": "Andy and his son, Logan, visit the country of New Zealand; they explore vineyards, helicopter hunts and more.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "Winchester Life - More Than A Medal",
+      "description": "Winchester athletes Kim Rhode and Desiree Edmonds share what it takes to compete at the highest level of clay target shooting.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Winchester Life",
+      "subtitle": "Winchester Life - Missouri Deer Camp",
+      "description": "Winchester team members and employees meet up at the Keefer Brothers property in Missouri for a multi-day deer camp; along for the ride are outdoor editors Scott Ergas and Dave Hurteau.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "Blair Wiggins Outdoors",
+      "subtitle": "Catching Convicts",
+      "description": "Tournament angler Blair Wiggins of \"Addictive Fishing\" continues his fishing adventures but also shares his love of everything outdoors, including hunting, cooking, beekeeping and more.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Blair Wiggins Outdoors",
+      "subtitle": "Father's Day Bucket List",
+      "description": "Tournament angler Blair Wiggins of \"Addictive Fishing\" continues his fishing adventures but also shares his love of everything outdoors, including hunting, cooking, beekeeping and more.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "The WoodHaven Way",
+      "subtitle": "Colorado Giant",
+      "description": "The WoodHaven Way - Colorado Giant.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Wildbound by Forloh",
+      "subtitle": "Wildbound - Alabama",
+      "description": "Andy goes back to his home farm in Alabama for deer and quail hunting; he makes dishes with his former \"Master Chef\" contestant, Alex.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "200",
+      "subtitle": "Kansas Whitetails",
+      "description": "Kris Seymour chases big whitetails in NE Kansas!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "HuntStand Presents",
+      "subtitle": "Island Time",
+      "description": "Josh Dahlke grabs a TenPoint crossbow and kicks back on \"Island Time,\" along with the Nashville rockers from Loose Lips.",
+      "category": null
+    }
+  ]
+}

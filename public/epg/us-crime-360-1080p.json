@@ -1,0 +1,232 @@
+{
+  "slug": "us-crime-360-1080p",
+  "epgId": "Crime360.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:41:40.000Z",
+      "stop": "2026-12-23T01:33:57.000Z",
+      "title": "The First 48",
+      "subtitle": "Hale Storm",
+      "description": "In Louisville, a family is shot at, injuring two boys and killing a teenager.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T01:33:57.000Z",
+      "stop": "2026-12-23T02:25:43.000Z",
+      "title": "The First 48",
+      "subtitle": "Left to Burn / Trigger Happy",
+      "description": "Detroit firefighters find tied, stabbed woman; Gardner, Simon probe.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T02:25:43.000Z",
+      "stop": "2026-12-23T03:18:30.000Z",
+      "title": "The First 48",
+      "subtitle": "Live Bait / Drama at the Classic",
+      "description": "Minneapolis man killed during meet-up, setup suspected by investigators.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T03:18:30.000Z",
+      "stop": "2026-12-23T04:09:14.000Z",
+      "title": "The First 48",
+      "subtitle": "Brutal Business",
+      "description": "Dallas Detective Thompson and homicide team investigate a brutal double murder.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T04:09:14.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "The First 48",
+      "subtitle": "Easy Money / Ambushed",
+      "description": "Dallas young dad shot, silent witnesses; Cleveland store clerk killed in holdup.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:51:09.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Welcome Back to the Lake",
+      "description": "On Memorial Day weekend, officers battle barroom brawlers and hotboxing drivers.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T05:51:09.000Z",
+      "stop": "2026-12-23T06:41:34.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The New Recruit",
+      "description": "Officer Brittany Johnson joins the ranks and gets a baptism by fire.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T06:41:34.000Z",
+      "stop": "2026-12-23T07:31:59.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Chaos on the Water",
+      "description": "The Offshore Speedboat Races descend on the Lake of the Ozarks and chaos ensues.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T07:31:59.000Z",
+      "stop": "2026-12-23T08:24:16.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Fireworks & Fisticuffs",
+      "description": "It’s the Fourth of July at the lake and the fireworks aren’t just in the sky.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T08:24:16.000Z",
+      "stop": "2026-12-23T09:15:14.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Full Moon Fever",
+      "description": "It’s a full moon and things are wild at the Lake of the Ozark.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T09:15:14.000Z",
+      "stop": "2026-12-23T10:07:26.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The ShootOut",
+      "description": "It’s the annual ShootOut power boat race weekend on the Lake of the Ozarks.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T10:07:26.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Crackdown on the Strip",
+      "description": "The weekend gets off with a bang for officers around the lake.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:51:10.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Welcome Back to the Lake",
+      "description": "On Memorial Day weekend, officers battle barroom brawlers and hotboxing drivers.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T11:51:10.000Z",
+      "stop": "2026-12-23T12:41:35.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The New Recruit",
+      "description": "Officer Brittany Johnson joins the ranks and gets a baptism by fire.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T12:41:35.000Z",
+      "stop": "2026-12-23T13:31:59.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Chaos on the Water",
+      "description": "The Offshore Speedboat Races descend on the Lake of the Ozarks and chaos ensues.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T13:31:59.000Z",
+      "stop": "2026-12-23T14:24:17.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Fireworks & Fisticuffs",
+      "description": "It’s the Fourth of July at the lake and the fireworks aren’t just in the sky.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T14:24:17.000Z",
+      "stop": "2026-12-23T15:15:15.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Full Moon Fever",
+      "description": "It’s a full moon and things are wild at the Lake of the Ozark.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T15:15:15.000Z",
+      "stop": "2026-12-23T16:07:27.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The ShootOut",
+      "description": "It’s the annual ShootOut power boat race weekend on the Lake of the Ozarks.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T16:07:27.000Z",
+      "stop": "2026-12-23T17:00:01.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Crackdown on the Strip",
+      "description": "The weekend gets off with a bang for officers around the lake.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T17:00:01.000Z",
+      "stop": "2026-12-23T17:51:11.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Welcome Back to the Lake",
+      "description": "On Memorial Day weekend, officers battle barroom brawlers and hotboxing drivers.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T17:51:11.000Z",
+      "stop": "2026-12-23T18:41:36.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The New Recruit",
+      "description": "Officer Brittany Johnson joins the ranks and gets a baptism by fire.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T18:41:36.000Z",
+      "stop": "2026-12-23T19:32:00.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Chaos on the Water",
+      "description": "The Offshore Speedboat Races descend on the Lake of the Ozarks and chaos ensues.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T19:32:00.000Z",
+      "stop": "2026-12-23T20:24:18.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Fireworks & Fisticuffs",
+      "description": "It’s the Fourth of July at the lake and the fireworks aren’t just in the sky.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T20:24:18.000Z",
+      "stop": "2026-12-23T21:15:16.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Full Moon Fever",
+      "description": "It’s a full moon and things are wild at the Lake of the Ozark.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T21:15:16.000Z",
+      "stop": "2026-12-23T22:07:28.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The ShootOut",
+      "description": "It’s the annual ShootOut power boat race weekend on the Lake of the Ozarks.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T22:07:28.000Z",
+      "stop": "2026-12-23T23:00:02.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Crackdown on the Strip",
+      "description": "The weekend gets off with a bang for officers around the lake.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T23:00:02.000Z",
+      "stop": "2026-12-23T23:51:12.000Z",
+      "title": "Ozark Law",
+      "subtitle": "Welcome Back to the Lake",
+      "description": "On Memorial Day weekend, officers battle barroom brawlers and hotboxing drivers.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T23:51:12.000Z",
+      "stop": "2026-12-24T00:41:37.000Z",
+      "title": "Ozark Law",
+      "subtitle": "The New Recruit",
+      "description": "Officer Brittany Johnson joins the ranks and gets a baptism by fire.",
+      "category": "Crime"
+    }
+  ]
+}

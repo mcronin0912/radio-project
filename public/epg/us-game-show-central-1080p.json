@@ -1,0 +1,416 @@
+{
+  "slug": "us-game-show-central-1080p",
+  "epgId": "GameShowCentral.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:43:31.000Z",
+      "stop": "2026-12-23T01:09:31.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2061",
+      "description": "\"Seniors vs. Millennials\" Two teams of friends race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T01:09:31.000Z",
+      "stop": "2026-12-23T01:35:01.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2063",
+      "description": "\"Campers vs. Complex Family\" Two teams of friends and family race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T01:35:01.000Z",
+      "stop": "2026-12-23T02:00:01.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2065",
+      "description": "\"Grandma's Grandbabies vs. Last Place Runners\" Two teams race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T02:00:01.000Z",
+      "stop": "2026-12-23T02:25:30.000Z",
+      "title": "Common Knowledge",
+      "subtitle": "Common Knowledge 1006",
+      "description": "\"Mom Squad vs. The Cowans\" Joey Fatone hosts as teams of three compete to answer practical, everyday questions that everyone should know, such as how to revive flat champagne.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T02:25:30.000Z",
+      "stop": "2026-12-23T02:50:15.000Z",
+      "title": "Common Knowledge",
+      "subtitle": "Common Knowledge 1008",
+      "description": "\"Girlfriends vs. Fabulous Foodies\" Joey Fatone hosts as teams of three compete to answer practical, everyday questions that everyone should know, such as how to keep wooden floors from squeaking.\"",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T02:50:15.000Z",
+      "stop": "2026-12-23T03:16:10.000Z",
+      "title": "Idiotest",
+      "subtitle": "Idiotest 1029",
+      "description": "\"Arizona University Buddies vs. East Coast Besties\" Comedian Ben Gleib hosts as a former beer pong champion and his friend compete against a women's studies major and her friend to answer increasingly difficult brain teaser puzzles.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T03:16:10.000Z",
+      "stop": "2026-12-23T03:42:05.000Z",
+      "title": "Idiotest",
+      "subtitle": "Idiotest 1030",
+      "description": "\"Work Friends vs. Roommates\" Comedian Ben Gleib hosts as a woman with an IQ of 145 and her roommate compete against two best friends to answer increasingly difficult brain teaser puzzles.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T03:42:05.000Z",
+      "stop": "2026-12-23T04:08:45.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 3006",
+      "description": "Players add cards by answering pop trivia questions and try to build the closest hand to 21 without \"busting\" in this fast-action game of knowledge and strategy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T04:08:45.000Z",
+      "stop": "2026-12-23T04:34:00.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 3008",
+      "description": "Players add cards by answering pop trivia questions and try to build the closest hand to 21 without \"busting\" in this fast-action game of knowledge and strategy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T04:34:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 3010",
+      "description": "Players add cards by answering pop trivia questions and try to build the closest hand to 21 without \"busting\" in this fast-action game of knowledge and strategy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:25:00.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2126",
+      "description": "\"Hit Me Up\" Jerry Springer hosts as daters decide how much emotional “baggage” to put up with when finding love. A dater must choose between men whose baggage includes hooking up with a woman his mother's age and only hitting on unattractive women.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T05:25:00.000Z",
+      "stop": "2026-12-23T05:50:12.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2127",
+      "description": "\"Married or Buried\"Jerry Springer hosts as daters decide how much emotional “baggage” to put up with when finding love. A dater must choose between women whose baggage includes crying if she doesn't get her way and burying money in her backyard.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T05:50:12.000Z",
+      "stop": "2026-12-23T06:15:42.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2128",
+      "description": "\"Love Bubble\" Jerry Springer hosts as daters decide how much emotional “baggage” to put up with when finding love. A dater must choose between men whose baggage includes collecting chewed gum and looking in the mirror hundreds of times a day.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T06:15:42.000Z",
+      "stop": "2026-12-23T06:40:59.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2129",
+      "description": "\"Give her the Boot\" Jerry Springer hosts as daters decide how much emotional “baggage” to put up with for love. A dater must choose between women whose baggage includes making her boyfriend try new diets every week and judging men by their shoes.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T06:40:59.000Z",
+      "stop": "2026-12-23T07:06:23.000Z",
+      "title": "Mind of a Man",
+      "subtitle": "Mind of a Man 1029",
+      "description": "\"B.O.B\" Comedian DeRay Davis hosts a game show in which two female contestants, with the help of a celebrity panel, try to figure out what men really think. Celebrity panelists: Damon Williams, Christina Pazsitzky, Alonzo Bodden.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T07:06:23.000Z",
+      "stop": "2026-12-23T07:33:18.000Z",
+      "title": "Divided",
+      "subtitle": "Divided 1040",
+      "description": "\"I'm a National Treasure\" A unique game show which is as much about convincing others as it is about knowing the right answers. Four strangers including a DJ and a stock trader must debate and unanimously agree against a racing clock. Mike Richards hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T07:33:18.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Divided",
+      "subtitle": "Divided 1041",
+      "description": "\"Speak Softly, Carry a Big Stick\" A unique game show which is as much about convincing others as it is about being right. Four strangers including a middle school teacher and a musician must debate and unanimously agree against a racing clock.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:25:29.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2094",
+      "description": "\"Sasquatch Your Back\" Jerry Springer hosts as daters decide how much emotional baggage put up with when finding love. A dater must choose between men whose baggage includes refusing to give gifts for birthdays or holidays and believing in Bigfoot.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T08:25:29.000Z",
+      "stop": "2026-12-23T08:50:44.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2095",
+      "description": "\"You Have the Right to Remain Single\" Jerry Springer hosts as daters decide how much emotional “baggage” they'll deal with for love. A dater chooses between men whose baggage includes membership in a cougar love club and being arrested four times.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T08:50:44.000Z",
+      "stop": "2026-12-23T09:16:14.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2096",
+      "description": "\"Single Sally\" Jerry Springer hosts as daters decide how much emotional “baggage” they will put up with to find love. A dater must choose between women whose baggage includes letting her dog eat off her stomach and saying she'll never get married again.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T09:16:14.000Z",
+      "stop": "2026-12-23T09:41:45.000Z",
+      "title": "Baggage",
+      "subtitle": "Baggage 2097",
+      "description": "\"Tell Me I'm Pretty\" Jerry Springer hosts as daters decide how much emotional “baggage” to put up with when finding love. A dater must choose between women whose baggage includes only having male friends and needing constant compliments from men.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T09:41:45.000Z",
+      "stop": "2026-12-23T10:07:10.000Z",
+      "title": "Mind of a Man",
+      "subtitle": "Mind of a Man 1019",
+      "description": "\"What Is Romance?\" Comedian DeRay Davis hosts a game show in which two female contestants, with the help of a celebrity panel, try to figure out what men really think. Celebrity panelists: Tone Bell, Jodi Miller, Deon Cole.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T10:07:10.000Z",
+      "stop": "2026-12-23T10:33:34.000Z",
+      "title": "Divided",
+      "subtitle": "Divided 1009",
+      "description": "\"Incredibly Dangerous\" This unique game show is as much about convincing others as it is about knowing the right answers. Four strangers including a spoken word artist and a pastor must debate and unanimously agree against a racing clock.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T10:33:34.000Z",
+      "stop": "2026-12-23T10:59:59.000Z",
+      "title": "Divided",
+      "subtitle": "Divided 1011",
+      "description": "\"Playing Horseshoes\" A unique game show which is as much about convincing others as it is about being right. Four strangers including a fashion designer and a horseback riding instructor must debate and unanimously agree against a racing clock.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T10:59:59.000Z",
+      "stop": "2026-12-23T11:24:33.000Z",
+      "title": "25 Words or Less",
+      "subtitle": "Stumped For Answers",
+      "description": "Gabrielle Ruiz goes out on a limb with some tough words. But can she spruce up her clues before her game is reduced to sawdust?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T11:24:33.000Z",
+      "stop": "2026-12-23T11:49:06.000Z",
+      "title": "25 Words or Less",
+      "subtitle": "No Funny Business",
+      "description": "Cheri Oteri is a comedy queen but will that help her teammates laugh all the way to the bank?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T11:49:06.000Z",
+      "stop": "2026-12-23T12:15:00.000Z",
+      "title": "Family Feud Favorites",
+      "subtitle": "Family Feud Favorites 1130",
+      "description": "Steve Harvey hosts a special show featuring the funniest, most viral and most unforgettable moments from America’s favorite game show.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T12:15:00.000Z",
+      "stop": "2026-12-23T13:08:37.000Z",
+      "title": "Minute to Win It",
+      "subtitle": "Minute to Win It 1013",
+      "description": "\"Team Blackhawks Not Down\" faces up to ten 60-second challenges for a chance to win up to $250,000 in this game show hosted by Apolo Anton Ohno.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T13:08:37.000Z",
+      "stop": "2026-12-23T13:34:47.000Z",
+      "title": "Person, Place or Thing",
+      "subtitle": "Person, Place or Thing 1008",
+      "description": "Based on the parlor game 20 Questions, three contestants compete to see who knows more about famous people, places and things",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T13:34:47.000Z",
+      "stop": "2026-12-23T13:59:57.000Z",
+      "title": "Pictionary",
+      "subtitle": "Water Colors",
+      "description": "This round gets messy—in the best way. Players are sketching things you’d find in a garbage can, but some drawings really stink. Which trashy sketch threw everyone off?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T13:59:57.000Z",
+      "stop": "2026-12-23T14:24:30.000Z",
+      "title": "25 Words or Less",
+      "subtitle": "Dim Sum, Win Some",
+      "description": "Colton Dunn's team struggles with Chinese food-themed clues. Will their answers be sweet, sour or just plain crispy?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T14:24:30.000Z",
+      "stop": "2026-12-23T14:49:03.000Z",
+      "title": "25 Words or Less",
+      "subtitle": "Marathon of Words",
+      "description": "It's a linguistic relay race, where every word counts and every second matters. Who will jog to victory and who run out of steam?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T14:49:03.000Z",
+      "stop": "2026-12-23T15:16:04.000Z",
+      "title": "Family Feud Favorites",
+      "subtitle": "Family Feud Favorites 1006",
+      "description": "Steve Harvey hosts a special show featuring the funniest, most viral and most unforgettable moments from America’s favorite game show.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T15:16:04.000Z",
+      "stop": "2026-12-23T16:08:45.000Z",
+      "title": "Minute to Win It",
+      "subtitle": "Minute to Win It 1016",
+      "description": "\"The Visionaries\" faces up to ten 60-second challenges for a chance to win up to $250,000 in this game show hosted by Apolo Anton Ohno.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T16:08:45.000Z",
+      "stop": "2026-12-23T16:34:54.000Z",
+      "title": "Person, Place or Thing",
+      "subtitle": "Person, Place or Thing 1014",
+      "description": "A twist on the game 20 Questions, three contestants compete to identify famous people, places, and things.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T16:34:54.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Pictionary",
+      "subtitle": "The Harder They Ball",
+      "description": "Today's game unzips a category full of surprises: things you might find in a purse. Some clues are obvious, others… not so much. One sketch in particular has everyone digging deep—can you guess it?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:52:43.000Z",
+      "title": "Deal or No Deal",
+      "subtitle": "Deal or No Deal 304",
+      "description": "Contestants choose from 26 briefcases containing varying amounts of money, while dealing with \"The Banker\" to eliminate cases in hopes of securing the top prize of one million dollars.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T17:52:43.000Z",
+      "stop": "2026-12-23T18:17:26.000Z",
+      "title": "Flip Side",
+      "subtitle": "Flip Side 1008",
+      "description": "\"Y'All Are Flammable!\" Jaleel White hosts this hilarious new game show that explores the answers to questions from opposite perspectives. Two teams try and guess the top answers to anonymous surveys, which can be surprising and laugh-out-loud funny!",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T18:17:26.000Z",
+      "stop": "2026-12-23T18:43:12.000Z",
+      "title": "People Puzzler",
+      "subtitle": "Dress to Impress",
+      "description": "Leah Remini hosts this game show based on the iconic People Puzzler crosswords where contestants put their pop culture knowledge to the test, competing for a cash prize.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T18:43:12.000Z",
+      "stop": "2026-12-23T19:09:42.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2015",
+      "description": "\"The Turners vs. 90s Kids\" Two teams of friends and family race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T19:09:42.000Z",
+      "stop": "2026-12-23T19:34:43.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2017",
+      "description": "\"Hat Ladies vs. Fantasy Footballers\" Two teams of friends and family race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T19:34:43.000Z",
+      "stop": "2026-12-23T19:59:59.000Z",
+      "title": "America Says",
+      "subtitle": "America Says 2019",
+      "description": "\"The Dyes vs. The Nishimotos\" Two teams of friends and family race against a clock to guess how America filled in the blanks on a series of survey questions covering every topic under the sun. John Michael Higgins hosts.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T19:59:59.000Z",
+      "stop": "2026-12-23T20:25:29.000Z",
+      "title": "Common Knowledge",
+      "subtitle": "Common Knowledge 2117",
+      "description": "\"Jewelers vs. Bride Squad\" Joey Fatone hosts as teams of three compete to answer practical, everyday questions that everyone should know, such as which mosquito-eating insect is good to have in your backyard?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T20:25:29.000Z",
+      "stop": "2026-12-23T20:52:30.000Z",
+      "title": "Common Knowledge",
+      "subtitle": "Common Knowledge 2118",
+      "description": "\"Martial Artists vs. The Whitakers\" Joey Fatone hosts as teams of three compete to answer practical, everyday questions that everyone should know, such as how you can fix a snag in a knit sweater.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T20:52:30.000Z",
+      "stop": "2026-12-23T21:17:55.000Z",
+      "title": "Idiotest",
+      "subtitle": "Idiotest 1011",
+      "description": "\"Canadian Friends vs. Engaged Couple\" Comedian Ben Gleib hosts as Canadian best friends compete against an engaged couple to answer increasingly difficult brain teaser puzzles.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T21:17:55.000Z",
+      "stop": "2026-12-23T21:43:01.000Z",
+      "title": "Idiotest",
+      "subtitle": "Idiotest 1012",
+      "description": "\"College Sweethearts vs. Friends\" Comedian Ben Gleib hosts as two friends compete against college sweethearts to answer increasingly difficult brain teaser puzzles.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T21:43:01.000Z",
+      "stop": "2026-12-23T22:08:31.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 2036",
+      "description": "Players answer pop trivia questions to earn cards and try to build the closest hand to 21 without busting.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T22:08:31.000Z",
+      "stop": "2026-12-23T22:34:02.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 2038",
+      "description": "Players add cards by answering pop trivia questions and try to build the closest hand to 21 without \"busting\" in this fast-action game of knowledge and strategy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T22:34:02.000Z",
+      "stop": "2026-12-23T23:00:02.000Z",
+      "title": "Catch 21",
+      "subtitle": "Catch 21 2040",
+      "description": "Players add cards by answering pop trivia questions and try to build the closest hand to 21 without \"busting\" in this fast-action game of knowledge and strategy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T23:00:02.000Z",
+      "stop": "2026-12-23T23:50:53.000Z",
+      "title": "Deal or No Deal",
+      "subtitle": "Deal or No Deal 310",
+      "description": "Contestants choose from 26 briefcases containing varying amounts of money, while dealing with \"The Banker\" to eliminate cases in hopes of securing the top prize of one million dollars.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T23:50:53.000Z",
+      "stop": "2026-12-24T00:16:36.000Z",
+      "title": "Flip Side",
+      "subtitle": "Flip Side 1014",
+      "description": "\"Wifey Know Best\" Jaleel White hosts this hilarious new game show that explores the answers to questions from opposite perspectives. Two teams try and guess the top answers to anonymous surveys, which can be surprising and laugh-out-loud funny!",
+      "category": "Daytime TV + Games"
+    }
+  ]
+}

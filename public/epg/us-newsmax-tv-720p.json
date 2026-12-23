@@ -1,0 +1,200 @@
+{
+  "slug": "us-newsmax-tv-720p",
+  "epgId": "NewsmaxTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": null,
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Greg Kelly Reports",
+      "subtitle": null,
+      "description": "Greg Kelly gives hardest-hitting reports and analysis from L.A. to N.Y., from Beltway to Rust Belt, talking with you and for you!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "America's Mayor Live",
+      "subtitle": null,
+      "description": "Former NY Mayor Rudy Giuliani gives insight on leadership, courage and the most pressing issues of our time.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "The Presidents",
+      "subtitle": "Clinton",
+      "description": "Explore Bill Clinton's transformative presidency, from policy achievements to the turbulence of scandals.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Ed Henry: The Briefing",
+      "subtitle": null,
+      "description": "A comprehensive update, offering a dynamic blend of breaking news, political developments and business insights.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "The Leventhal Report",
+      "subtitle": null,
+      "description": "Rick Leventhal delivers comprehensive analysis and interviews on current affairs and significant events from home and abroad.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": null,
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Censored! Losing Our First Freedoms",
+      "subtitle": null,
+      "description": "The influence of Big Tech, progressives and anti-American global force on open discussion, honest debate and truth in America.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Wardens",
+      "subtitle": "The Broken Horn Case",
+      "description": "D-8 Officers encounter a hunter with a broken off set of antlers and attempt to decipher the truth from what he says during interviews.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Wardens",
+      "subtitle": "Northern Lower Elk and Deer",
+      "description": "D-3 Officers check on hunters in the northern Lower Peninsula.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Destruction Decoded",
+      "subtitle": "Earthquakes",
+      "description": "Earthquakes occur when tectonic plates suddenly shift and shock waves shake the Earth's surface; they occur along fault lines -- the most active being the Ring of Fire in the Pacific Ocean and the San Andreas Fault on the American West Coast.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Cult of Personality",
+      "subtitle": "David Koresh",
+      "description": "David Koresh, the so-called Sinful Messiah of Waco, Texas, prepares his followers for a battle with the federal government, but he also sleeps with whomever he chooses, including preteen girls.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Covert Cash: What American Universities Don't Want You to Know About Their Foreign Funding",
+      "subtitle": null,
+      "description": "Exposes the billions of dollars flowing into U.S. universities from countries hostile to American values and democracy.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "The Freedom File: Judge Napolitano",
+      "subtitle": null,
+      "description": "Judge Napolitano provides commentary on current events, drawing on his expertise in constitutional law to protect individual freedoms.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "First Edition",
+      "subtitle": null,
+      "description": "The host presents a round-up of the latest social, political and economic news updates and developments from across the country.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "News Now",
+      "subtitle": null,
+      "description": "Host Shannon Cake brings you live reporting, global field updates and insight-rich interviews shaping the day's high-stakes stories.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "National Update",
+      "subtitle": null,
+      "description": "Live national headlines, expert interviews and insight into the stories shaping America.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "John Bachman Now",
+      "subtitle": null,
+      "description": "John Bachman tackles big news from D.C., N.Y. and around America.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "John Bachman Now",
+      "subtitle": null,
+      "description": "John Bachman tackles big news from D.C., N.Y. and around America.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "National Desk",
+      "subtitle": null,
+      "description": "Bringing breaking news, investigative reports, and political coverage.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Newswire",
+      "subtitle": null,
+      "description": "Up-to-the-minute news updates, in-depth analysis, exclusive interviews and a fresh perspective on the day's top stories and key developments in breaking news, politics and current events.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "The Leventhal Report",
+      "subtitle": null,
+      "description": "Rick Leventhal delivers comprehensive analysis and interviews on current affairs and significant events from home and abroad.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Ike Wingate America",
+      "subtitle": null,
+      "description": "Ike Wingate is a straight shooter who takes the complex stories of the day and lays them out logically and sensibly, making sense of the news.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Ed Henry: The Briefing",
+      "subtitle": null,
+      "description": "A comprehensive update, offering a dynamic blend of breaking news, political developments and business insights.",
+      "category": null
+    }
+  ]
+}

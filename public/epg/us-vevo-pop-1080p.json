@@ -1,0 +1,128 @@
+{
+  "slug": "us-vevo-pop-1080p",
+  "epgId": "VevoPop.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Chart Risers",
+      "subtitle": "Chart Risers",
+      "description": "Music videos from the artists you need to know about.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Chart Risers",
+      "subtitle": "Chart Risers",
+      "description": "Music videos from the artists you need to know about.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "2026 Hit List",
+      "subtitle": "2026 Hit List",
+      "description": "The biggest music videos of 2026.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "2026 Hit List",
+      "subtitle": "2026 Hit List",
+      "description": "The biggest music videos of 2026.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Today's Hits",
+      "subtitle": "Today's Hits",
+      "description": "All the biggest hits.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Today's Hits",
+      "subtitle": "Today's Hits",
+      "description": "All the biggest hits.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Evening Chill",
+      "subtitle": "Evening Chill",
+      "description": "Take a break and unwind with these videos.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Evening Chill",
+      "subtitle": "Evening Chill",
+      "description": "Take a break and unwind with these videos.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Rhythmic Pop",
+      "subtitle": "Rhythmic Pop",
+      "description": "Vibe out to these rhythmic videos!",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Rhythmic Pop",
+      "subtitle": "Rhythmic Pop",
+      "description": "Vibe out to these rhythmic videos!",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Today's Hits",
+      "subtitle": "Today's Hits",
+      "description": "All the biggest hits.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Today's Hits",
+      "subtitle": "Today's Hits",
+      "description": "All the biggest hits.",
+      "category": "Music"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "Vevo Pop",
+      "subtitle": "Vevo Pop",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "Vevo Pop",
+      "subtitle": "Vevo Pop",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "Vevo Pop",
+      "subtitle": "Vevo Pop",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

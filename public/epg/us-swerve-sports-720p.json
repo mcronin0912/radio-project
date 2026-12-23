@@ -1,0 +1,128 @@
+{
+  "slug": "us-swerve-sports-720p",
+  "epgId": "SwerveSports.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:31:33.000Z",
+      "stop": "2026-12-23T01:00:42.000Z",
+      "title": "BKB Bare Knuckle 58: Terrill vs Trujillo (Prelims)",
+      "subtitle": "Episode 1",
+      "description": "Features 4 BKB prelim fights, including Keegan Vandermeer vs Yordan Fuentes from Miami, FL. Aug 29, 2026",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T01:00:42.000Z",
+      "stop": "2026-12-23T03:28:11.000Z",
+      "title": "BKB Bare Knuckle 58: Terrill vs Trujillo",
+      "subtitle": "Episode 1",
+      "description": "Features Gustavo Trujillo vs Mick Terrill in a BKB Heavyweight Championship fight from Miami, FL. Aug 29, 2026",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T03:28:11.000Z",
+      "stop": "2026-12-23T04:56:19.000Z",
+      "title": "LFA 247: Breno vs Torres",
+      "subtitle": "Episode 1",
+      "description": "Features Breno vs Torres in a Bantamweight bout from Phoenix.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:56:19.000Z",
+      "stop": "2026-12-23T06:22:40.000Z",
+      "title": "LFA 246: Alves vs Vinuto",
+      "subtitle": "Episode 1",
+      "description": "Features Alves vs Vinuto in a Women's Strawweight Championship bout from Cajamar.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:22:40.000Z",
+      "stop": "2026-12-23T07:52:40.000Z",
+      "title": "LFA Women's Showcase: Jaqueline Amorim",
+      "subtitle": "Episode 1",
+      "description": "Relive Jaqueline Amorim’s standout fights on her journey to becoming an LFA world champion.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T07:52:40.000Z",
+      "stop": "2026-12-23T09:10:28.000Z",
+      "title": "Fighter Showcase: Michael Venom Page (Part 1)",
+      "subtitle": "Episode 1",
+      "description": "Relive Michael “Venom” Page’s Bellator rise with must-see fights & finishes in this explosive 3-part series.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T09:10:28.000Z",
+      "stop": "2026-12-23T10:26:24.000Z",
+      "title": "Fighter Showcase: Michael Venom Page (Part 2)",
+      "subtitle": "Episode 1",
+      "description": "Relive Michael “Venom” Page’s Bellator rise with must-see fights & finishes in this explosive 3-part series.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T10:26:24.000Z",
+      "stop": "2026-12-23T11:49:55.000Z",
+      "title": "Fighter Showcase: Michael Venom Page (Part 3)",
+      "subtitle": "Episode 1",
+      "description": "Relive Michael “Venom” Page’s Bellator rise with must-see fights & finishes in this explosive 3-part series.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T11:49:55.000Z",
+      "stop": "2026-12-23T12:31:01.000Z",
+      "title": "Salita Promotions",
+      "subtitle": "James Tillis vs Evander Holyfield",
+      "description": "Witness Evander Holyfield in his debut heavyweight bout against the veteran James Tillis.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T12:31:01.000Z",
+      "stop": "2026-12-23T14:00:10.000Z",
+      "title": "Hexagone MMA 48: Goi vs Sima",
+      "subtitle": "Episode 1",
+      "description": "France's top MMA promotion features Léopold Goi vs. Samba Sima.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T14:00:10.000Z",
+      "stop": "2026-12-23T15:30:10.000Z",
+      "title": "Fightland",
+      "subtitle": "Episode 1",
+      "description": "VICE explores the ever-evolving world of MMA through compelling stories, videos, and fight culture.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T15:30:10.000Z",
+      "stop": "2026-12-23T18:54:43.000Z",
+      "title": "BKFC 3: Adams vs. Shewmaker",
+      "subtitle": "Episode 1",
+      "description": "Arnold Adams takes on Sam Shewmaker in the semifinal of the inaugural 8-man Heavyweight tournament.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T18:54:43.000Z",
+      "stop": "2026-12-23T19:39:28.000Z",
+      "title": "1 Fall Wrestling Summer Stage",
+      "subtitle": "1FW Summer Stage 64",
+      "description": "1FW delivers high impact pro wrestling action featuring AEW Superstar Jay Lethal and the stars of 1FW!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T19:39:28.000Z",
+      "stop": "2026-12-23T21:57:45.000Z",
+      "title": "BWP 1 Dubai: Faress vs. Junio",
+      "subtitle": "Episode 1",
+      "description": "Inaugural event from Dubai, UAE, featuring Ahmed Faress vs. Rander Junio.",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T21:57:45.000Z",
+      "stop": "2026-12-24T01:00:40.000Z",
+      "title": "GLORY Collision 4: Hari vs Overeem",
+      "subtitle": "Episode 1",
+      "description": "Features Hari vs Overeem in a Heavyweight bout from Netherlands. October 8, 2022.",
+      "category": "Sports"
+    }
+  ]
+}

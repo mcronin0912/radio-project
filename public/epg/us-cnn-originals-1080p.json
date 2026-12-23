@@ -1,0 +1,176 @@
+{
+  "slug": "us-cnn-originals-1080p",
+  "epgId": "CNNOriginals.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:29:59.000Z",
+      "stop": "2026-12-23T01:20:01.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "Revolution: A Church Divided",
+      "description": "Following the Renaissance, the papacy looks to reclaim its morality.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T01:20:01.000Z",
+      "stop": "2026-12-23T02:10:03.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "The Wartime Popes",
+      "description": "Pope Francis immerses himself in the controversial legacy of Pope Pius XII.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T02:10:03.000Z",
+      "stop": "2026-12-23T04:41:47.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "Courage, Change and the Modern Papacy",
+      "description": "Pope John Paul II is the first famous Pope, becoming an international icon.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T04:41:47.000Z",
+      "stop": "2026-12-23T05:33:49.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Pilate Stone",
+      "description": "An investigation zeroes in on artifacts connected to Pontius Pilate.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T05:33:49.000Z",
+      "stop": "2026-12-23T06:21:52.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Raising Lazarus",
+      "description": "Examine the Orthodox tradition connecting Lazarus and his relics.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T06:21:52.000Z",
+      "stop": "2026-12-23T07:11:56.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Childhood Jesus",
+      "description": "A look at the archeology of the house believed to be Jesus’ childhood home.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T07:11:56.000Z",
+      "stop": "2026-12-23T08:01:59.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Tomb of King Herod",
+      "description": "The “Tomb of King Herod” was discovered by an Israeli archeologist in 2007.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T08:01:59.000Z",
+      "stop": "2026-12-23T08:52:00.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Bones of St. Peter",
+      "description": "A look at the history of the St. Peter's relics.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T08:52:00.000Z",
+      "stop": "2026-12-23T11:24:07.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Doubting Thomas",
+      "description": "Did St. Thomas bring Christianity to India?",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T11:24:07.000Z",
+      "stop": "2026-12-23T12:13:40.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "The Rise of the Pope",
+      "description": "The modern pope wields influence as the leader of 1.2 billion Catholics.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T12:13:40.000Z",
+      "stop": "2026-12-23T13:01:42.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "The Resignation of Benedict XVI",
+      "description": "The resignation of Pope Benedict XVI shows how the papacy has evolved.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T13:01:42.000Z",
+      "stop": "2026-12-23T13:49:44.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "The Price of Progress",
+      "description": "The Renaissance is accompanied with increased corruption in the papacy.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T13:49:44.000Z",
+      "stop": "2026-12-23T14:39:46.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "Revolution: A Church Divided",
+      "description": "Following the Renaissance, the papacy looks to reclaim its morality.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T14:39:46.000Z",
+      "stop": "2026-12-23T15:29:48.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "The Wartime Popes",
+      "description": "Pope Francis immerses himself in the controversial legacy of Pope Pius XII.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T15:29:48.000Z",
+      "stop": "2026-12-23T18:01:32.000Z",
+      "title": "Pope: The Most Powerful Man in History",
+      "subtitle": "Courage, Change and the Modern Papacy",
+      "description": "Pope John Paul II is the first famous Pope, becoming an international icon.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T18:01:32.000Z",
+      "stop": "2026-12-23T18:53:34.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Pilate Stone",
+      "description": "An investigation zeroes in on artifacts connected to Pontius Pilate.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T18:53:34.000Z",
+      "stop": "2026-12-23T19:41:38.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Raising Lazarus",
+      "description": "Examine the Orthodox tradition connecting Lazarus and his relics.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T19:41:38.000Z",
+      "stop": "2026-12-23T20:31:41.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Childhood Jesus",
+      "description": "A look at the archeology of the house believed to be Jesus’ childhood home.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T20:31:41.000Z",
+      "stop": "2026-12-23T21:21:44.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Tomb of King Herod",
+      "description": "The “Tomb of King Herod” was discovered by an Israeli archeologist in 2007.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T21:21:44.000Z",
+      "stop": "2026-12-23T22:11:45.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "The Bones of St. Peter",
+      "description": "A look at the history of the St. Peter's relics.",
+      "category": "Daytime TV + Games"
+    },
+    {
+      "start": "2026-12-23T22:11:45.000Z",
+      "stop": "2026-12-24T00:43:52.000Z",
+      "title": "Finding Jesus: Faith, Fact, Forgery",
+      "subtitle": "Doubting Thomas",
+      "description": "Did St. Thomas bring Christianity to India?",
+      "category": "Daytime TV + Games"
+    }
+  ]
+}

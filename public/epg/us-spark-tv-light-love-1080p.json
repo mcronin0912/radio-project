@@ -1,0 +1,120 @@
+{
+  "slug": "us-spark-tv-light-love-1080p",
+  "epgId": "SparkTVLightLove.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:24:47.000Z",
+      "stop": "2026-12-23T02:10:16.000Z",
+      "title": "Christmas Time",
+      "subtitle": null,
+      "description": "Two estranged brothers try to reconnect at Christmas but there's something that one of them can't get past: the other thinks he's a time traveler.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:10:16.000Z",
+      "stop": "2026-12-23T03:52:22.000Z",
+      "title": "Christmas with a Prince",
+      "subtitle": null,
+      "description": "Pediatric specialist Tasha Miller is caring for two young patients plus one sinfully gorgeous royal. She knew Prince Alexander at boarding school long ago and thinks he's still a self-absorbed, incorrigible heartbreaker. But when Tasha sees him with the children, his kindness and caring nature shine through so brightly that Dr. Tasha can't help but be attracted.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-23T03:52:22.000Z",
+      "stop": "2026-12-23T05:37:29.000Z",
+      "title": "Joy and Hope",
+      "subtitle": null,
+      "description": "Joy and Hope McGregor run Two Sisters Ranch upstate New York with their dad and longtime friend. When a handsome stranger comes to town to find inspiration to get over writer's block, he learns how special Christmas on the ranch really is.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-23T05:37:29.000Z",
+      "stop": "2026-12-23T07:16:03.000Z",
+      "title": "A Holiday Homecoming",
+      "subtitle": null,
+      "description": "The residents of Hope, NY come to the aid of displaced foster children after St. Jerome's Home for Children has a fire right before Christmas, and many families find the foster children complete their homes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T07:16:03.000Z",
+      "stop": "2026-12-23T08:54:17.000Z",
+      "title": "Tails of Christmas",
+      "subtitle": "Episode 1",
+      "description": "A military veteran searches for purpose in his life after an injury cut his career short. He finds it in a kind woman who runs an animal shelter. As they work together to find animals homes during the Christmas adoption season, they develop feelings for each other, and help each other with the challenges each faces.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T08:54:17.000Z",
+      "stop": "2026-12-23T10:41:55.000Z",
+      "title": "Enchanting Christmas",
+      "subtitle": "Episode 1",
+      "description": "At Christmas the daughter of an ice sculptor wishes the ice princess he carved would come to life. After her wish is fulfilled, Jade, the ice princess, must convince her scultpor to accept her or she will turn back into ice.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T10:41:55.000Z",
+      "stop": "2026-12-23T12:28:03.000Z",
+      "title": "The Christmas Project",
+      "subtitle": null,
+      "description": "Four fed-up brothers join forces during Christmastime to get payback against the Hagbarts -- the meanest bullies at their middle school.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T12:28:03.000Z",
+      "stop": "2026-12-23T14:13:32.000Z",
+      "title": "Christmas Time",
+      "subtitle": null,
+      "description": "Two estranged brothers try to reconnect at Christmas but there's something that one of them can't get past: the other thinks he's a time traveler.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:13:32.000Z",
+      "stop": "2026-12-23T15:55:38.000Z",
+      "title": "Christmas with a Prince",
+      "subtitle": null,
+      "description": "Pediatric specialist Tasha Miller is caring for two young patients plus one sinfully gorgeous royal. She knew Prince Alexander at boarding school long ago and thinks he's still a self-absorbed, incorrigible heartbreaker. But when Tasha sees him with the children, his kindness and caring nature shine through so brightly that Dr. Tasha can't help but be attracted.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-23T15:55:38.000Z",
+      "stop": "2026-12-23T17:40:45.000Z",
+      "title": "Joy and Hope",
+      "subtitle": null,
+      "description": "Joy and Hope McGregor run Two Sisters Ranch upstate New York with their dad and longtime friend. When a handsome stranger comes to town to find inspiration to get over writer's block, he learns how special Christmas on the ranch really is.",
+      "category": "Romance"
+    },
+    {
+      "start": "2026-12-23T17:40:45.000Z",
+      "stop": "2026-12-23T19:19:19.000Z",
+      "title": "A Holiday Homecoming",
+      "subtitle": null,
+      "description": "The residents of Hope, NY come to the aid of displaced foster children after St. Jerome's Home for Children has a fire right before Christmas, and many families find the foster children complete their homes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T19:19:19.000Z",
+      "stop": "2026-12-23T20:57:33.000Z",
+      "title": "Tails of Christmas",
+      "subtitle": "Episode 1",
+      "description": "A military veteran searches for purpose in his life after an injury cut his career short. He finds it in a kind woman who runs an animal shelter. As they work together to find animals homes during the Christmas adoption season, they develop feelings for each other, and help each other with the challenges each faces.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T20:57:33.000Z",
+      "stop": "2026-12-23T22:45:11.000Z",
+      "title": "Enchanting Christmas",
+      "subtitle": "Episode 1",
+      "description": "At Christmas the daughter of an ice sculptor wishes the ice princess he carved would come to life. After her wish is fulfilled, Jade, the ice princess, must convince her scultpor to accept her or she will turn back into ice.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T22:45:11.000Z",
+      "stop": "2026-12-24T00:31:19.000Z",
+      "title": "The Christmas Project",
+      "subtitle": null,
+      "description": "Four fed-up brothers join forces during Christmastime to get payback against the Hagbarts -- the meanest bullies at their middle school.",
+      "category": "Family"
+    }
+  ]
+}

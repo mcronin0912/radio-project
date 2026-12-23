@@ -1,0 +1,104 @@
+{
+  "slug": "us-mst3k-1080p",
+  "epgId": "MST3K.us@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:14:15.000Z",
+      "stop": "2026-12-23T02:10:58.000Z",
+      "title": "MST3K: Attack Of The Giant Leeches",
+      "subtitle": null,
+      "description": "Joel and the 'bots get water on the brain after Undersea Kingdom and Attack of the Giant Leeches.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T02:10:58.000Z",
+      "stop": "2026-12-23T04:23:10.000Z",
+      "title": "MST3K: Samson Vs. The Vampire Women",
+      "subtitle": null,
+      "description": "Mike and the Bots wrestle with Santo Versus the Vampire Women (1962).",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:23:10.000Z",
+      "stop": "2026-12-23T06:30:05.000Z",
+      "title": "MST3K: The Wild Rebels",
+      "subtitle": null,
+      "description": "A stock-car racer is recruited as a getaway driver for a biker gang.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:30:05.000Z",
+      "stop": "2026-12-23T08:51:27.000Z",
+      "title": "MST3K: City Limits",
+      "subtitle": null,
+      "description": "Set in the future, a teenage gang battles a corporation for control of an abandoned city in City Limits.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:51:27.000Z",
+      "stop": "2026-12-23T10:46:42.000Z",
+      "title": "MST3K: The Time Travelers",
+      "subtitle": null,
+      "description": "A botched experiment hurls scientists into a bleak future full of mutants, androids and catty humans.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T10:46:42.000Z",
+      "stop": "2026-12-23T12:51:22.000Z",
+      "title": "MST3K: Mad Monster",
+      "subtitle": null,
+      "description": "Things get hairy on the Satellite of Love thanks to the lupine antics of The Mad Monster (1942).",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T12:51:22.000Z",
+      "stop": "2026-12-23T14:49:35.000Z",
+      "title": "MST3K: The Bubble",
+      "subtitle": null,
+      "description": "Joel's crew watch as a married couple find themselves trapped in a mysterious town in THE BUBBLE (1966).",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:49:35.000Z",
+      "stop": "2026-12-23T16:51:24.000Z",
+      "title": "MST3K: Gamera Vs. Zigra",
+      "subtitle": null,
+      "description": "The seventh offering from Gamera: the infamous turtle faces off against an alien called Zigra.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T16:51:24.000Z",
+      "stop": "2026-12-23T18:49:56.000Z",
+      "title": "MST3K: Boggy Creek II: And The Legend Continues",
+      "subtitle": null,
+      "description": "A professor and his students camp out in the rural Arkansas swamp, hoping to find a Bigfoot-like creature.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:49:56.000Z",
+      "stop": "2026-12-23T20:32:00.000Z",
+      "title": "MST3K: Lords Of The Deep",
+      "subtitle": null,
+      "description": "In part three of a Gauntlet six-movie binge, Jonah and the bots take on the 1989 film Lords of the Deep.",
+      "category": "Science Fiction"
+    },
+    {
+      "start": "2026-12-23T20:32:00.000Z",
+      "stop": "2026-12-23T22:34:11.000Z",
+      "title": "MST3K: Code Name: Diamond Head",
+      "subtitle": null,
+      "description": "Counterintelligence takes on a new meaning in this barely coherent tale of Hawaiian espionage.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:34:11.000Z",
+      "stop": "2026-12-24T00:30:50.000Z",
+      "title": "MST3K: Santo In The Treasure Of Dracula",
+      "subtitle": null,
+      "description": "Jonah's crew watch SANTO IN THE TREASURE OF DRACULA (1969). The Mads introduce the Gizmoplex.",
+      "category": "Comedy"
+    }
+  ]
+}

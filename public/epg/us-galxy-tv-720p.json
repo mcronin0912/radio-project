@@ -1,0 +1,16 @@
+{
+  "slug": "us-galxy-tv-720p",
+  "epgId": "GalxyTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Galxy TV",
+      "subtitle": null,
+      "description": "An Interstellar oasis of Film and TV from creators with a vision that is beyond the ordinary.",
+      "category": "Adrenaline + Sci-Fi"
+    }
+  ]
+}

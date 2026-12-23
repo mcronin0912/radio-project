@@ -1,0 +1,288 @@
+{
+  "slug": "us-nhl-network-1080p",
+  "epgId": "NHLNetwork.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "NHL Tonight with Bonus Coverage",
+      "subtitle": null,
+      "description": "Updates and live look-ins from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest h",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "On the Fly",
+      "subtitle": null,
+      "description": "NHL analysts provide hockey fans with a detailed look at the night's games, including updates and look-ins on games in action, highlights of key plays in the contest, statistical-based discussions, a",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "NHL Hockey",
+      "subtitle": null,
+      "description": "St. Louis Blues at Tampa Bay Lightning from Benchmark International Arena",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "NHL Hockey",
+      "subtitle": null,
+      "description": "Vegas Golden Knights at Anaheim Ducks from Honda Center",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "NHL Hockey",
+      "subtitle": null,
+      "description": "Vegas Golden Knights at Anaheim Ducks from Honda Center",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T01:00:00.000Z",
+      "stop": "2026-12-24T02:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T02:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T02:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T03:00:00.000Z",
+      "stop": "2026-12-24T05:00:00.000Z",
+      "title": "NHL Hockey",
+      "subtitle": null,
+      "description": "New Jersey Devils at New York Rangers from Madison Square Garden",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T05:00:00.000Z",
+      "stop": "2026-12-24T06:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T06:00:00.000Z",
+      "stop": "2026-12-24T07:00:00.000Z",
+      "title": "NHL Tonight",
+      "subtitle": null,
+      "description": "Updates from games taking place around the league as well as highlights, injury updates and postgame interviews with players and coaches; coverage includes discussion on the latest headlines and news",
+      "category": null
+    }
+  ]
+}

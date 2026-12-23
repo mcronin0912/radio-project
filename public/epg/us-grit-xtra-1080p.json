@@ -1,0 +1,240 @@
+{
+  "slug": "us-grit-xtra-1080p",
+  "epgId": "GritXtra.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Wanted: Dead or Alive",
+      "subtitle": "Vendetta",
+      "description": "An Army officer (Harry Townes) attempts to ignite a war with Indians.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T03:15:00.000Z",
+      "title": "Run for Cover",
+      "subtitle": null,
+      "description": "An ex-convict drifter (James Cagney) and his flawed young partner (John Derek) are made sheriff and deputy of a Western town.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T03:15:00.000Z",
+      "stop": "2026-12-23T05:15:00.000Z",
+      "title": "The Oklahoma Kid",
+      "subtitle": null,
+      "description": "The outlaw son (James Cagney) of a Tulsa founder rids the town of a killer (Humphrey Bogart) who runs the saloon.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T05:15:00.000Z",
+      "stop": "2026-12-23T07:45:00.000Z",
+      "title": "True Grit",
+      "subtitle": null,
+      "description": "A teenage girl (Hailee Steinfeld) enlists the aid of a boozy, trigger-happy lawman (Jeff Bridges) to hunt down her father's killer (Josh Brolin).",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T07:45:00.000Z",
+      "stop": "2026-12-23T08:15:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Welcome Home a Stranger",
+      "description": "People in a small Western town deal with the Civil War's legacy.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T08:15:00.000Z",
+      "stop": "2026-12-23T08:45:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Trail Incident",
+      "description": "A cowhand moving a herd to market finds a lost boy.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T08:45:00.000Z",
+      "stop": "2026-12-23T09:15:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Make It Look Good",
+      "description": "A former Confederate soldier rides into a Northern town.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T09:15:00.000Z",
+      "stop": "2026-12-23T09:45:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "A Thread of Respect",
+      "description": "An immigrant tailor endures cruel jokes and malicious pranks.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T09:45:00.000Z",
+      "stop": "2026-12-23T10:15:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Deadfall",
+      "description": "A notorious gunman, fresh out of prison, is framed for a bank robbery.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T10:15:00.000Z",
+      "stop": "2026-12-23T10:45:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "The Last Raid",
+      "description": "Story of a Mexican bandit's love.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T10:45:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Raiders of Ghost City",
+      "subtitle": "The Fatal Lariat",
+      "description": null,
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "The Oklahoma Kid",
+      "subtitle": null,
+      "description": "The outlaw son (James Cagney) of a Tulsa founder rids the town of a killer (Humphrey Bogart) who runs the saloon.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Virginia City",
+      "subtitle": null,
+      "description": "A Union spy (Errol Flynn), a Rebel spy (Randolph Scott), a saloon singer (Miriam Hopkins) and an outlaw vie for a wagon train of Confederate gold in Nevada.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Man Alone",
+      "description": "An anthology series based on the novels of Zane Grey.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Hanging Fever",
+      "description": "A call for justice spawns a lynch mob.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Trouble at Tres Cruces",
+      "description": "A cowboy learns that a man has murdered his friend and confiscated the victim's ranch.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Zane Grey Theatre",
+      "subtitle": "Heritage",
+      "description": "A farmer must choose between his land and his son.",
+      "category": "Anthology"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Tombstone Territory",
+      "subtitle": "The Price on Clay's Head",
+      "description": "In self-defense, Sheriff Hollister gunned down the son of the richest rancher in the territory, who offers a $10,000 reward for Clay's death; a Marshal of a neighboring town lures the sheriff out so he, himself, can kill Clay and claim the reward.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Tombstone Territory",
+      "subtitle": "For Want of a Nail",
+      "description": "A wealthy rancher is killed and robbed of the ranch payroll; with only a horseshoe print to go by, Sheriff Hollister and Editor Claiborne set about trapping the culprit and end up meeting him in a furious fight.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "The Rifleman",
+      "subtitle": "Waste",
+      "description": "Lucas, Mark and Micah escape from bandits and take refuge in a deserted building.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "The Rifleman",
+      "subtitle": "Lou Mallory",
+      "description": "Lou Mallory, a stunning redhead, arrives in North Fork and buys the hotel.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "The Rifleman",
+      "subtitle": "Quiet Night, Deadly Night",
+      "description": "Lucas and several others are trapped in the hotel with a dangerous outlaw.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "The Rifleman",
+      "subtitle": "Death Never Rides Alone",
+      "description": "A former gunfighter arrives in North Fork with the intention of settling down.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "Bat Masterson",
+      "subtitle": "The Canvas and the Cane",
+      "description": "Bat's attempt to expose a forged painting purchased by a friend takes a dark turn when he becomes the prime suspect in the murder of an art critic.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Bat Masterson",
+      "subtitle": "Wanted ... Dead",
+      "description": "Bat places himself between a trigger-happy sheriff and a reformed gunman involved in a recent killing.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "Yancy Derringer",
+      "subtitle": "Old Dixie",
+      "description": "Yancy spends the holiday season searching for the murderer of his uncle Henry Spinner.",
+      "category": "Holiday"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Yancy Derringer",
+      "subtitle": "Two of a Kind",
+      "description": "Romilly Vale ruins Yancy's plans for a quiet evening gambling at Madame Francine's.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "The Lone Ranger",
+      "subtitle": "Spanish Gold",
+      "description": "A convict sends information concerning the whereabouts of a cache of Spanish gold to his daughter.",
+      "category": "Western"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "The Lone Ranger",
+      "subtitle": "Damsels in Distress",
+      "description": "Donning a disguise, the Lone Ranger attempts to catch a cunning European criminal.",
+      "category": "Western"
+    }
+  ]
+}

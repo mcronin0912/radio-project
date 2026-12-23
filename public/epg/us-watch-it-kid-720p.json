@@ -1,0 +1,16 @@
+{
+  "slug": "us-watch-it-kid-720p",
+  "epgId": "WatchitKID.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Watch it Kid",
+      "subtitle": null,
+      "description": "Classic pop culture cartoons and anime for kids big and small.",
+      "category": "Kids + Family"
+    }
+  ]
+}

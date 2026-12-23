@@ -5,6 +5,7 @@
  */
 
 import stationsData from "../stations-from-api.json";
+import stationsUsData from "../stations-us.json";
 import stationsContent from "../stations-content.json";
 import curatedStationsSeed from "../stations.json";
 import longTailStationsContent from "../stations-content-longtail.json";
@@ -79,7 +80,10 @@ let stationsCache: Station[] | null = null;
 
 export function getStations(): Station[] {
   if (!stationsCache) {
-    stationsCache = (stationsData as StationRow[]).map((row) => toStation(row));
+    stationsCache = [
+      ...(stationsData as StationRow[]),
+      ...(stationsUsData as StationRow[]),
+    ].map((row) => toStation(row));
   }
   return stationsCache;
 }
@@ -238,7 +242,7 @@ export function filterStations(options: {
 }
 
 export function getFilterOptions(): { states: string[]; genres: string[] } {
-  const stations = getStations();
+  const stations = (stationsData as StationRow[]).map((row) => toStation(row));
   const stateCounts: Record<string, number> = {};
   const genreCounts: Record<string, number> = {};
   for (const s of stations) {

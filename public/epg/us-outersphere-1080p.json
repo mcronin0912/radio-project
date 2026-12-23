@@ -1,0 +1,112 @@
+{
+  "slug": "us-outersphere-1080p",
+  "epgId": "OuterSphere.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:32:08.000Z",
+      "stop": "2026-12-23T02:53:31.000Z",
+      "title": "Snowpiercer",
+      "subtitle": null,
+      "description": "After a failed global-warming experiment, a post-apocalyptic Ice Age has killed off nearly all life on Earth.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T02:53:31.000Z",
+      "stop": "2026-12-23T04:43:55.000Z",
+      "title": "The Thaw",
+      "subtitle": null,
+      "description": "An expedition to the Arctic discovers that a melting polar ice cap has released a deadly prehistoric parasite.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T04:43:55.000Z",
+      "stop": "2026-12-23T06:15:24.000Z",
+      "title": "Snow Falls",
+      "subtitle": null,
+      "description": "After a winter storm strands five friends in a remote cabin, disorientation slowly claims their sanity.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T06:15:24.000Z",
+      "stop": "2026-12-23T08:00:26.000Z",
+      "title": "Snowmageddon",
+      "subtitle": null,
+      "description": "An Alaskan family receives a mysterious snow globe that causes a global catastrophe.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T08:00:26.000Z",
+      "stop": "2026-12-23T10:21:50.000Z",
+      "title": "Snowpiercer",
+      "subtitle": null,
+      "description": "After a failed global-warming experiment, a post-apocalyptic Ice Age has killed off nearly all life on Earth.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T10:21:50.000Z",
+      "stop": "2026-12-23T12:12:13.000Z",
+      "title": "The Thaw",
+      "subtitle": null,
+      "description": "An expedition to the Arctic discovers that a melting polar ice cap has released a deadly prehistoric parasite.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T12:12:13.000Z",
+      "stop": "2026-12-23T13:43:42.000Z",
+      "title": "Snow Falls",
+      "subtitle": null,
+      "description": "After a winter storm strands five friends in a remote cabin, disorientation slowly claims their sanity.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T13:43:42.000Z",
+      "stop": "2026-12-23T15:28:30.000Z",
+      "title": "Snowmageddon",
+      "subtitle": null,
+      "description": "An Alaskan family receives a mysterious snow globe that causes a global catastrophe.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T15:28:30.000Z",
+      "stop": "2026-12-23T17:10:30.000Z",
+      "title": "Silent Night, Deadly Night 3: Better Watch Out!",
+      "subtitle": null,
+      "description": "Comatose Ricky Caldwell reawakens and begins to stalk a blind woman, with whom he shares a psychic connection.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T17:10:30.000Z",
+      "stop": "2026-12-23T18:49:25.000Z",
+      "title": "Silent Night, Deadly Night 4: Initiation",
+      "subtitle": null,
+      "description": "A reporter investigating the bizarre death of a woman finds herself mixed up in a cult of witches.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T18:49:25.000Z",
+      "stop": "2026-12-23T20:28:41.000Z",
+      "title": "Silent Night, Deadly Night 5: The Toy Maker",
+      "subtitle": null,
+      "description": "An elderly toy maker and his son make killer toys designed to kill their customers, children.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T20:28:41.000Z",
+      "stop": "2026-12-23T22:18:39.000Z",
+      "title": "Silent Night",
+      "subtitle": null,
+      "description": "A small-town sheriff and his deputy search for a killer Santa on Christmas Eve.",
+      "category": "Adrenaline + Sci-Fi"
+    },
+    {
+      "start": "2026-12-23T22:18:39.000Z",
+      "stop": "2026-12-24T00:27:59.000Z",
+      "title": "Let Me In",
+      "subtitle": null,
+      "description": "Bullied Owen finds love and revenge through Abby, a beautiful but peculiar girl who is also a vampire.",
+      "category": "Adrenaline + Sci-Fi"
+    }
+  ]
+}

@@ -14,6 +14,8 @@ import {
 import type { Channel } from "@/lib/channels";
 import { useTvFavourites } from "@/lib/tv-favourites-context";
 import { usePlayer } from "@/lib/player-context";
+import { useCountry } from "@/lib/country-context";
+import { channelCatalogPath } from "@/lib/country";
 
 const BASE = process.env.NEXT_PUBLIC_BASE_PATH ?? "";
 
@@ -35,11 +37,12 @@ function toChannel(row: ChannelRow): Channel {
 
 export function TvHomePageClient() {
   const { favourites, ready: favouritesReady } = useTvFavourites();
+  const { country } = useCountry();
   const { openTvModal } = usePlayer();
   const [channels, setChannels] = useState<Channel[]>([]);
   const [loading, setLoading] = useState(true);
   const [allChannels, setAllChannels] = useState<ChannelRow[] | null>(null);
-  const [favouritesDefaultApplied, setFavouritesDefaultApplied] = useState(false);
+  const [favouritesDefaultCountry, setFavouritesDefaultCountry] = useState<string | null>(null);
   const [filters, setFilters] = useState<ChannelFilterState>({
     search: "",
     category: "",
@@ -48,26 +51,43 @@ export function TvHomePageClient() {
     favouritesOnly: true,
   });
 
-  // Favourites load after first paint. Decide the default only once that
-  // read finishes, so an empty initial set does not flash the full list.
-  if (favouritesReady && !favouritesDefaultApplied) {
-    setFavouritesDefaultApplied(true);
-    if (favourites.size === 0) {
-      setFilters((prev) =>
-        prev.favouritesOnly ? { ...prev, favouritesOnly: false } : prev
-      );
-    }
+  // Favourites load after first paint. Default to Favourites only when this
+  // country's catalog actually contains a saved channel.
+  if (favouritesReady && allChannels && favouritesDefaultCountry !== country) {
+    setFavouritesDefaultCountry(country);
+    const hasCatalogFavourite = allChannels.some((row) => favourites.has(row.slug));
+    setFilters((prev) => ({
+      ...prev,
+      favouritesOnly: hasCatalogFavourite,
+    }));
   }
 
   useEffect(() => {
-    fetch(`${BASE}/channels-from-api.json`)
+    let cancelled = false;
+    setAllChannels(null);
+    setLoading(true);
+    setFilters((prev) => ({
+      ...prev,
+      search: "",
+      category: "",
+      network: "",
+      state: "",
+    }));
+    fetch(`${BASE}${channelCatalogPath(country)}`)
       .then((r) => r.json())
-      .then((data) => setAllChannels(Array.isArray(data) ? data : []))
-      .catch(() => setAllChannels([]));
-  }, []);
+      .then((data) => {
+        if (!cancelled) setAllChannels(Array.isArray(data) ? data : []);
+      })
+      .catch(() => {
+        if (!cancelled) setAllChannels([]);
+      });
+    return () => {
+      cancelled = true;
+    };
+  }, [country]);
 
   const applyFilters = useCallback(() => {
-    if (!allChannels || !favouritesDefaultApplied) {
+    if (!allChannels || favouritesDefaultCountry !== country) {
       setLoading(true);
       return;
     }
@@ -82,7 +102,7 @@ export function TvHomePageClient() {
       filtered = filtered.filter((r) => favourites.has(r.slug));
     }
     setChannels(filtered.map((r) => toChannel(r)));
-  }, [allChannels, filters, favourites, favouritesDefaultApplied]);
+  }, [allChannels, filters, favourites, favouritesDefaultCountry, country]);
 
   useEffect(() => {
     applyFilters();
@@ -108,7 +128,10 @@ export function TvHomePageClient() {
         states={filterOptions.states}
         filters={filters}
         onFiltersChange={setFilters}
-        hasFavourites={!favouritesDefaultApplied || favourites.size > 0}
+        hasFavourites={
+          favouritesDefaultCountry !== country ||
+          (allChannels ?? []).some((row) => favourites.has(row.slug))
+        }
         className="mb-6"
       />
       {loading ? (

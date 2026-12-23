@@ -1,0 +1,152 @@
+{
+  "slug": "us-documentary-1080p",
+  "epgId": "DocumentaryPlus.us@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:48.000Z",
+      "stop": "2026-12-23T02:00:22.000Z",
+      "title": "Behind the Beard: Making Santa Real",
+      "subtitle": null,
+      "description": "Professional Santas share the childhood memories, chance moments and deep purpose behind wearing the red suit.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T02:00:22.000Z",
+      "stop": "2026-12-23T02:26:32.000Z",
+      "title": "The Bird in My Backyard",
+      "subtitle": null,
+      "description": "Citizen scientist Eric Pittman tracks two Anna's hummingbirds raising their young in his urban garden.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T02:26:32.000Z",
+      "stop": "2026-12-23T04:16:17.000Z",
+      "title": "The Bastard King",
+      "subtitle": null,
+      "description": "The Bastard King chronicles the life of a lion from cub to King - battling against an unimaginable enemy.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T04:16:17.000Z",
+      "stop": "2026-12-23T04:34:20.000Z",
+      "title": "Shaba",
+      "subtitle": null,
+      "description": "Orphaned elephant Shaba finds love and infinite provision in northern Kenya, building a new future for her.",
+      "category": "Short"
+    },
+    {
+      "start": "2026-12-23T04:34:20.000Z",
+      "stop": "2026-12-23T05:58:02.000Z",
+      "title": "Designer Shit",
+      "subtitle": null,
+      "description": "Saffron Cassaday uses her partner's stool to treat her chronic colitis in a funny, raw medical documentary.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T05:58:02.000Z",
+      "stop": "2026-12-23T07:53:55.000Z",
+      "title": "A Man with Sole: The Impact of Kenneth Cole",
+      "subtitle": null,
+      "description": "Explores the life, career, and activism of Kenneth Cole.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T07:53:55.000Z",
+      "stop": "2026-12-23T09:11:26.000Z",
+      "title": "Vanished: The Heather Elvis Case",
+      "subtitle": "Vanished: Part 1",
+      "description": "In 2013, 20-year-old Heather Elvis disappears from Myrtle Beach, South Carolina, sparking a complex...",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T09:11:26.000Z",
+      "stop": "2026-12-23T10:00:18.000Z",
+      "title": "Vanished: The Heather Elvis Case",
+      "subtitle": "Vanished: Part 2",
+      "description": "In 2013, 20-year-old Heather Elvis disappears from Myrtle Beach, South Carolina, sparking a complex...",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T10:00:18.000Z",
+      "stop": "2026-12-23T11:09:01.000Z",
+      "title": "Vanished: The Heather Elvis Case",
+      "subtitle": "Vanished: Part 3",
+      "description": "In 2013, 20-year-old Heather Elvis disappears from Myrtle Beach, South Carolina, sparking a complex...",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T11:09:01.000Z",
+      "stop": "2026-12-23T13:04:55.000Z",
+      "title": "A Cursed Man",
+      "subtitle": null,
+      "description": "A documentary filmmaker seeks magic practitioners to put a curse on him.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T13:04:55.000Z",
+      "stop": "2026-12-23T14:36:29.000Z",
+      "title": "Trapped",
+      "subtitle": null,
+      "description": "A diver races to rescue a ship's cook trapped alive underwater for three days in a sunken vessel.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T14:36:29.000Z",
+      "stop": "2026-12-23T16:37:25.000Z",
+      "title": "The Assassination and Mrs. Paine",
+      "subtitle": null,
+      "description": "A key witness to JFK's assassination confronts decades of suspicion surrounding Lee Harvey Oswald.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T16:37:25.000Z",
+      "stop": "2026-12-23T17:32:25.000Z",
+      "title": "The Assassination of Charlie Kirk",
+      "subtitle": null,
+      "description": "Polarisation's deadly cost: Media, power & fear shatter America in the wake of political violence.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T17:32:25.000Z",
+      "stop": "2026-12-23T18:06:00.000Z",
+      "title": "Haiti On Fire",
+      "subtitle": null,
+      "description": "Haiti on Fire chronicles Haiti’s descent into violence and chaos.",
+      "category": "Short"
+    },
+    {
+      "start": "2026-12-23T18:06:00.000Z",
+      "stop": "2026-12-23T19:51:53.000Z",
+      "title": "Sweet Micky for President",
+      "subtitle": null,
+      "description": "Music and politics collide when music star, Pras Michel of the Fugees, returns to his homeland of Haiti.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T19:51:53.000Z",
+      "stop": "2026-12-23T21:41:31.000Z",
+      "title": "The Disappearance of Captain Nairac",
+      "subtitle": null,
+      "description": "An ex-IRA member searches for the remains of a British Army captain abducted and killed in 1977.",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T21:41:31.000Z",
+      "stop": "2026-12-23T23:38:49.000Z",
+      "title": "Praying for Armageddon",
+      "subtitle": null,
+      "description": "An investigation into evangelical movements shaping U.S. politics and Middle East policy through prophecy.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T23:38:49.000Z",
+      "stop": "2026-12-24T01:26:30.000Z",
+      "title": "40 Watts From Nowhere",
+      "subtitle": null,
+      "description": "Frustrated by commercial radio in the ’90s, a music-loving legal secretary builds one out of her LA apartment.",
+      "category": "Documentary"
+    }
+  ]
+}

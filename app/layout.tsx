@@ -5,6 +5,7 @@ import { PlayerProvider } from "@/lib/player-context";
 import { FavouritesProvider } from "@/lib/favourites-context";
 import { TvFavouritesProvider } from "@/lib/tv-favourites-context";
 import { ProjectModeProvider } from "@/lib/project-mode-context";
+import { CountryProvider } from "@/lib/country-context";
 import { PlayerBar } from "@/components/player/PlayerBar";
 import { TvChannelModalHost } from "@/components/channels/TvChannelModalHost";
 import { PWARegister } from "@/components/PWARegister";
@@ -84,9 +85,11 @@ export default function RootLayout({
           <FavouritesProvider>
             <TvFavouritesProvider>
               <ProjectModeProvider>
-                {children}
-                <TvChannelModalHost />
-                <PlayerBar />
+                <CountryProvider>
+                  {children}
+                  <TvChannelModalHost />
+                  <PlayerBar />
+                </CountryProvider>
               </ProjectModeProvider>
             </TvFavouritesProvider>
           </FavouritesProvider>

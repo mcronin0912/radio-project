@@ -293,6 +293,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   const intendedPlayingRef = useRef(false);
   const reconnectTimeoutRef = useRef<number | null>(null);
   const reconnectAttemptRef = useRef(0);
+  const tvStartupTimeoutRef = useRef<number | null>(null);
   const volumeRef = useRef(1);
   const scheduleReconnectRef = useRef<(() => void) | null>(null);
   const mediaRef = useRef<PlaybackMedia | null>(null);
@@ -384,6 +385,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
       if (isHlsUrl(streamUrl)) {
         if (Hls.isSupported()) {
+          const isVideo = el instanceof HTMLVideoElement;
           const hls = new Hls({
             enableWorker: true,
             // lowLatencyMode breaks a number of AU live playlists
@@ -391,6 +393,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
             capLevelToPlayerSize: false,
             backBufferLength: 90,
             maxBufferLength: 30,
+            // Many US masters list the lowest rendition first. Start TV on a
+            // higher estimate so the picture does not open at 224p.
+            ...(isVideo
+              ? {
+                  abrEwmaDefaultEstimate: 4_000_000,
+                  abrEwmaDefaultEstimateMax: 6_000_000,
+                }
+              : {}),
           });
           hlsRef.current = hls;
           hls.subtitleDisplay = false;
@@ -408,10 +418,17 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
             }
             void el.play().catch(onPlayFailed);
           });
+          let fatalNetworkErrors = 0;
           hls.on(Hls.Events.ERROR, (_event, data) => {
             if (!data.fatal) return;
             console.warn("HLS fatal error", data.type, data.details);
             if (data.type === Hls.ErrorTypes.NETWORK_ERROR) {
+              fatalNetworkErrors += 1;
+              // A blocked playlist never recovers by reloading forever.
+              if (el.readyState < 2 && fatalNetworkErrors >= 2) {
+                onPlayFailed(data);
+                return;
+              }
               hls.startLoad();
               return;
             }
@@ -445,6 +462,13 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
   useEffect(() => {
     volumeRef.current = volume;
   }, [volume]);
+
+  const clearTvStartupTimer = useCallback(() => {
+    if (tvStartupTimeoutRef.current != null) {
+      clearTimeout(tvStartupTimeoutRef.current);
+      tvStartupTimeoutRef.current = null;
+    }
+  }, []);
 
   const clearReconnectTimer = useCallback(() => {
     if (reconnectTimeoutRef.current != null) {
@@ -518,6 +542,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
   const pause = useCallback(() => {
     if (airplayModeRef.current) void desktopAirPlay()?.stop();
+    clearTvStartupTimer();
     clearReconnectTimer();
     reconnectAttemptRef.current = 0;
     intendedPlayingRef.current = false;
@@ -529,7 +554,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     const current = mediaRef.current;
     if (current?.kind === "radio") persistRadio(current.station, false);
     if (current?.kind === "tv") persistTv(current.channel, false);
-  }, [clearReconnectTimer, destroyHls, stopAudioElement, stopVideoElement]);
+  }, [clearReconnectTimer, clearTvStartupTimer, destroyHls, stopAudioElement, stopVideoElement]);
 
   const play = useCallback(
     (s: Station) => {
@@ -619,6 +644,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
         setError("Stream URL not available");
         return;
       }
+      clearTvStartupTimer();
       clearReconnectTimer();
       reconnectAttemptRef.current = 0;
       intendedPlayingRef.current = true;
@@ -651,10 +677,14 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
       const onPlayFailed = (err: unknown) => {
         console.error("Video playback failed:", err);
-        if (intendedPlayingRef.current && c.streamUrl) {
+        const started = video.readyState >= 2 && video.videoWidth > 0;
+        if (intendedPlayingRef.current && started && c.streamUrl) {
           scheduleReconnectRef.current?.();
           return;
         }
+        clearTvStartupTimer();
+        intendedPlayingRef.current = false;
+        destroyHls();
         setError("Stream unavailable");
         setIsPlaying(false);
         setIsReconnecting(false);
@@ -663,17 +693,26 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
 
       attachSource(video, c.streamUrl, onPlayFailed);
       setIsPlaying(true);
+      tvStartupTimeoutRef.current = window.setTimeout(() => {
+        tvStartupTimeoutRef.current = null;
+        if (!intendedPlayingRef.current) return;
+        if (video.readyState >= 2 && video.videoWidth > 0) return;
+        onPlayFailed(new Error("Stream startup timeout"));
+      }, 12000);
 
       // One more place+play after layout in case the host registered mid-attach.
       requestAnimationFrame(() => {
         placeVideo();
         if (intendedPlayingRef.current && video.paused) {
-          void video.play().catch(onPlayFailed);
+          void video.play().catch(() => {
+            /* Autoplay can reject until the first frame is ready. */
+          });
         }
       });
     },
     [
       clearReconnectTimer,
+      clearTvStartupTimer,
       destroyHls,
       stopAudioElement,
       placeVideo,
@@ -1086,7 +1125,8 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
       const locationLine = [station.city?.trim(), station.state?.trim()]
         .filter(Boolean)
         .join(", ");
-      const artist = locationLine || "Australia";
+      const artist =
+        locationLine || (station.slug.startsWith("us-") ? "United States" : "Australia");
       const cs = station.callsign?.trim() ?? "";
       const nameLow = station.name.toLowerCase();
       const csLow = cs.toLowerCase();
@@ -1112,7 +1152,7 @@ export function PlayerProvider({ children }: { children: React.ReactNode }) {
     const channel = media.channel;
     const artist =
       [channel.network, channel.state].filter(Boolean).join(" · ") ||
-      "Australian TV";
+      channel.slug.startsWith("us-") ? "American TV" : "Australian TV";
     try {
       navigator.mediaSession.metadata = new MediaMetadata({
         title: channel.name,

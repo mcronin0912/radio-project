@@ -1,0 +1,160 @@
+{
+  "slug": "us-runtime-espanol-720p",
+  "epgId": "RuntimeEspanol.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Hemingway",
+      "subtitle": null,
+      "description": "Tras la muerte del propietario del imperio editorial Hemingway, su familia está interesada en su herencia. Sin embargo, rápidamente se enteran de una estipulación en el testamento: deben dejar de lado sus problemas y reparar la brecha que los divide en 8 horas, o no heredarán nada.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-22T23:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Hemingway",
+      "subtitle": null,
+      "description": "Tras la muerte del propietario del imperio editorial Hemingway, su familia está interesada en su herencia. Sin embargo, rápidamente se enteran de una estipulación en el testamento: deben dejar de lado sus problemas y reparar la brecha que los divide en 8 horas, o no heredarán nada.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:45:00.000Z",
+      "title": "Apartamento 12",
+      "subtitle": null,
+      "description": "Un artista encuentra su vida patas arriba de repente cuando su exposición se cancela y su novia lo deja.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T02:45:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Felices 140",
+      "subtitle": null,
+      "description": "Elia cumple 40 años y, para celebrarlo, reune en una lujosa casa rural a amigos y familiares. Tiene que decirles algo muy importante que hara que el ambiente empiece a enrarecerse...",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Fuera del Menú",
+      "subtitle": null,
+      "description": "Una chef luchadora conocida por la mejor comida auténtica de todo el suroeste se enamora del improbable heredero de una franquicia de comida rápida mexicana.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:45:00.000Z",
+      "title": "Vos",
+      "subtitle": null,
+      "description": "Una comedia sobre el amor y la amistad, entre la verdad y la ficción, narrada a través de un juego entre cuatro personajes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T08:45:00.000Z",
+      "stop": "2026-12-23T10:45:00.000Z",
+      "title": "Fuera del Menú",
+      "subtitle": null,
+      "description": "Una chef luchadora conocida por la mejor comida auténtica de todo el suroeste se enamora del improbable heredero de una franquicia de comida rápida mexicana.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T10:45:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Una sorpresa real",
+      "subtitle": null,
+      "description": "Cuando el novio de Riley, Mandla, la invita a Sudáfrica para conocer a su familia, ella se sorprende al descubrir que él es un príncipe. La noticia pone en peligro la confianza de Riley en Mandla.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T14:15:00.000Z",
+      "title": "Navidad en Wolf Creek",
+      "subtitle": null,
+      "description": "Cuando el reno y la estrella de la obra navideña desaparecen, la nueva pareja Sam y Austin se propone salvar la Navidad y su relación.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T14:15:00.000Z",
+      "stop": "2026-12-23T15:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 48",
+      "description": "“El Tigre” y Octavio terminan en la cárcel. Ricardo asume la mina, lo que molesta a Johns, quien intenta engañarlo. Ese día, Paula y Alejandro consolidan su relación. Luego, Alejandro toma el control de la mina, pero aparece “El Pelusa”, un cacique que busca dominarla mediante amenazas, desatando un nuevo conflicto por el poder.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T15:15:00.000Z",
+      "stop": "2026-12-23T16:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 49",
+      "description": "El remate de esmeraldas se lleva a cabo en la casa de Octavio y con la intención de quitar a Jose Alejandro de su camino, los socios de su hermano comienzan un tiroteo, en el cual resulta herida Carolina.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T16:15:00.000Z",
+      "stop": "2026-12-23T17:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 50",
+      "description": "Octavio gana la confianza de “El Tigre” mientras se impulsa un proceso de paz en la región. “Pelusa” lo sabotea envenenando a los invitados, incluido Javier. Olga intenta adoptar, y Johns planea inundar el mercado con esmeraldas falsas para frenar las exportaciones, desatando nuevas tensiones en La Victoria.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T17:15:00.000Z",
+      "stop": "2026-12-23T18:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 51",
+      "description": "Olga intenta recuperarse de la muerte de su esposo, sin embargo, el ICBF le quita los niños a Olga. Tras el suceso en el tratado de paz, todos culpan a Octavio por el envenenamiento, todo esto manipulado por “Pelusa”, quien también quiere secuestrar a José Alejandro. Finalmente, Octavio se venga de la muerte de su abuelo quemando al “Tigre”.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T18:15:00.000Z",
+      "stop": "2026-12-23T19:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 52",
+      "description": "José Alejandro empieza a sospechar de “El Pelusa”. Mientras tanto, el Ministro y Ricardo, crean estrategias para mejorar el mercado de las esmeraldas. Al mismo tiempo, Esmeralda se entera que va a ser abuela. Finalmente, Olga, logra quedarse con los niños, el mayor de ellos le exige trabajar en la mina. Esa noche y sin premeditarlo, Octavio es apuñalado en la cárcel.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T19:15:00.000Z",
+      "stop": "2026-12-23T20:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 53",
+      "description": "Octavio sobrevive al atentado en su contra, enterándose que ha sido “El Pelusa” quien ha dado la orden de asesinarlo. Al mismo tiempo, Paula abandona a José Alejandro, al creer que el bebé de Carolina es de él. Más adelante, Paula recibe una carta de su papá, donde le indica cómo encontrar caletas llenas de dinero que le ha dejado.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T20:15:00.000Z",
+      "stop": "2026-12-23T21:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 54",
+      "description": "La policía busca a Pelusa, pero él se oculta con poder y dinero. Octavio descubre que será padre de una prostituta en prisión. Alejandro logra liberarlo y luego pide matrimonio a Carolina. Johns es capturado por secuestro y contrabando. Paula es traicionada por Bocadillo, quien la secuestra y roba el dinero que su padre le dejó en las caletas.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T21:15:00.000Z",
+      "stop": "2026-12-23T22:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 55",
+      "description": "José Alejando, empiezan a buscar a Paula por todas partes, sin embargo, es rescatada por José Alejandro, quien mata a bocadillo. Por otra parte, Olga continúa teniendo problemas con uno de sus hijos adoptivos.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T22:15:00.000Z",
+      "stop": "2026-12-23T23:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 56",
+      "description": "Carolina es víctima de un intento de secuestro, sin embargo, es rescatada por Octavio. Mientras tanto, los problemas continúan con las esmeraldas al ser saboteados los procesos en los que interviene “Pelusa”.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T23:15:00.000Z",
+      "stop": "2026-12-24T00:15:00.000Z",
+      "title": "Esmeraldas",
+      "subtitle": "Episodio 57",
+      "description": "Jeremías es capturado por participar en el robo de unas esmeraldas. Al mismo tiempo, todos acosan a Octavio por la desaparición de Xiomara, quien dice tener un hijo de él, allí Carolina se entera de la situación y le termina. Más adelante, Octavio planea acabar con la propuesta de entrar a la bolsa el mercado de las esmeraldas, traicionando a los Guerrero.",
+      "category": "En Español"
+    }
+  ]
+}

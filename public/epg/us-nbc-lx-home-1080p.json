@@ -1,0 +1,480 @@
+{
+  "slug": "us-nbc-lx-home-1080p",
+  "epgId": "200#99991651",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:27:00.000Z",
+      "stop": "2026-12-23T00:53:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Dream Homes for Sale",
+      "description": "A house inspired by Barbie; an entertainers dream on the Upper West Side.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T00:53:00.000Z",
+      "stop": "2026-12-23T01:18:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Designed to Impress",
+      "description": "An art deco-inspired abode in Inwood.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:18:00.000Z",
+      "stop": "2026-12-23T01:44:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design Tastemakers",
+      "description": "Inside the home of a fashion tastemaker in Soho; a power couple of Los Angeles design.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:44:00.000Z",
+      "stop": "2026-12-23T02:09:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Reimagined Classics",
+      "description": "Celebrity hairstylist and entrepreneur Frederic Fekkai shows off his classic Fifth Avenue apartment.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:09:00.000Z",
+      "stop": "2026-12-23T02:35:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Power Brokers",
+      "description": "Some of real estate's biggest power brokers show off palatial homes in New York, Los Angeles and Hawaii.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:35:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Best of Spring Settings",
+      "description": "Fabulous homes that celebrate the best parts of being outside.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:26:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Unexpected Twists",
+      "description": "Bright color and lush texture in design, from a sprawling Park Avenue apartment to a Brooklyn townhouse; at home with the owners of the West Village eatery Don Angie.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:26:00.000Z",
+      "stop": "2026-12-23T03:51:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Fun With Design",
+      "description": "Homes that aren't afraid to take chances, and offer warm and welcoming spaces with color, pattern and plenty of natural light.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:51:00.000Z",
+      "stop": "2026-12-23T04:17:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Fresh and Personal Design",
+      "description": "Food stylist and cookbook author Mariana Velasquez's work loft.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:17:00.000Z",
+      "stop": "2026-12-23T04:42:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Stunning Spaces",
+      "description": "Kristen Jordan shows off her newest listing -- a Gilded Age townhouse in Midtown.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:42:00.000Z",
+      "stop": "2026-12-23T05:08:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Starry Retreats",
+      "description": "Toasting in Nolita; floating in the Miami sun; exploring the Hollywood home of Vivica A. Fox.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:08:00.000Z",
+      "stop": "2026-12-23T05:33:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Only in New York",
+      "description": "Dancing with Tyler Whitman at his listing in Brooklyn; Leah McSweeney offers a tour of her downtown apartment.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:33:00.000Z",
+      "stop": "2026-12-23T05:59:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Unique Styles",
+      "description": "Amazing details and stunning decor in Los Feliz, Calif.; a mind-bending artist's loft; how an artist combined his creations with the original details of his townhouse.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:59:00.000Z",
+      "stop": "2026-12-23T06:24:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Taste of California",
+      "description": "Shining the spotlight on California living and design, including the former home of French Montana in Calabasas, Calif.; a special trip to Catalina Island, Calif.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:59:00.000Z",
+      "stop": "2026-12-23T06:24:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Taste of California",
+      "description": "Shining the spotlight on California living and design, including the former home of French Montana in Calabasas, Calif.; a special trip to Catalina Island, Calif.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:24:00.000Z",
+      "stop": "2026-12-23T06:50:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Summer Vibes",
+      "description": "The apartment of reality star Paige DeSorbo; chef and television personality Anne Burrell makes a snack at her Brooklyn loft.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:50:00.000Z",
+      "stop": "2026-12-23T07:15:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Impressive Interiors",
+      "description": "Unique homes and interiors designed to impress from New York to Los Angeles.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:15:00.000Z",
+      "stop": "2026-12-23T07:41:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Townhouses of NYC",
+      "description": "Townhouse living in New York.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:41:00.000Z",
+      "stop": "2026-12-23T08:06:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Sunny Design",
+      "description": "Bright and airy homes in New York and Los Angeles, including an amazing Park Avenue penthouse with a pool.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:06:00.000Z",
+      "stop": "2026-12-23T08:32:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Interior Infatuation",
+      "description": "The best in interior design, architecture and real estate from coast to coast.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:32:00.000Z",
+      "stop": "2026-12-23T08:57:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Season Fifteen Premiere",
+      "description": "Unique homes and luxurious living.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:57:00.000Z",
+      "stop": "2026-12-23T09:23:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Divine Inside and Out",
+      "description": "Touring architecture in Brooklyn, N.Y., and the home and garden of hairstylist Sam McKnight.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:23:00.000Z",
+      "stop": "2026-12-23T09:48:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Spotlight on Manhattan Living",
+      "description": "Unique homes filled with glamour.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:48:00.000Z",
+      "stop": "2026-12-23T10:14:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Living Large in NY and LA",
+      "description": "Extraordinary homes on both coasts including a Tribeca penthouse with a pool and a resort-style home in Los Angeles.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:14:00.000Z",
+      "stop": "2026-12-23T10:39:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Dream Dwellings",
+      "description": "A classic Upper West pre-war home; a modern renovation of a classic and dreamy Paris home.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:39:00.000Z",
+      "stop": "2026-12-23T11:05:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Eclectic Energy",
+      "description": "Eclectic and personal design visions in Paris, London, Los Angeles and New York; the home of author Marie Lu.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:05:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Self Made Design",
+      "description": "Personalized design inspired by love, innovation, art and family.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T11:56:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Elegant Design Eye",
+      "description": "Design drama in the sky; an elegant Paris apartment filled with original detail.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:56:00.000Z",
+      "stop": "2026-12-23T12:21:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design and Art",
+      "description": "Exploring a unique Paris atelier that is an ode to artistic expression.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:56:00.000Z",
+      "stop": "2026-12-23T12:21:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design and Art",
+      "description": "Exploring a unique Paris atelier that is an ode to artistic expression.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:21:00.000Z",
+      "stop": "2026-12-23T12:47:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Indoor Surprises, Outdoor Delights",
+      "description": "Impressive indoor-outdoor dream homes in New York and Los Angeles.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:47:00.000Z",
+      "stop": "2026-12-23T13:12:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Reimagined Dream Homes",
+      "description": "Traditional homes made new in Brooklyn and Los Angeles, and on Park Avenue.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:12:00.000Z",
+      "stop": "2026-12-23T13:38:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Dramatic Dwellings",
+      "description": "European elegance on the Upper West Side; sky-high luxury in a unique penthouse.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:38:00.000Z",
+      "stop": "2026-12-23T14:03:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Unforgettable Abodes",
+      "description": "Exploring unforgettable design, from a spacious TriBeCa condo to a pre-war penthouse on the Upper East Side.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:03:00.000Z",
+      "stop": "2026-12-23T14:29:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "NY Design",
+      "description": "Unique homes demonstrate New York living at its best and most stylish.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:29:00.000Z",
+      "stop": "2026-12-23T14:54:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Creative Design",
+      "description": "A classic townhouse enhanced through design; a look inside a bold yet cozy Greenwich Village apartment.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:54:00.000Z",
+      "stop": "2026-12-23T15:20:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Elegant Abodes",
+      "description": "Stunning homes and bright personalities from New York to Connecticut to LA.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:20:00.000Z",
+      "stop": "2026-12-23T15:45:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Unique Living",
+      "description": "Striking architecture and design whimsy at showstopping homes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:45:00.000Z",
+      "stop": "2026-12-23T16:11:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Happy Homes",
+      "description": "An updated midcentury in Montclair; a content creator's West Hollywood abode.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:11:00.000Z",
+      "stop": "2026-12-23T16:36:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Impressive Living",
+      "description": "A grand Renaissance Revival home on the Upper East Side; a sprawling tri-level Bel Air estate.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:36:00.000Z",
+      "stop": "2026-12-23T17:02:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Showstopping Spaces",
+      "description": "A cinematic oceanfront estate in Encinitas; a loft in Nolita designed for entertaining.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:02:00.000Z",
+      "stop": "2026-12-23T17:27:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design Drama and Elegance",
+      "description": "A unique home dubbed the urban treehouse; a stylish apartment on the Upper West Side.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:27:00.000Z",
+      "stop": "2026-12-23T17:53:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Creative Interiors",
+      "description": "Inside the inspiring homes of a bestselling author, a film producer and a Brooklyn artist.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:53:00.000Z",
+      "stop": "2026-12-23T18:18:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Cinematic Design",
+      "description": "Whimsy and elegance in Midtown; the dramatic home of an Oscar-winning production designer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:53:00.000Z",
+      "stop": "2026-12-23T18:18:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Cinematic Design",
+      "description": "Whimsy and elegance in Midtown; the dramatic home of an Oscar-winning production designer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:18:00.000Z",
+      "stop": "2026-12-23T18:44:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Delicious Design",
+      "description": "A stylish penthouse in NoMad.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:44:00.000Z",
+      "stop": "2026-12-23T19:09:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Stylish Surprises",
+      "description": "Sleek sophistication at a West Village townhouse; European elegance in a SoHo loft.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:09:00.000Z",
+      "stop": "2026-12-23T19:35:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Amazing Abodes",
+      "description": "A jaw-dropping estate in Pasadena.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:35:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Best of Cali Dream Homes",
+      "description": "A stunning compound in Bel-Air.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:26:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Styled Sanctuaries",
+      "description": "A modern, light-filled take on the TriBeCa loft; a renovated classic in Harlem.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:26:00.000Z",
+      "stop": "2026-12-23T20:51:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Designed to Impress",
+      "description": "A downtown art fixture; the duplex penthouse featured on \"Succession\"; actor and producer Charles Michael Davis' home in the Hollywood Hills.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:51:00.000Z",
+      "stop": "2026-12-23T21:17:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Modern Marvels",
+      "description": "Indoor-outdoor living in Kips Bay and New Orleans; a downtown architectural gem.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:17:00.000Z",
+      "stop": "2026-12-23T21:42:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "One-of-a-Kind Homes",
+      "description": "Indoor-outdoor living at a West Village triplex; ocean views and more at a Santa Monica dream home.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:42:00.000Z",
+      "stop": "2026-12-23T22:08:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design Stories",
+      "description": "Havana on the Hudson in Washington Heights; a vibrant townhouse in the West Village.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:08:00.000Z",
+      "stop": "2026-12-23T22:33:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Design Showstoppers",
+      "description": "Sophistication on Park Avenue; a penthouse in FiDi; one of pop culture's most famous homes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:33:00.000Z",
+      "stop": "2026-12-23T22:59:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Living Al Fresco",
+      "description": "A sculptural Venice home; an exclusive look inside a Brooklyn penthouse with people at Real Simple.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:59:00.000Z",
+      "stop": "2026-12-23T23:24:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Astounding Abodes",
+      "description": "A sky-high penthouse in Midtown; the TriBeCa duplex of an innovative designer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:24:00.000Z",
+      "stop": "2026-12-23T23:50:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Designer Flourishes",
+      "description": "Eclectic living in Williamsburg; an ultra-modern estate in Calabasas.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:50:00.000Z",
+      "stop": "2026-12-24T00:15:00.000Z",
+      "title": "Open House NYC",
+      "subtitle": "Dreamy Domiciles",
+      "description": "A deliciously designed penthouse with views for days; an indoor-outdoor dream home in California.",
+      "category": null
+    }
+  ]
+}

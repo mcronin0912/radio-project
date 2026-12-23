@@ -1,0 +1,216 @@
+{
+  "slug": "us-bein-sports-xtra-en-espanol-1080p",
+  "epgId": "beINSPORTSXTRAenEspanol.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Turkish Süper Lig 2026/27 - Matchday #16",
+      "subtitle": "Kasimpasa vs Fenerbahce",
+      "description": "SuperLig is Turkey's top soccer league.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "The Knockout Room",
+      "subtitle": "Best of 2025",
+      "description": "A dynamic look at the best fights and knockouts in the beIN Sports combat world.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Microprograms",
+      "subtitle": "Los Mejores Goles de la Euro Ep.2",
+      "description": "Nothing beats watching the best goals and unforgettable moments in sports-the top, the thrill, the action!",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "This is Paris",
+      "subtitle": "PSG vs Troyes",
+      "description": "Keep up on all the latest news about PSG and its current and rising stars.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Ligue 1 Highlights Show",
+      "subtitle": "Matchday #12",
+      "description": "Highlights from recent matches in France's top division.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "90IN30 - Lo Mejor de Paris",
+      "subtitle": "La St Pierre de Milizac vs Paris Saint Germain (12/19/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "90IN30 - Taca de Portugal 2026/27 - 5th Round",
+      "subtitle": "Leiria vs Porto (12/17/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "The Xtra Time",
+      "subtitle": null,
+      "description": "Get ready forThe Extra Time, where experts clash, debate, and break down the hottest sports topics!",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "2026 FIBA 3x3 AmeriCup - El Salvador (Women's)",
+      "subtitle": "Quarterfinal 1 - Canada vs Chile",
+      "description": "The FIBA 3x3 basketball covers the best teams in the world competing in cups, tours, and series.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "2026 FIBA 3x3 AmeriCup - El Salvador (Women's)",
+      "subtitle": "Quarterfina 2l - Argentina vs Colombia",
+      "description": "The FIBA 3x3 basketball covers the best teams in the world competing in cups, tours, and series.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Padelmania",
+      "subtitle": "Premier Padel Buenos Aires - Men's Final",
+      "description": "Premier Padel is a dynamic and exciting new global Padel tour that features the top players of the world.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "90IN60 - Historicos de Copa Libertadores",
+      "subtitle": "2015 Quarterfinals - 2nd leg - Cruzeiro vs River Plate",
+      "description": "A summary of the best moments of the match in 60 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Pro Footvolley",
+      "subtitle": "2025 Tour - Episode 36 - Finals from Hollywood Beach, FL",
+      "description": "Shake the winter blues on sun-kissed Hollywood Beach with this exciting hybrid of Soccer & Volleyball.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "90IN30 - Coupe de France 2026/27",
+      "subtitle": "Nice vs Toulouse (12/18/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "90IN30 - Lo Mejor de Turquia",
+      "subtitle": "Kasimpasa vs Fenerbahce (12/18/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Padelmania",
+      "subtitle": "Premier Padel Buenos Aires - Women's Final",
+      "description": "Premier Padel is a dynamic and exciting new global Padel tour that features the top players of the world.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "The Xtra Time",
+      "subtitle": null,
+      "description": "Get ready forThe Extra Time, where experts clash, debate, and break down the hottest sports topics!",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "90IN60 - Historicos de Copa Libertadores",
+      "subtitle": "2018 - Round of 16 - 2nd Leg - Corinthians vs Colo Colo",
+      "description": "A summary of the best moments of the match in 60 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Coupe de France 2026/27 - Round of 64",
+      "subtitle": "La St Pierre de Milizac vs Paris Saint Germain",
+      "description": "French Cup brings the modest clubs of France's lower divisions against the top tier clubs of France",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Pro Footvolley",
+      "subtitle": "2025 Tour - Episode 37 - Stop 7 from Hollywood Beach, FL - Group Stage",
+      "description": "Shake the winter blues on sun-kissed Hollywood Beach with this exciting hybrid of Soccer & Volleyball.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "2026 FIBA 3x3 AmeriCup - El Salvador (Women's)",
+      "subtitle": "Quarterfinal 1 - Canada vs Chile",
+      "description": "The FIBA 3x3 basketball covers the best teams in the world competing in cups, tours, and series.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "2026 FIBA 3x3 AmeriCup - El Salvador (Women's)",
+      "subtitle": "Quarterfina 2l - Argentina vs Colombia",
+      "description": "The FIBA 3x3 basketball covers the best teams in the world competing in cups, tours, and series.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Coupe de France 2026/27 - Round of 64",
+      "subtitle": "Riviera FC vs Monaco",
+      "description": "French Cup brings the modest clubs of France's lower divisions against the top tier clubs of France",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "The Xtra Time",
+      "subtitle": null,
+      "description": "Get ready forThe Extra Time, where experts clash, debate, and break down the hottest sports topics!",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "90IN30 - Coupe de France 2026/27",
+      "subtitle": "Nice vs Toulouse (12/18/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "90IN30 - Lo Mejor de Turquia",
+      "subtitle": "Kasimpasa vs Fenerbahce (12/18/26)",
+      "description": "A summary of the best moments of the match in 30 minutes.",
+      "category": "En Español"
+    }
+  ]
+}

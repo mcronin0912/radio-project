@@ -1,0 +1,72 @@
+{
+  "slug": "us-acl-cornhole-tv-1080p",
+  "epgId": "ACLCornholeTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "2023-2024 ACL #2 Open Doubles from October 20, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "2023-2024 ACL #2 Open Doubles from October 20, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #6",
+      "description": "High School Teams from December 28, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "Open Teams and Divisional Blind Draws from October 20, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "2023-2024 ACL Open #2: Open Singles Part 1 from October 22, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #9",
+      "description": "Open Doubles from February 10, 2024",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "Open Teams and Divisional Blind Draws from October 20, 2023",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "2023-2024 American Cornhole League",
+      "subtitle": "2024 ACL Open #2",
+      "description": "2023-2024 ACL Open #2: Open Singles Part 1 from October 22, 2023",
+      "category": "Sports"
+    }
+  ]
+}

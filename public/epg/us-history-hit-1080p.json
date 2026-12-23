@@ -1,0 +1,216 @@
+{
+  "slug": "us-history-hit-1080p",
+  "epgId": "HistoryHit.uk@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:15:05.000Z",
+      "stop": "2026-12-23T01:00:56.000Z",
+      "title": "Dan Snow and James Holland talk D-Day",
+      "subtitle": null,
+      "description": "Historian James Holland discusses D-Day and the 1944 Normandy Landings in a History Hit Live episode.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:00:56.000Z",
+      "stop": "2026-12-23T01:18:48.000Z",
+      "title": "My D-Day: Ken Cooke",
+      "subtitle": null,
+      "description": "Private Ken Cooke, a 78-year-old D-Day veteran, shares his experiences in Normandy with History Hit tell.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:18:48.000Z",
+      "stop": "2026-12-23T02:18:03.000Z",
+      "title": "Ten Days to Victory",
+      "subtitle": "Episode 01",
+      "description": "Ten individuals, dramatic stories, and extraordinary days resulted in the end of World War 2.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T02:18:03.000Z",
+      "stop": "2026-12-23T03:16:42.000Z",
+      "title": "Ten Days To Victory",
+      "subtitle": "Episode 02",
+      "description": "The text provides an in-depth account of the liberation of Europe during WWII",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T03:16:42.000Z",
+      "stop": "2026-12-23T04:20:59.000Z",
+      "title": "Heroes on Deck: World War Two on Lake Michigan",
+      "subtitle": null,
+      "description": "Over 100 WWII aircraft tragically landed at the bottom of Lake Michigan.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:20:59.000Z",
+      "stop": "2026-12-23T04:41:04.000Z",
+      "title": "Australia's Pearl Harbor: The Bombing of Darwin",
+      "subtitle": null,
+      "description": "The Japanese bombing of Darwin in 1942 was a pivotal event, causing destruction and casualties.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:41:04.000Z",
+      "stop": "2026-12-23T05:00:57.000Z",
+      "title": "Untold - Weapons of War",
+      "subtitle": "Pets at War",
+      "description": "WWII fears led to mass euthanasia of 750,000 British pets after ARP guidance confusion.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T05:00:57.000Z",
+      "stop": "2026-12-23T05:21:47.000Z",
+      "title": "Untold - Weapons of War",
+      "subtitle": "The S.O.E Britain's Secret Army",
+      "description": "In 1940 Churchill formed the SOE, merging secret units and using stately homes for training.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T05:21:47.000Z",
+      "stop": "2026-12-23T06:15:40.000Z",
+      "title": "Manufacturing Death: Birth Of The Atomic Bomb",
+      "subtitle": null,
+      "description": "The nuclear bomb ended WWII and launched the atomic age, sparking major scientific advances.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T06:15:40.000Z",
+      "stop": "2026-12-23T07:52:04.000Z",
+      "title": "Barbarossa: The Lost Diaries",
+      "subtitle": "Part 1",
+      "description": "Lt. Sander faces a tough march to Leningrad, exposing the brutal aims of Germany's east campaign.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T07:52:04.000Z",
+      "stop": "2026-12-23T09:08:08.000Z",
+      "title": "Barbarossa: The Lost Diaries",
+      "subtitle": "Part 2",
+      "description": "Sander's story unfolds as Russian weather stalls the German advance and Soviets prepare a counterattack.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:08:08.000Z",
+      "stop": "2026-12-23T09:59:13.000Z",
+      "title": "Aircraft Carrier: Guardian Of The Seas",
+      "subtitle": null,
+      "description": "A look at one of the greatest engineering feats in history, the modern US nuclear carrier.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:59:13.000Z",
+      "stop": "2026-12-23T11:00:08.000Z",
+      "title": "Wings: World War II In The Skies",
+      "subtitle": "The FIght Back",
+      "description": "WWII pilots and engineers battled with Spitfires, Hurricanes, Zeros, Hellcats, ME 109s, and more.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T11:00:08.000Z",
+      "stop": "2026-12-23T12:00:57.000Z",
+      "title": "Wings: World War II In The Skies",
+      "subtitle": "The Flight to VIctory",
+      "description": "The \"Hell Hawks\" fight in D-Day's skies, while the Avenger sinks Japan's largest battleship.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T12:00:57.000Z",
+      "stop": "2026-12-23T12:58:23.000Z",
+      "title": "Wings of the Great War",
+      "subtitle": "Arrival of the Airfields (1916)",
+      "description": "1916 Aegean air battles test fearless pilots in dangerous early combat missions.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T12:58:23.000Z",
+      "stop": "2026-12-23T13:55:14.000Z",
+      "title": "Wings of the Great War",
+      "subtitle": "The War Expands",
+      "description": "Air power expands in Macedonia as Rudolf von Eschwege dominates the skies.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T13:55:14.000Z",
+      "stop": "2026-12-23T14:52:38.000Z",
+      "title": "Wings of the Great War",
+      "subtitle": "The Involvement of the Greek Air Force 1916 - 1917",
+      "description": "Greek air raids and Zeppelin fears shape the legacy of hero Argyropoulos.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T14:52:38.000Z",
+      "stop": "2026-12-23T15:51:14.000Z",
+      "title": "Wings of the Great War",
+      "subtitle": "Escalation on All Fronts (1917)",
+      "description": "Squadron Z strikes Istanbul as shifting air battles reshape the Aegean war.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T15:51:14.000Z",
+      "stop": "2026-12-23T16:50:11.000Z",
+      "title": "Wings of the Great War",
+      "subtitle": "Wartime Legends",
+      "description": "1918 airborne assaults from Lemnos and Imbros redefine warfare in the Aegean.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:50:11.000Z",
+      "stop": "2026-12-23T18:01:52.000Z",
+      "title": "7 Deadly Enemies: Wwii Germany",
+      "subtitle": null,
+      "description": "Reveals rivalries and power struggles among Nazi leaders that shaped the fate of the Third Reich.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T18:01:52.000Z",
+      "stop": "2026-12-23T18:54:23.000Z",
+      "title": "1945",
+      "subtitle": "Episode 01",
+      "description": "Documentary follows final World War, focusing on Allies' strategy tensions.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T18:54:23.000Z",
+      "stop": "2026-12-23T19:46:11.000Z",
+      "title": "1945",
+      "subtitle": "The End of the Dictators",
+      "description": "Allies fight Nazi regime, liberate survivors, expose horrors.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T19:46:11.000Z",
+      "stop": "2026-12-23T20:39:33.000Z",
+      "title": "1945",
+      "subtitle": "Victory in Europe",
+      "description": "Soviet Union sought European control post-Allies' victory; US unwilling to support British eastward efforts.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T20:39:33.000Z",
+      "stop": "2026-12-23T21:32:09.000Z",
+      "title": "1945",
+      "subtitle": "The War in the Pacific",
+      "description": "Pacific war ends with atomic bombs dropped on Hiroshima and Nagasaki.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T21:32:09.000Z",
+      "stop": "2026-12-23T22:24:33.000Z",
+      "title": "1945",
+      "subtitle": "The Future Takes Shape",
+      "description": "Post-WWII world changes, borders drawn, new governments established.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T22:24:33.000Z",
+      "stop": "2026-12-24T00:36:22.000Z",
+      "title": "Stalingrad: The Last Letters",
+      "subtitle": null,
+      "description": "Feb 1943 German Sixth Army surrenders at Stalingrad, shifting WWII momentum.",
+      "category": "Explore"
+    }
+  ]
+}

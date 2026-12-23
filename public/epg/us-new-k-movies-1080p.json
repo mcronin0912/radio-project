@@ -1,0 +1,104 @@
+{
+  "slug": "us-new-k-movies-1080p",
+  "epgId": "NEWKMOVIES.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:18:48.000Z",
+      "stop": "2026-12-23T02:48:01.000Z",
+      "title": "Innocent Witness",
+      "subtitle": null,
+      "description": "An old man’s death puts his housekeeper on trial. Soon-ho’s only witness is Ji-woo, a teen with Asperger's.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T02:48:01.000Z",
+      "stop": "2026-12-23T04:54:53.000Z",
+      "title": "Fatal Intuition",
+      "subtitle": null,
+      "description": "Jang-woo suspects a kind pharmacist of murdering his sister and chases him with Si-eun who foresees deaths.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T04:54:53.000Z",
+      "stop": "2026-12-23T06:20:11.000Z",
+      "title": "Stalker",
+      "subtitle": null,
+      "description": "A woman suffers from a bizarre experience in a low-rent house and learns the terrible things about the house.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T06:20:11.000Z",
+      "stop": "2026-12-23T08:29:17.000Z",
+      "title": "A Tale of Legendary Libido",
+      "subtitle": null,
+      "description": "Byun has an impaired libido. But as fate would have it he encounters a monk and gains the ultimate male power.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T08:29:17.000Z",
+      "stop": "2026-12-23T10:28:53.000Z",
+      "title": "Mood of the day",
+      "subtitle": null,
+      "description": "On the train to Busan Soo-jung meets Jae-hyun self-proclaimed Agapemonite embracing one-night stands.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T10:28:53.000Z",
+      "stop": "2026-12-23T12:39:10.000Z",
+      "title": "Homme Fatale",
+      "subtitle": null,
+      "description": "Charming Heo Saek decides to become Joseon's first male gisaeng (entertainer). Despite his early success he soon finds his business halted due to unexpected events.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T12:39:10.000Z",
+      "stop": "2026-12-23T12:49:40.000Z",
+      "title": "Begin to hear Korea",
+      "subtitle": "Episode 1",
+      "description": "A film capturing a journey across Korea, collecting the diverse sounds of everyday life and bringing them together to create a single piece of music.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T12:49:40.000Z",
+      "stop": "2026-12-23T14:56:51.000Z",
+      "title": "The Perfect Couple (Dubbed)",
+      "subtitle": null,
+      "description": "A mishap sparks a feud between a reporter and a detective, who are forced to team up on an investigation.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T14:56:51.000Z",
+      "stop": "2026-12-23T17:30:19.000Z",
+      "title": "Blue Swallow",
+      "subtitle": null,
+      "description": "Kyung-won has been dreaming of becoming a pilot. All she wants to do is flying back home with her plane.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T17:30:19.000Z",
+      "stop": "2026-12-23T19:36:52.000Z",
+      "title": "You Call It Passion",
+      "subtitle": null,
+      "description": "A young female reporter struggles to survive as an intern in a team led by a high-tempered chief editor.",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T19:36:52.000Z",
+      "stop": "2026-12-23T22:01:12.000Z",
+      "title": "The Client",
+      "subtitle": null,
+      "description": "A bed soaked in blood a missing body and charges of murder. No one can be trusted until the trial is over!",
+      "category": "Global"
+    },
+    {
+      "start": "2026-12-23T22:01:12.000Z",
+      "stop": "2026-12-24T00:29:16.000Z",
+      "title": "2037",
+      "subtitle": null,
+      "description": "A girl dreaming of a civil servant to support her mother gets into an accident and is framed as a murderer.",
+      "category": "Global"
+    }
+  ]
+}

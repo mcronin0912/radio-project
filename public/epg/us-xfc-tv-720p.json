@@ -1,0 +1,16 @@
+{
+  "slug": "us-xfc-tv-720p",
+  "epgId": "XFCTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "XFC TV",
+      "subtitle": null,
+      "description": "XFC TV assembles the most exciting and well rounded MMA fighters from around the globe.",
+      "category": "Sports"
+    }
+  ]
+}

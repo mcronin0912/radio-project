@@ -1,0 +1,208 @@
+{
+  "slug": "us-antiques-roadshow-uk-1080p",
+  "epgId": "AntiquesRoadshowUK.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:31:00.000Z",
+      "stop": "2026-12-23T01:29:47.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Swindon 1",
+      "description": "Fiona Bruce and the team disembark at the Steam Museum in Swindon.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T01:29:47.000Z",
+      "stop": "2026-12-23T02:29:25.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Brighton College 1",
+      "description": "Pieces under the experts' eyes include a Trafalgar medal awarded to a boy sailor.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T02:29:25.000Z",
+      "stop": "2026-12-23T03:25:50.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Brighton College 2",
+      "description": "Pieces under the experts' eyes include a valuable cup and saucer bought at a boot sale.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T03:25:50.000Z",
+      "stop": "2026-12-23T04:23:40.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hopetoun House 2",
+      "description": "Fiona Bruce and the team return to Hopetoun House in Queensferry, Scotland.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T04:23:40.000Z",
+      "stop": "2026-12-23T05:22:21.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "British Museum 1",
+      "description": "Visitors bring their treasures to the forecourt of the British Museum in London.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T05:22:21.000Z",
+      "stop": "2026-12-23T06:21:16.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Tatton Park 1",
+      "description": "Fiona Bruce welcomes thousands of visitors to the gardens of Tatton Park in Cheshire.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T06:21:16.000Z",
+      "stop": "2026-12-23T07:19:58.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Tatton Park 2",
+      "description": "Fiona Bruce and the team pay a return visit to the gardens of Tatton Park in Cheshire.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T07:19:58.000Z",
+      "stop": "2026-12-23T08:19:12.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hatfield 1",
+      "description": "Among the objects exciting the experts is a collection of almost 500 ornamental pigs.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T08:19:12.000Z",
+      "stop": "2026-12-23T09:16:41.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Chatsworth 1",
+      "description": "Fiona Bruce and the team of experts head to Chatsworth House in Derbyshire.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T09:16:41.000Z",
+      "stop": "2026-12-23T10:14:09.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Chatsworth 2",
+      "description": "Fiona Bruce and the team pay a second visit to Chatsworth House in Derbyshire.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T10:14:09.000Z",
+      "stop": "2026-12-23T11:12:37.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Blair Castle 1",
+      "description": "Fiona Bruce and the team head for Blair Castle, near Pitlochry in Scotland.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T11:12:37.000Z",
+      "stop": "2026-12-23T12:11:04.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hampton Court Castle 1",
+      "description": "Fiona Bruce and the team head for Hampton Court Castle, near Leominster.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T12:11:04.000Z",
+      "stop": "2026-12-23T13:10:00.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Dartmouth 1",
+      "description": "Objects exciting the experts in Dartmouth include a relic from HMS Victory.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T13:10:00.000Z",
+      "stop": "2026-12-23T14:06:56.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Dartmouth 2",
+      "description": "A return visit to the home of the cadets of the Britannia Royal Naval College, Dartmouth.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T14:06:56.000Z",
+      "stop": "2026-12-23T15:06:45.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Saltaire 1",
+      "description": "Specialists in Yorkshire examine treasures including a valuable doodle by Lowry.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T15:06:45.000Z",
+      "stop": "2026-12-23T16:03:53.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Saltaire 2",
+      "description": "Specialists in Yorkshire examine treasures including Charles Dickens's inkwell.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T16:03:53.000Z",
+      "stop": "2026-12-23T17:02:59.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "St Fagans",
+      "description": "Objects catching the eyes of the specialists in Wales include some early dog collars.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T17:02:59.000Z",
+      "stop": "2026-12-23T18:01:29.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "British Museum 2",
+      "description": "Experts invite the public to bring along their antiques for examination. Some find their 'bric-a-brac' to be worth much more than they ever suspected.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T18:01:29.000Z",
+      "stop": "2026-12-23T18:59:51.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Swindon 2",
+      "description": "Featuring three valuable locomotive signs and the most exciting doll seen on the show.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T18:59:51.000Z",
+      "stop": "2026-12-23T19:57:56.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hatfield 2",
+      "description": "Featuring a life-size stuffed lion made famous on TV and a four-headed doll.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T19:57:56.000Z",
+      "stop": "2026-12-23T20:57:06.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Winchester 1",
+      "description": "Fiona Bruce and the experts greet thousands of visitors at Winchester Cathedral.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T20:57:06.000Z",
+      "stop": "2026-12-23T21:55:16.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Winchester 2",
+      "description": "A second visit to Winchester Cathedral for Fiona Bruce and the team.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T21:55:16.000Z",
+      "stop": "2026-12-23T22:54:22.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hutton In The Forest",
+      "description": "Fiona Bruce and the team of experts head to Hutton-in-the-Forest in Cumbria.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T22:54:22.000Z",
+      "stop": "2026-12-23T23:51:10.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Hampton Court Castle 2",
+      "description": "Fiona Bruce and the team visit Hampton Court Castle in rural Herefordshire.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T23:51:10.000Z",
+      "stop": "2026-12-24T00:49:44.000Z",
+      "title": "Antiques Roadshow UK",
+      "subtitle": "Series Retrospective 1",
+      "description": "Fiona Bruce reflects on another remarkable series of finds.",
+      "category": "Food + Home + Culture"
+    }
+  ]
+}

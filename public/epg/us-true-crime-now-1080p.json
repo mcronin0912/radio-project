@@ -1,0 +1,16 @@
+{
+  "slug": "us-true-crime-now-1080p",
+  "epgId": "TrueCrimeNow.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "True Crime Now",
+      "subtitle": null,
+      "description": "True Crime Now features more than 1,000 true crime series and documentary films, with new content joining the channel each week.",
+      "category": "Crime"
+    }
+  ]
+}

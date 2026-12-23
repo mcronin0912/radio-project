@@ -1,0 +1,144 @@
+{
+  "slug": "us-newsmax-2-1080p",
+  "epgId": "Newsmax2.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": "David Harris Jr. The Pulse",
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": "David Harris Jr. The Pulse",
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Greg Kelly Reports",
+      "subtitle": "Greg Kelly Reports",
+      "description": "Greg Kelly gives hardest-hitting reports and analysis from L.A. to N.Y., from Beltway to Rust Belt, talking with you and for you!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Greg Kelly Reports",
+      "subtitle": "Greg Kelly Reports",
+      "description": "Greg Kelly gives hardest-hitting reports and analysis from L.A. to N.Y., from Beltway to Rust Belt, talking with you and for you!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "America's Mayor Live",
+      "subtitle": "America's Mayor Live",
+      "description": "Former NY Mayor Rudy Giuliani gives insight on leadership, courage and the most pressing issues of our time.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "America's Mayor Live",
+      "subtitle": "America's Mayor Live",
+      "description": "Former NY Mayor Rudy Giuliani gives insight on leadership, courage and the most pressing issues of our time.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "The Presidents",
+      "subtitle": "Clinton",
+      "description": "Explore Bill Clinton's transformative presidency, from policy achievements to the turbulence of scandals.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "The Presidents",
+      "subtitle": "Clinton",
+      "description": "Explore Bill Clinton's transformative presidency, from policy achievements to the turbulence of scandals.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Ed Henry: The Briefing",
+      "subtitle": "Ed Henry: The Briefing",
+      "description": "A comprehensive update, offering a dynamic blend of breaking news, political developments and business insights.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Ed Henry: The Briefing",
+      "subtitle": "Ed Henry: The Briefing",
+      "description": "A comprehensive update, offering a dynamic blend of breaking news, political developments and business insights.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "The Leventhal Report",
+      "subtitle": "The Leventhal Report",
+      "description": "Rick Leventhal delivers comprehensive analysis and interviews on current affairs and significant events from home and abroad.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "The Leventhal Report",
+      "subtitle": "The Leventhal Report",
+      "description": "Rick Leventhal delivers comprehensive analysis and interviews on current affairs and significant events from home and abroad.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": "David Harris Jr. The Pulse",
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "David Harris Jr. The Pulse",
+      "subtitle": "David Harris Jr. The Pulse",
+      "description": "Hard-hitting analysis and opinion on the latest news and events delivered.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "Newsmax2",
+      "subtitle": "Newsmax2",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "Newsmax2",
+      "subtitle": "Newsmax2",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "Newsmax2",
+      "subtitle": "Newsmax2",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

@@ -1,0 +1,16 @@
+{
+  "slug": "us-knxv-tv-61-1-1080p",
+  "epgId": "KNXVTV611.us@HD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "KNXV",
+      "subtitle": null,
+      "description": "Watch ABC15 Arizona on your schedule. The latest news in Phoenix, Arizona - weather, traffic and sports available 24/7 on our official channel.",
+      "category": "News"
+    }
+  ]
+}

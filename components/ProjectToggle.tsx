@@ -24,7 +24,7 @@ export function ProjectToggle({
   return (
     <div
       className={cn(
-        "grid w-full grid-cols-2 gap-0.5 rounded-full border border-graphite bg-carbon p-0.5 sm:w-auto",
+        "grid grid-cols-2 gap-0.5 rounded-full border border-graphite bg-carbon p-0.5 sm:w-auto",
         className
       )}
       role="tablist"

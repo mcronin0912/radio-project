@@ -1,0 +1,384 @@
+{
+  "slug": "us-this-old-house-1080p",
+  "epgId": "ThisOldHouse.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Belmont Victorian | Victorian Warmth",
+      "description": "Front porch flooring; Victorian light fixtures; modern hearths",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Belmont Victorian | Grinding Out the Details",
+      "description": "Custom mudroom window; interior paint colors; shingling porch piers",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Belmont Victorian | This Old Tree House",
+      "description": "Arched gable shingles; custom floorcloth; tree house build",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Wildfire Mitigation",
+      "description": "Jenn learns about firescaping; Tom fire hardens a home; Richard learns about goat weeding.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Shade Sail, Concrete Walkway",
+      "description": "Nathan installs a shade sail; Mark repairs a walkway; Celebrating Atlanta landscapers.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Grass Troubleshooting, Rocky Canyon Rustic",
+      "description": "Lee installs shade-tolerant sod; Ross discusses heat pumps; Kevin builds a side table.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Radiant Floor Retrofit, Cable Railings",
+      "description": "Richard installs radiant heating; Nathan talks cable railings; Jenn reviews the USDA map.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "The Jamestown Net-Zero House | Ramp Up the R Value",
+      "description": "Crucial net-zero insulation. Apprentices. Efficient decorative lighting. Rafter tails.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "The Jamestown Net-Zero House | Net-Zero Blanket",
+      "description": "Roof insulation, The Breakers tour, electrician Congressman, apprentices install windows.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "The Jamestown Net-Zero House | Modern Barn Raising",
+      "description": "Load center install, cedar shingling, basement insulation, plan framing, beam barn raising",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "The Jamestown Net-Zero House | Airtight House",
+      "description": "Sealed against air leaks. Pre-drywall check. Landscape plan. Fabricated porch. Shingles.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Sink Install, Workshop Tools, Mulch",
+      "description": "Richard installs a new kitchen sink; Must-have home workshop tools; Volcano mulching",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Baluster Install, Stone Footpath",
+      "description": "Tom Silva installs staircase balusters; What is it?; Roger installs a new stone footpath",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Attic Door, Faucet Wrench, Doorbell Repair",
+      "description": "Tom makes an attic doorway; What is it?; Creating faucet wrench from PVC; Broken doorbell",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Windowsill Replacement, Limited Mobility Garden Tools",
+      "description": "Rotted windowsill fix; What is it?; Gardening tools for limited mobility; Outdoor faucet",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Accessible Garden Bed, Roof Vent Repair",
+      "description": "Wheelchair accessible raised garden bed; Roof leak caused by a worn-out plumbing gasket",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Groundcover, Baseboard Heat, Electrical Box",
+      "description": "Groundcover; Hydronic baseboard heaters; New tool for marking, cutting electrical outlets",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Circular Patio, Repointing Brick Steps",
+      "description": "Circular patio and fire pit; What is it?; Tom and Kevin repair a set of brick stairs",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Storm Door, Soldering, Privet Hedge",
+      "description": "Energy-efficient storm door; How to cut and solder copper pipes; Overgrown privet hedge",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Patio Repair, Rusty Bulkhead",
+      "description": "Roger repairs an uneven stone patio; What is it?; Repainting a rusty metal bulkhead door",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Radiant Heat, Drywall Corners, Wheelbarrows",
+      "description": "Radiant heat floors; What is it?; Joint compound applied to drywall corners; Wheelbarrows",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Charlestown 2014 | Wood and Water",
+      "description": "A tour of the Charles W. Morgan; New Dormer Approval; Authentic Fiberglass Shutters",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Charlestown 2014 | Gardens and Greek Revival",
+      "description": "Sullivan Square Community Garden, interior window trim; Beacon Hill hidden gardens",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Charlestown 2014 | Kitchens and Baths",
+      "description": "Wainscoting, Charlestown archaeology, copper roof",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Charlestown 2014 | Rowhouse, Lighthouse",
+      "description": "Hidden Door; PVC Fence; Graves Lighthouse",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Charlestown 2014 | A Rowhouse Reimagined",
+      "description": "Wireless Technology; Induction Cooking; Before-and-afters",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Colonial Roots",
+      "description": "The 35th anniversary season continues with a 1966 Colonial in historic Lexington, Mass.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Footings and Foundations",
+      "description": "Demo Begins; Concrete Footings; News Walls.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Colonial Curb Appeal",
+      "description": "Roof Framing; Farmer s Porch; Structural Ceiling",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Smart Solutions",
+      "description": "Hancock-Clarke House; Corner Desk Stair; Offset Tub Trap",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Making Connections",
+      "description": "Conservation Concerns; Bow Vent; Partial Framing Inspection; Tree Take Down",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Exterior Details",
+      "description": "Rough Electrical Inspection; Hybrid Railing System; New Family Kitchen",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Inspections",
+      "description": "Fiberglass columns; rough inspections; three-season porch",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "This Old House",
+      "subtitle": "Lexington Colonial | Conservation Concerns",
+      "description": "Better Gutters; Wetlands Planting; visit to a Window Factory",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Lawn Care, Futuristic Workshop",
+      "description": "Roger tends to a newly seeded lawn; Tom visits a computer-based workshop in San Francisco.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Spitting Faucet, Painting 101",
+      "description": "Richard repairs a water system with air in it; Mauro teaches how to paint a room.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Houston After Harvey",
+      "description": "AskTOH heads to Texas in the aftermath of Hurricane Harvey to follow the rebuilding effort",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Metal Railing, Tile Replacement",
+      "description": "Mark installs a metal railing; Richard analyzes steam heat; Tom replaces a broken tile.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Jimmy DiResta, Trough Planter",
+      "description": "Jenn builds a planter out of a feeding trough; Kevin builds a sign with Jimmy DiResta.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Stair Railing, Smart Show House",
+      "description": "Richard analyzes frozen air conditioners; Tom fixes a railing; Ross tours a smart house.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Shower Valve, Chain Saw, Bucket Stool",
+      "description": "Richard fixes a shower valve; Roger shows chainsaw safety features; Kevin meets Ben Uyeda.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Paint Door, Wood Joints",
+      "description": "Mauro paints a door; Mark matches mortar; Tom builds boxes using different joints.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Gutterless Gutters, Desert Plan",
+      "description": "Tom installs a gutter alternative; Jenn recreates the desert in a landscape design.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Paint Stripping, Fridge Hookup",
+      "description": "Mauro helps a homeowner strip paint; Tom explains chisels; Richard plumbs a refrigerator.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Reface Fireplace, Kitchen Faucet",
+      "description": "Mark refaces a fireplace; Jenn gives organic garden tips; Richard replaces a faucet.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Drafty Door, Clean Paintbrushes",
+      "description": "Tom makes a door weathertight; Mauro cleans a paintbrush; Roger and Jenn test lawn tools.",
+      "category": "Food + Home + Culture"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Ask This Old House",
+      "subtitle": "Net Zero Community, Live Edge",
+      "description": "Ross sees a net zero community; Richard breaks down wrenches; Tom and Kevin build a table.",
+      "category": "Food + Home + Culture"
+    }
+  ]
+}

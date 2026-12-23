@@ -1,0 +1,384 @@
+{
+  "slug": "us-pursuitup-1080p",
+  "epgId": "PursuitUP.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Whitetail Frenzy",
+      "subtitle": "Deer Camp, Good Friends and Late Season Hunts",
+      "description": "It's all about friendship and tradition as Kenny heads to deer camp with his closest hunting partners. Watch as bow hunting strategies lead to exciting encounters and successful shots. The episode wraps up with a late-season doe hunt.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Ted Nugent Spirit Of The Wild",
+      "subtitle": "Triple Aoudad",
+      "description": "When the Aoudad herd at SpiritWild Ranch expands to more than the habitat can support, Ted goes on a mission and Shemane talks about the ever-increasing number of jabs the government recommends.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Americana Outdoors Presented by Garmin",
+      "subtitle": "Aoudad Hunting",
+      "description": "We're sharing tips and tricks for hunting and managing one of the most formidable exotics that has been introduced to North America - the Aoudad! We're meeting up with the Yamaha Motor Sports crew to showcase their Sport ATV Lineup.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "Red Arrow Tv",
+      "subtitle": "Texas bow and gun: Part 1",
+      "description": "In this Texas drought the whitetails are looking for water and Kip is looking to get in range of a big hill country buck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "The High Road With Keith Warren",
+      "subtitle": "Whitetail Wonderland",
+      "description": "On this episode of The High Road, Keith Warren is at Legends Ranch in Michigan, known for the biggest whitetail and best hunting experience in the world! First, Keith takes his Wife Mary on a hunt for her dream buck!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Cabela's Deer Gear",
+      "subtitle": "How to Use this Gear for Deer Hunting",
+      "description": "We love the outdoors and hunting, and we are always checking out which gear is best to help us have successful harvests in the field! Join us as we share gear for deer hunting and show you how we use it.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Surviving Mann: All Stars",
+      "subtitle": "Paintball on Steroids",
+      "description": "Force-on-force training, survivor stories and Jeff Tiegs' knife-fighting instruction sharpen the team for a human-trafficking intervention mission as a warning order changes the stakes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "The Choice",
+      "subtitle": "Thermal and Daytime Boars with a Browning BAR!",
+      "description": "The Cianciarulos hit Florida swamps, day and night, chasing wild hogs with the Browning BAR Mark 3. No sleep. No Mercy.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Maxed Outdoors",
+      "subtitle": "Fishing The Marshlands With Garrett Walters",
+      "description": "Garrett Walters and his girlfriend Lauren join Max sight fishing for red fish in the Louisiana marsh. Using 6th Sense salt water baits, they're extremely successful and even try their luck at some after-dark bow fishing.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Elite Fishing Series",
+      "subtitle": "National Championship - Jacksonville, Florida",
+      "description": "The 2025 Elite Fishing Series National Championship takes over Jacksonville, Florida, as the best from the East face off against the best from the West for redfish supremacy. After a full season of competition across both coasts, the top anglers...",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Adventure Cities",
+      "subtitle": "Port of Spain, Trinidad",
+      "description": "Seasoned travel writer Jonathan Thompson explores beyond the tourist trail, discovering the lush landscapes, hidden waterfalls and laid-back rhythms of Trinidad.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "TideWe Presents Viejo Creek Outdoors",
+      "subtitle": "Goodman Ranch visit The Creek",
+      "description": "The boys from The Goodman Ranch take a trip down south to hunt turkey at Viejo Creek Ranch.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Doug Koenig's Championship Season",
+      "subtitle": "WILD SERENITY",
+      "description": "Shooting Pro Doug Koenig travels to Greenland to hunt caribou.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "McWhorter Rifles' Precision Hunting TV",
+      "subtitle": "West Texas Aoudad, Part 2",
+      "description": "MCR True Precision Shooting School instructor, John Presley, takes a great ram as the PHTV crew finishes up their West Texas aoudad hunt in Fort Stockton, TX.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Slock Master",
+      "subtitle": "Sky Blast correct file",
+      "description": "The Slock Master reveals the tricks and tips that fool predators. Bowhunting coyotes, fox, lion, bobcat and more with incredible close-up call-ins and amazing archery action. Watch the world's top bowhunter slock 'em on The Slock Master.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "The Choice",
+      "subtitle": "Thermal and Daytime Boars with a Browning BAR!",
+      "description": "The Cianciarulos hit Florida swamps, day and night, chasing wild hogs with the Browning BAR Mark 3. No sleep. No Mercy.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Game On With Blaine Anthony",
+      "subtitle": "Showdown in the Maine Woods",
+      "description": "Blaine's Maine moose hunt takes an unexpected turn when he encounters a mysterious hermit living deep in the northern wilderness. The remote cabin dweller looks like he has been living deep in the Maine forest and rugged terrain.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Americana Outdoors Presented by Garmin",
+      "subtitle": "Aoudad Hunting",
+      "description": "We're sharing tips and tricks for hunting and managing one of the most formidable exotics that has been introduced to North America - the Aoudad! We're meeting up with the Yamaha Motor Sports crew to showcase their Sport ATV Lineup.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Scott Martin Challenge",
+      "subtitle": "Most Advanced Fishing Kayak Ever with Hilary Martin",
+      "description": "Scott and Hilary take their brand new Bonafide Kayaks out for a couple fishing trips in search of some giant bass!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Fisherman's Digest",
+      "subtitle": "Quetico Wilderness",
+      "description": "John Bergsma showcases fishing hot spots in the Great Lakes region.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "The Bassquatch Hunter Fish Out of Water",
+      "subtitle": "America's Thanksgiving Parade",
+      "description": "Mike McKinstry heads to downtown Detroit to visit The Parade company. He learns to build floats and everything that makes the parade come together. Then Mike rides on a float to experience the parade firsthand.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Maxed Outdoors",
+      "subtitle": "Fishing The Marshlands With Garrett Walters",
+      "description": "Garrett Walters and his girlfriend Lauren join Max sight fishing for red fish in the Louisiana marsh. Using 6th Sense salt water baits, they're extremely successful and even try their luck at some after-dark bow fishing.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Passport to The Palm Beaches",
+      "subtitle": "Shop 'til You Drop",
+      "description": "Features include the Market at Harbourside Place in Jupiter, Flamango Vending and vintage vibes in downtown West Palm Beach.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Mass Pursuit Tv",
+      "subtitle": "S10 E3 Gopher Ridge",
+      "description": "Keith heads to Gopher Ridge in West Virginia with a monster in his sights.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Trophy Pond",
+      "subtitle": "Florida Bass Greatest Hits Spring 2026",
+      "description": "Walt and his employee Noah catch big Florida bass in three different ponds.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "Destination Dive",
+      "subtitle": "Blue Waters of Islamorada",
+      "description": "Islamorada is a diver's dream, but we're going even deeper by exploring iconic wrecks, gliding over kaleidoscopic reefs, and shining a spotlight on the reef's unsung heroes: sponges. Later, we investigate new breakthroughs in coral restoration.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Sportsman's Adventures With Captain Rick Murphy",
+      "subtitle": "Bull Reds on Parade in Venice",
+      "description": "Capt. Rick Murphy is in Venice, La., chasing bull redfish with Gregor Dornau and Eric Applegate from Star brite.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "Hank Parker's Outdoor Magazine",
+      "subtitle": "Linker Land with Bass Man Rand",
+      "description": "On this episode of Hank Parker's Outdoor Magazine we travel to central FL to connect with Rand AKA the Bass Man! Hank and Rand have been wanting to get together and fish for some time now and as luck would have it the starts aligned.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Fish Hunt Northwest",
+      "subtitle": "Eastern Oregon Pheasant & Chukar Hunt",
+      "description": "Duane Inglin and Mario Venti are joined by a few good friends near Pendleton, Oregon for some fantastic pheasant and Chukar hunting. The guys enjoy an amazing couple of days, multiple hunts and everything Horseshoe Curve Outdoors has to offer.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "North American Trapper",
+      "subtitle": "Cuz Strickland Dirt #1",
+      "description": "Headed down to Mississippi where family tradition meets modern trapping as Alan joins Cuz Strickland on his homestead.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "O'neill Outside",
+      "subtitle": "Mule Deer",
+      "description": "O'Neill heads to the West for a Mule deer episode full of adventure!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "Road Trip Angler",
+      "subtitle": "Saltwater Fishing in Louisiana",
+      "description": "Jameson Redding hits the road to find the best fishing spots in America.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Midwest Outdoors",
+      "subtitle": "MWO Ep. 2129",
+      "description": "Brennan Schuette shows how he built his ultimate fishing snowmobile; and Casey Knaup is throwing a jerkbait in Wisconsin for fall bass!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "Yamaha's Whitetail Diaries",
+      "subtitle": "A Deer Hunter's Story from Kentucky",
+      "description": "We're with Yamaha's Steve Nessl in Kentucky for what has become an annual trip to hunt whitetail bucks in velvet; to say that Steve has had some success in the past in the Bluegrass State would be an understatement!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Dakota Sportsman Tv",
+      "subtitle": "Dave opens up about God and His project to save His veterans",
+      "description": "Watch as Dave and other veterans open up about their relationship with God and how He changed them from being angry veterans. Dave also gets lost around Globe, Arizona.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Surviving Mann: All Stars",
+      "subtitle": "Paintball on Steroids",
+      "description": "Force-on-force training, survivor stories and Jeff Tiegs' knife-fighting instruction sharpen the team for a human-trafficking intervention mission as a warning order changes the stakes.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Argo's How To Hunt with Ryan Kohler",
+      "subtitle": "The Weber Whitetail Tradition Part 2",
+      "description": "In part two, Ryan Kohler is joined by Mark Weber and Steve Ecklund to celebrate the next generation of hunters. The episode features Mark's daughters in the deer woods and a compilation of Ryan's whitetail successes in Saskatchewan.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "The High Road With Keith Warren",
+      "subtitle": "Whitetail Wonderland",
+      "description": "On this episode of The High Road, Keith Warren is at Legends Ranch in Michigan, known for the biggest whitetail and best hunting experience in the world! First, Keith takes his Wife Mary on a hunt for her dream buck!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Dying Breed Tv",
+      "subtitle": "Texas Turkey Adventure",
+      "description": "Join the Dying Breed team this week as we complete our Texas Turkey adventure.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "Mojo Untamed",
+      "subtitle": "Redhead Royale",
+      "description": "It's back to Mexico for a jaw-dropping redhead hunt in the Laguna Madre.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Ted Nugent Spirit Of The Wild",
+      "subtitle": "Triple Aoudad",
+      "description": "When the Aoudad herd at SpiritWild Ranch expands to more than the habitat can support, Ted goes on a mission and Shemane talks about the ever-increasing number of jabs the government recommends.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "Truck N Outdoors",
+      "subtitle": "Episode 11",
+      "description": "Host Dave Estenson travels North America via one of his Peterbilts while also pursuing his exotic outdoor pursuits: fishing, upland game, wilderness trips, dog training, cooking and more.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Take Aim Adventures",
+      "subtitle": "A Long Time Coming",
+      "description": "In this episode Joe heads to South Texas to film his buddy Hector and to hunt some himself. Hector is after a 9-year-old monster that he's been chasing for years. Joe tries with the bow and finally catches up to a nice one with the gun.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "The Luke Branquinho Show",
+      "subtitle": "Pursuit UP Presents: The Luke Branquinho Show",
+      "description": "Pursuit UP Presents: The Luke Branquinho Show.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "The American Way",
+      "subtitle": "Bree The Lucky One",
+      "description": "Our Daughter Bree has had the luck the last couple of years. Another one and done for her!",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "Red Arrow Tv",
+      "subtitle": "Texas bow and gun: Part 1",
+      "description": "In this Texas drought the whitetails are looking for water and Kip is looking to get in range of a big hill country buck.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Live The Wild Life",
+      "subtitle": "Seven Years in the Making: A First Adirondack Buck",
+      "description": "After seven seasons of tent camping and still hunting deep in New York's Adirondack Park, host Gus finally takes his first buck from these legendary mountains - and says it means more to him than all his other deer combined.",
+      "category": null
+    }
+  ]
+}

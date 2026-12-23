@@ -1,0 +1,128 @@
+{
+  "slug": "us-mytime-movie-network-east-1080p",
+  "epgId": "MyTimeMovieNetworkEast.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:10:59.000Z",
+      "stop": "2026-12-23T01:55:05.000Z",
+      "title": "Christmas With A Prince",
+      "subtitle": null,
+      "description": "Pediatric specialist Tasha Miller is caring for two young patients plus one sinfully gorgeous royal. She knew Prince Alexander at boarding school long ago and thinks he's still a self-absorbed, incorrigible heartbreaker.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T01:55:05.000Z",
+      "stop": "2026-12-23T03:40:08.000Z",
+      "title": "Waking Up to Christmas",
+      "subtitle": null,
+      "description": "On the verge of a massive deadline, a workaholic must turn Christmas around in her small town.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T03:40:08.000Z",
+      "stop": "2026-12-23T05:25:02.000Z",
+      "title": "Coming Home for Christmas",
+      "subtitle": null,
+      "description": "Sisters Kate and Melanie haven’t spoken to each other in years since a hurtful scene at Melanie’s wedding.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T05:25:02.000Z",
+      "stop": "2026-12-23T07:10:04.000Z",
+      "title": "Lucy Shimmers and the Prince of Peace",
+      "subtitle": null,
+      "description": "Second chances start when a hardened criminal crosses paths with a precocious little girl who is helped by an angel to change hearts during the holiday season.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T07:10:04.000Z",
+      "stop": "2026-12-23T08:55:58.000Z",
+      "title": "A Very English Christmas",
+      "subtitle": null,
+      "description": "Kate plans her English half-sister Harriet’s wedding with the help of Christmas market owner Dylan.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T08:55:58.000Z",
+      "stop": "2026-12-23T10:45:10.000Z",
+      "title": "New Year's Kiss",
+      "subtitle": null,
+      "description": "After suffering a devastating break-up the same night as Kelly Hartwick, a rock-star creative director, receives an advertising award, she swears off dating in order to focus on a major Christmas ad campaign.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T10:45:10.000Z",
+      "stop": "2026-12-23T11:09:33.000Z",
+      "title": "New Dogs, Old Tricks",
+      "subtitle": "Episode 9",
+      "description": "At the Gamma Christmas Mixer, Sarah is missing and her friends' search leads to a shocking attack.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T11:09:33.000Z",
+      "stop": "2026-12-23T11:35:08.000Z",
+      "title": "New Dogs, Old Tricks",
+      "subtitle": null,
+      "description": "Most leave for break, while a few stay behind. Rick is pushed to his breaking point and flips out on Allison.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T11:35:08.000Z",
+      "stop": "2026-12-23T13:20:40.000Z",
+      "title": "Christmas Romance at the Roanoke Ranch",
+      "subtitle": null,
+      "description": "Assigned to cover Roanoke Ranch, reporter Megan joins cowboy-lawyer Brad to save the nonprofit. Together, they find love and hope during the holiday season.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T13:20:40.000Z",
+      "stop": "2026-12-23T15:10:02.000Z",
+      "title": "Christmas Crash",
+      "subtitle": null,
+      "description": "An unhappily married couple reconnect after surviving a plane crash.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T15:10:02.000Z",
+      "stop": "2026-12-23T16:45:08.000Z",
+      "title": "Doc Holly's Christmas",
+      "subtitle": null,
+      "description": "When Holly flees a café without paying, her Christmas detour becomes community service at a small-town vet clinic—where sparks and romance unexpectedly await.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T16:45:08.000Z",
+      "stop": "2026-12-23T18:30:03.000Z",
+      "title": "Christmas Tail",
+      "subtitle": null,
+      "description": "A heartwarming tale of friendship and love as single mom Maggie adopts a Labrador for her son Ethan.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T18:30:03.000Z",
+      "stop": "2026-12-23T20:20:55.000Z",
+      "title": "The Christmas Letter",
+      "subtitle": null,
+      "description": "Every year, Joe Michaels reads his wealthy friend's over-the-top Christmas letter and feels like a loser. This year he's decided it's going to be different.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T20:20:55.000Z",
+      "stop": "2026-12-23T22:20:34.000Z",
+      "title": "The Least of These: A Christmas Story",
+      "subtitle": null,
+      "description": "A charming Christmas tale of hope, forgiveness and faith that centers around a single mom, her seven year old daughter and a Salvation Army Santa Claus.",
+      "category": "Movies"
+    },
+    {
+      "start": "2026-12-23T22:20:34.000Z",
+      "stop": "2026-12-24T00:15:53.000Z",
+      "title": "Too Cool for Christmas",
+      "subtitle": null,
+      "description": "Lindsay thinks she is too cool to be with her family on Christmas. When she ends up delivering presents with Santa himself, she finds out what Christmas really means.",
+      "category": "Movies"
+    }
+  ]
+}

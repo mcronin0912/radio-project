@@ -1,0 +1,120 @@
+{
+  "slug": "us-moviesphere-1080p",
+  "epgId": "MovieSphere.us@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:02:59.000Z",
+      "stop": "2026-12-23T01:18:27.000Z",
+      "title": "Hellboy",
+      "subtitle": null,
+      "description": "Caught between the worlds of the supernatural and human, Hellboy battles an ancient sorceress bent on revenge.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-22T23:02:59.000Z",
+      "stop": "2026-12-23T01:18:27.000Z",
+      "title": "Hellboy",
+      "subtitle": null,
+      "description": "Caught between the worlds of the supernatural and human, Hellboy battles an ancient sorceress bent on revenge.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-23T01:18:27.000Z",
+      "stop": "2026-12-23T03:18:05.000Z",
+      "title": "The Crow",
+      "subtitle": null,
+      "description": "Soulmates Eric and Shelly are tragically murdered, but Eric – as The Crow – returns to seek vengeance.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-23T03:18:05.000Z",
+      "stop": "2026-12-23T05:13:11.000Z",
+      "title": "Drive Angry 3D",
+      "subtitle": null,
+      "description": "John's daughter was murdered, so he escapes hell to rescue his granddaughter, with an FBI agent on his heels.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T05:13:11.000Z",
+      "stop": "2026-12-23T07:01:08.000Z",
+      "title": "Dredd",
+      "subtitle": null,
+      "description": "In a violent, futuristic city, a cop teams with a trainee to take down a gang dealing a reality-altering drug.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T07:01:08.000Z",
+      "stop": "2026-12-23T08:47:05.000Z",
+      "title": "Borderlands",
+      "subtitle": null,
+      "description": "A ragtag team of misfits go on a mission to save a missing girl who holds the key to unimaginable power.",
+      "category": "Action"
+    },
+    {
+      "start": "2026-12-23T08:47:05.000Z",
+      "stop": "2026-12-23T11:03:07.000Z",
+      "title": "The Mist",
+      "subtitle": null,
+      "description": "A storm unleashes bloodthirsty creatures on a small town, where a band of citizens hole up in a supermarket.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-23T11:03:07.000Z",
+      "stop": "2026-12-23T13:00:02.000Z",
+      "title": "The Crow",
+      "subtitle": null,
+      "description": "Soulmates Eric and Shelly are tragically murdered, but Eric – as The Crow – returns to seek vengeance.",
+      "category": "Horror"
+    },
+    {
+      "start": "2026-12-23T13:00:02.000Z",
+      "stop": "2026-12-23T14:33:48.000Z",
+      "title": "About My Father",
+      "subtitle": null,
+      "description": "A hysterical father-son comedy about a clash of cultures between two families at a weekend get-together.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T14:33:48.000Z",
+      "stop": "2026-12-23T16:57:37.000Z",
+      "title": "Knives Out",
+      "subtitle": null,
+      "description": "A detective investigates the death of the patriarch of an eccentric, combative family.",
+      "category": "Mystery"
+    },
+    {
+      "start": "2026-12-23T16:57:37.000Z",
+      "stop": "2026-12-23T18:47:36.000Z",
+      "title": "F Marry Kill",
+      "subtitle": null,
+      "description": "A true-crime junkie must figure out which of her dates is a f-boy, marriage material, or is trying to kill her",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T18:47:36.000Z",
+      "stop": "2026-12-23T20:33:03.000Z",
+      "title": "Joyride",
+      "subtitle": null,
+      "description": "Three kids decide to nab a car, only to discover their new wheels are the property of a crack female assassin.",
+      "category": "Thriller"
+    },
+    {
+      "start": "2026-12-23T20:33:03.000Z",
+      "stop": "2026-12-23T22:27:40.000Z",
+      "title": "Dirty Grandpa",
+      "subtitle": null,
+      "description": "Just before his wedding, Jason Kelly is tricked into driving his grandfather to Florida for spring break.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:27:40.000Z",
+      "stop": "2026-12-24T00:20:05.000Z",
+      "title": "Zack and Miri Make a Porno",
+      "subtitle": null,
+      "description": "In order to resolve their financial woes, platonic friends Zack and Miri decide to produce a porno film.",
+      "category": "Comedy"
+    }
+  ]
+}

@@ -9,6 +9,7 @@ const fs = require("fs");
 const path = require("path");
 const { Readable } = require("stream");
 const { pipeline } = require("stream/promises");
+const { fetchHls, isHttpUrl } = require("../lib/hls-proxy");
 
 const MIME = {
   ".html": "text/html; charset=utf-8",
@@ -29,6 +30,31 @@ const MIME = {
 
 function contentType(filePath) {
   return MIME[path.extname(filePath).toLowerCase()] ?? "application/octet-stream";
+}
+
+async function handleHlsProxy(req, res, requestUrl) {
+  const target = requestUrl.searchParams.get("url");
+  if (!target || !isHttpUrl(target)) {
+    res.writeHead(400, { "Content-Type": "text/plain" });
+    res.end("Missing url param");
+    return;
+  }
+
+  try {
+    const result = await fetchHls(target);
+    res.writeHead(result.status, {
+      "Content-Type": result.contentType,
+      "Cache-Control": "no-cache",
+    });
+    res.end(result.body);
+  } catch {
+    if (!res.headersSent) {
+      res.writeHead(502, { "Content-Type": "text/plain" });
+      res.end("Failed to fetch stream");
+    } else {
+      res.destroy();
+    }
+  }
 }
 
 async function handleStreamProxy(req, res, requestUrl) {
@@ -133,13 +159,17 @@ function startLocalServer({ staticRoot, epgOverlayRoot = null, port = 0 }) {
   const server = http.createServer(async (req, res) => {
     const requestUrl = new URL(req.url || "/", "http://127.0.0.1");
 
-    if (requestUrl.pathname === "/api/stream") {
+    if (requestUrl.pathname === "/api/stream" || requestUrl.pathname === "/api/hls") {
       if (req.method === "OPTIONS") {
         res.writeHead(204);
         res.end();
         return;
       }
-      await handleStreamProxy(req, res, requestUrl);
+      if (requestUrl.pathname === "/api/hls") {
+        await handleHlsProxy(req, res, requestUrl);
+      } else {
+        await handleStreamProxy(req, res, requestUrl);
+      }
       return;
     }
 

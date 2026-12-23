@@ -1,0 +1,480 @@
+{
+  "slug": "us-game-show-network-720p-not-24-7",
+  "epgId": "GameShowNetwork.us@East",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "The Chase",
+      "subtitle": "I Don't Think We've Seen Anything Like That Before",
+      "description": "Three competitors rely on their trivia skills as they try to outwit The Chaser and claim a cash prize; Brad \"The Buzzsaw\" Rutter takes his turn as The Chaser.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "The Wall",
+      "subtitle": "David and Chris",
+      "description": "A Washington, D.C. police officer and his godbrother compete.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Press Your Luck",
+      "subtitle": "Episode 104",
+      "description": "Three contestants try to avoid the WHAMMY as they compete for a chance at life-changing cash and prizes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Press Your Luck",
+      "subtitle": "Episode 104",
+      "description": "Three contestants try to avoid the WHAMMY as they compete for a chance at life-changing cash and prizes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Weakest Link",
+      "subtitle": "Who Thinks Pro Bono was Married to Cher?",
+      "description": "Eight strangers put their rapid-fire trivia knowledge to the test as they try to remain the last one standing to take home up to $1 million.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Season 26 Episode 132",
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Season 26 Episode 134",
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Flip Side",
+      "subtitle": null,
+      "description": "Two teams of players explore the answers to questions from opposite perspectives for the chance to win $10,000.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "The Perfect Line",
+      "subtitle": null,
+      "description": "Host Deborah Norville has contestants play a series of games in which they test their knowledge by arranging trivia and notable pop culture events, items or people in the correct order to create the p",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "The Perfect Line",
+      "subtitle": null,
+      "description": "Host Deborah Norville has contestants play a series of games in which they test their knowledge by arranging trivia and notable pop culture events, items or people in the correct order to create the p",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Jeopardy!",
+      "subtitle": "Episode #37.58",
+      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories as they vie for a cash prize in the classic trivia game show of",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Jeopardy!",
+      "subtitle": "Episode #37.59",
+      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories as they vie for a cash prize in the classic trivia game show of",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Paid Program",
+      "subtitle": null,
+      "description": "Sponsored television programming.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Inogen Portable Oxygen - No More Tanks!",
+      "subtitle": null,
+      "description": "Regain independence and enjoy greater mobility with the compact design and long-lasting battery of portable oxygen.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Paid Program",
+      "subtitle": null,
+      "description": "Sponsored television programming.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Paid Program",
+      "subtitle": null,
+      "description": "Sponsored television programming.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Paid Program",
+      "subtitle": null,
+      "description": "Sponsored television programming.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "What's My Line?",
+      "subtitle": null,
+      "description": "Four celebrity panelists ask a series of \"yes or no\" questions over the course of two rounds in an attempt to correctly determine the various random and unusual occupations or product affiliations of",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "I've Got a Secret",
+      "subtitle": null,
+      "description": "Steve Allen hosts as a panel of four celebrities ask various \"yes\" or \"no\" questions to contestants in order to discover a particular secret about them; if the panel cannot guess the player's secret,",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Chain Reaction",
+      "subtitle": "Episode #1.9",
+      "description": "Host Dylan Lane presents a word-association game in which two teams have a chance at winning $25,000 by participating in a series of contested rounds involving the guessing of letters in an attempt to",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Chain Reaction",
+      "subtitle": "Episode #1.3",
+      "description": "Host Dylan Lane presents a word-association game in which two teams have a chance at winning $25,000 by participating in a series of contested rounds involving the guessing of letters in an attempt to",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "Catch 21",
+      "subtitle": null,
+      "description": "Players answer trivia questions to build a hand of cards closest to 21.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Catch 21",
+      "subtitle": null,
+      "description": "A black-jack style game show in which contestants answer trivia questions in order to build playing card amounts as close as possible to 21.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "Ca$h Cab",
+      "subtitle": "Season 2 Episode 67",
+      "description": "Unsuspecting passengers get the opportunity to earn thousands of dollars when they hail an ordinary-looking taxi and answer a series of trivia questions correctly, but they're out of the game as soon",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": null,
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": null,
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "The Citizenship Project",
+      "subtitle": "Yaffe Family vs. The Paddle Board Trio",
+      "description": "Players compete against each other to complete a chain of words with only the first and the last words presented to them, and the knowledge that each word is related to the words surrounding it in som",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "The Citizenship Project",
+      "subtitle": "The Gym Girls vs. The Wave Riders",
+      "description": "Players compete against each other to complete a chain of words with only the first and the last words presented to them, and the knowledge that each word is related to the words surrounding it in som",
+      "category": "Documentary"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Deal or No Deal",
+      "subtitle": null,
+      "description": "LaKissa Bright of Denver and Allyson Thadeus of Lakewood, Ohio play the game for a chance to take home $1 million.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Deal or No Deal",
+      "subtitle": null,
+      "description": "Allyson Thadeus of Lakewood, Ohio and Josie Butkovic of Garfield Heights, Ohio play the game for a chance to take home $1 million.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": null,
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": null,
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": null,
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": "Hawaiian Vacation",
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Wheel of Fortune",
+      "subtitle": "Hawaiian Vacation",
+      "description": "Contestants in three spots contend with a fickle wheel as they have an opportunity to earn various amounts of cash and prizes, including luxury cars and vacation trips, for simply solving word puzzles",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "Jeopardy!",
+      "subtitle": "Episode #36.117",
+      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories as they vie for a cash prize in the classic trivia game show of",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Jeopardy!",
+      "subtitle": "Episode #36.118",
+      "description": "A returning champion and two challengers test their buzzer skills and their knowledge in a wide range of academic and popular categories as they vie for a cash prize in the classic trivia game show of",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "Master Minds",
+      "subtitle": "Trivia, Smarts & Blondes",
+      "description": "Contestants face off against trivia experts in multiple rounds of intense trivia competitions, where the lowest scoring player on each side is eliminated until one contestant and one expert remains, l",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "The Perfect Line",
+      "subtitle": null,
+      "description": "Host Deborah Norville has contestants play a series of games in which they test their knowledge by arranging trivia and notable pop culture events, items or people in the correct order to create the p",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "Flip Side",
+      "subtitle": null,
+      "description": "Two teams of players explore the answers to questions from opposite perspectives for the chance to win $10,000.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Episode #24.74",
+      "description": "American television game show where two families compete to name the most popular responses to survey questions in order to win cash and prizes.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Episode #24.74",
+      "description": "American television game show where two families compete to name the most popular responses to survey questions in order to win cash and prizes.",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "America Says",
+      "subtitle": "Dogs R Us vs. The Artsy Ladies",
+      "description": "Actor and voice-over artist John Michael Higgins hosts a trivia game where two teams will go head-to-head as they race against the clock for a chance to bank the most money within three rounds by fill",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "America Says",
+      "subtitle": "Slot Machine Queens vs. Christmas Crew",
+      "description": "Actor and voice-over artist John Michael Higgins hosts a trivia game where two teams will go head-to-head as they race against the clock for a chance to bank the most money within three rounds by fill",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "The Chase",
+      "subtitle": "Rare to See a Baker Take Away That Little Dough",
+      "description": "Ken Jennings takes his turn as The Chaser as he faces three new competitors who rely on their trivia skills to win big cash prizes.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-24T01:00:00.000Z",
+      "stop": "2026-12-24T02:00:00.000Z",
+      "title": "The Wall",
+      "subtitle": "Kavi and Radhika",
+      "description": "A mother-and-daughter duo represent Green Book, New Jersey as they take on the wall.",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-24T02:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "Press Your Luck",
+      "subtitle": "Press Your Luck's Holiday Extravaganza",
+      "description": "Three contestants play against each other and attempt to outwit the WHAMMY in the hopes of taking home special holiday-themed prizes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-24T02:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "Press Your Luck",
+      "subtitle": "Press Your Luck's Holiday Extravaganza",
+      "description": "Three contestants play against each other and attempt to outwit the WHAMMY in the hopes of taking home special holiday-themed prizes.",
+      "category": "Family"
+    },
+    {
+      "start": "2026-12-24T03:00:00.000Z",
+      "stop": "2026-12-24T04:00:00.000Z",
+      "title": "Weakest Link",
+      "subtitle": "Who Needs a Designated Thinker?",
+      "description": "While eight strangers partake in a rapid-fire trivia game, the contestants eliminate fellow participants, who they believe is the weakest member, in efforts to remain the last one standing for a chanc",
+      "category": "Game Show"
+    },
+    {
+      "start": "2026-12-24T04:00:00.000Z",
+      "stop": "2026-12-24T04:30:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Season 26 Episode 136",
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-24T04:30:00.000Z",
+      "stop": "2026-12-24T05:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": "Season 26 Episode 138",
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-24T05:00:00.000Z",
+      "stop": "2026-12-24T05:30:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-24T05:30:00.000Z",
+      "stop": "2026-12-24T06:00:00.000Z",
+      "title": "Family Feud",
+      "subtitle": null,
+      "description": "Two families composed of five members each compete against each other in a contest to see who can match more of their answers to survey questions with the most popular answers to the same questions pr",
+      "category": "Comedy"
+    },
+    {
+      "start": "2026-12-24T06:00:00.000Z",
+      "stop": "2026-12-24T06:30:00.000Z",
+      "title": "Flip Side",
+      "subtitle": null,
+      "description": "Two teams of players explore the answers to questions from opposite perspectives for the chance to win $10,000.",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T06:30:00.000Z",
+      "stop": "2026-12-24T07:00:00.000Z",
+      "title": "The Perfect Line",
+      "subtitle": null,
+      "description": "Host Deborah Norville has contestants play a series of games in which they test their knowledge by arranging trivia and notable pop culture events, items or people in the correct order to create the p",
+      "category": null
+    }
+  ]
+}

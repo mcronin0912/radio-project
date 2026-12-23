@@ -1,0 +1,176 @@
+{
+  "slug": "us-tennis-channel-1080p",
+  "epgId": "TennisChannel.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Aces: The ATP No. 1 Club",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "2026 Australian Open",
+      "subtitle": null,
+      "description": "from Melbourne Park",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "2026 Australian Open",
+      "subtitle": null,
+      "description": "from Melbourne Park",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "2026 Australian Open",
+      "subtitle": null,
+      "description": "from Melbourne Park",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "2026 Australian Open",
+      "subtitle": null,
+      "description": "from Melbourne Park",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "2026 Australian Open",
+      "subtitle": null,
+      "description": "from Melbourne Park",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Holger Rune: The Return",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Holger Rune: The Return",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Andrey Rublev: Breaking Back",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "2026 Wimbledon Championships",
+      "subtitle": null,
+      "description": "from All England Lawn Tennis Club",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "2026 Wimbledon Championships",
+      "subtitle": null,
+      "description": "from All England Lawn Tennis Club",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "2026 Wimbledon Championships",
+      "subtitle": null,
+      "description": "from All England Lawn Tennis Club",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Coco Gauff vs. Anastasia Potapova",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Coco Gauff vs. Anastasia Potapova",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Madison Keys vs. Victoria Mboko",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Madison Keys vs. Victoria Mboko",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-24T01:00:00.000Z",
+      "title": "Aces: The ATP No. 1 Club",
+      "subtitle": null,
+      "description": null,
+      "category": null
+    },
+    {
+      "start": "2026-12-24T01:00:00.000Z",
+      "stop": "2026-12-24T02:30:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "from Paris",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T02:30:00.000Z",
+      "stop": "2026-12-24T06:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Hugo Gaston vs. Gael Monfils",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T02:30:00.000Z",
+      "stop": "2026-12-24T06:00:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Hugo Gaston vs. Gael Monfils",
+      "category": null
+    },
+    {
+      "start": "2026-12-24T06:00:00.000Z",
+      "stop": "2026-12-24T09:30:00.000Z",
+      "title": "2026 Roland Garros",
+      "subtitle": null,
+      "description": "Flavio Cobolli vs. Felix Auger-Aliassime",
+      "category": null
+    }
+  ]
+}

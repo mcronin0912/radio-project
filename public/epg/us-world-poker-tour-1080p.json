@@ -1,0 +1,128 @@
+{
+  "slug": "us-world-poker-tour-1080p",
+  "epgId": "WorldPokerTour.us@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 1",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 1",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 2",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 2",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 3",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 3",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 4",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "ClubWPT Challenge the Champs - Part 4",
+      "description": "Two ClubWPT qualifiers square off against WPT Champions Mike Sexton, Darren Elias, David Williams, Scotty Nguyen, and more in Las Vegas in a matchup for the ages of Pro versus Average Joe playing for $50,000.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "WPT Gardens Poker Championship - Part 1",
+      "description": "This $10,000 event features wild card Frank Stepuchin playing versus top pros looking to win their first WPT title and $548,000! Chicken wings, all-ins, and more, this final table has it all!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "WPT Gardens Poker Championship - Part 1",
+      "description": "This $10,000 event features wild card Frank Stepuchin playing versus top pros looking to win their first WPT title and $548,000! Chicken wings, all-ins, and more, this final table has it all!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "WPT Gardens Poker Championship - Part 2",
+      "description": "This $10,000 event features wild card Frank Stepuchin playing versus top pros looking to win their first WPT title and $548,000! Chicken wings, all-ins, and more, this final table has it all!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "WPT Gardens Poker Championship - Part 2",
+      "description": "This $10,000 event features wild card Frank Stepuchin playing versus top pros looking to win their first WPT title and $548,000! Chicken wings, all-ins, and more, this final table has it all!",
+      "category": "Sports"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "World Poker Tour",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "World Poker Tour",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "World Poker Tour",
+      "subtitle": "World Poker Tour",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

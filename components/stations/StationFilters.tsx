@@ -26,6 +26,7 @@ interface StationFiltersProps {
   onFiltersChange: (filters: FilterState) => void;
   /** When false, the full list is the default, so Favourites off is not a pending filter. */
   hasFavourites?: boolean;
+  country?: "AU" | "US";
   className?: string;
 }
 
@@ -39,6 +40,7 @@ export function StationFilters({
   filters,
   onFiltersChange,
   hasFavourites = true,
+  country = "AU",
   className,
 }: StationFiltersProps) {
   const [searchInput, setSearchInput] = useState(filters.search);
@@ -73,7 +75,6 @@ export function StationFilters({
       search: "",
       state: "",
       genre: "",
-      indigenous: false,
       favouritesOnly: hasFavourites,
     };
     setSearchInput("");
@@ -84,7 +85,6 @@ export function StationFilters({
     filters.search ||
     filters.state ||
     filters.genre ||
-    filters.indigenous ||
     filters.favouritesOnly !== hasFavourites;
 
   return (
@@ -112,14 +112,14 @@ export function StationFilters({
                   <optgroup key={group} label={group}>
                     {options.map(({ value, count }) => (
                       <option key={value} value={value}>
-                        {formatLocationOptionLabel(value)} ({count})
+                        {formatLocationOptionLabel(value, country)} ({count})
                       </option>
                     ))}
                   </optgroup>
                 ))
               : states.map((s) => (
                   <option key={s} value={s}>
-                    {formatLocationOptionLabel(s)}
+                    {formatLocationOptionLabel(s, country)}
                   </option>
                 ))}
           </select>
@@ -153,12 +153,6 @@ export function StationFilters({
             onPressedChange={(favouritesOnly) => updateParams({ favouritesOnly })}
           >
             Favourites
-          </FilterPill>
-          <FilterPill
-            pressed={filters.indigenous}
-            onPressedChange={(indigenous) => updateParams({ indigenous })}
-          >
-            First Nations
           </FilterPill>
           {hasFilters && (
             <Button

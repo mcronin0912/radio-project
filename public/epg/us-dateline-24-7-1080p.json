@@ -1,0 +1,176 @@
+{
+  "slug": "us-dateline-24-7-1080p",
+  "epgId": "Dateline247.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:39:00.000Z",
+      "stop": "2026-12-23T01:27:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Good & Evil",
+      "description": "A detective comes face to face with a serial killer when she promises to get justice for the mother of a victim whose body turns up at an Anaheim trash facility.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T01:27:00.000Z",
+      "stop": "2026-12-23T03:04:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Vanished",
+      "description": "When a California nursing student disappears during her hospital shift, her family works to locate her.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T03:04:00.000Z",
+      "stop": "2026-12-23T04:41:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Internal Affairs",
+      "description": "When a graduate student is shot dead outside of her North Carolina home, a 911 caller leads detectives to believe the victim's fiancé is the key to solving the case.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T04:41:00.000Z",
+      "stop": "2026-12-23T06:19:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Deadly Valentine",
+      "description": "A mother of three married to a missionary is found dead on Valentine's Day; the investigation into the murder reveals answers close to home.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T06:19:00.000Z",
+      "stop": "2026-12-23T07:07:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "True Lies",
+      "description": "When a woman is found murdered in her bed, her husband and her son accuse each other of being the killer.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T07:07:00.000Z",
+      "stop": "2026-12-23T07:54:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Bad Blood",
+      "description": "Identical twins find their mother's dead body in their home, located in a gated community; detectives uncover a hidden diary and clues buried in the victim's past.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T07:54:00.000Z",
+      "stop": "2026-12-23T08:42:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "The Smoking Gun",
+      "description": "Detectives take another look at a 20-year-old murder and discover the evidence points to one of their own.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T08:42:00.000Z",
+      "stop": "2026-12-23T09:29:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Prairie Confidential",
+      "description": "A murder case considered closed by North Dakota detectives is suddenly reopened when a confidential informant comes forward with a tip about an unlikely suspect.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T09:29:00.000Z",
+      "stop": "2026-12-23T11:05:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Deception",
+      "description": "A woman's disappearance tears her young children apart; a sting operation catches an unlikely villain.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T11:05:00.000Z",
+      "stop": "2026-12-23T12:42:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "The Phone Call",
+      "description": "Kathleen Schroll makes a phone call right before her death where she identifies her killer, which leads to an arrest. Two trials and 12 years later, authorities begin to wonder who was really the victim.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T12:42:00.000Z",
+      "stop": "2026-12-23T14:19:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Night of the Summer Solstice",
+      "description": "When hikers find a 21-year-old UCLA student's body in a Los Angeles-area train tunnel, detectives wonder if Ron's interest in an alternative religion is connected to his murder.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T14:19:00.000Z",
+      "stop": "2026-12-23T15:06:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "The Sting",
+      "description": "A woman accused of attempting to hire a hit man to kill her husband.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T15:06:00.000Z",
+      "stop": "2026-12-23T15:54:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "A Perfect Spot",
+      "description": "A Georgia couple's romantic tryst takes a deadly turn, leaving investigators stumped -- until tire treads at the scene and cell phone calls reveal a twisted plot.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T15:54:00.000Z",
+      "stop": "2026-12-23T16:41:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Mystery in Orange County",
+      "description": "After a young Army veteran disappears, detectives uncover a cryptic 911 call placed 11 days before she went missing, which exposes a twisted story -- and the truth.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T16:41:00.000Z",
+      "stop": "2026-12-23T17:27:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Fire & Ice",
+      "description": "Firefighters make a grisly discovery while responding to a house fire in a Toronto suburb; as a family searches for answers, investigators launch an elaborate undercover sting that reveals a devious murder-for-hire plot and the ultimate betrayal.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T17:27:00.000Z",
+      "stop": "2026-12-23T19:05:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "65 Seconds",
+      "description": "After an apparent home invasion in Minnesota leaves Heidi Firkus dead and her husband, Nick, hospitalized, detectives learn the young couple was facing financial troubles.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T19:05:00.000Z",
+      "stop": "2026-12-23T20:42:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "True Confession",
+      "description": "An Idaho man is sentenced to life after falsely confessing to his friend's murder; but after the true culprit is caught and the case seemingly closed, a chilling twist unfolds.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T20:42:00.000Z",
+      "stop": "2026-12-23T22:20:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Deliberate Evil",
+      "description": "A woman is found murdered after her close friend hears her screaming on the phone; the mysterious death of her boyfriend's twin brother leads investigators to a suspect.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T22:20:00.000Z",
+      "stop": "2026-12-23T23:07:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Down the Basement Stairs",
+      "description": "When young mother and paramedic Annamarie Cochrane Rintala is found dead at the bottom of her basement stairs, it takes four trials and 13 years before justice is served.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T23:07:00.000Z",
+      "stop": "2026-12-23T23:54:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Noises in the Night",
+      "description": "A popular high school student is found murdered in her bed; two students help police solve the case.",
+      "category": "Newsmagazine"
+    },
+    {
+      "start": "2026-12-23T23:54:00.000Z",
+      "stop": "2026-12-24T00:42:00.000Z",
+      "title": "Dateline NBC",
+      "subtitle": "Smoke and Mirrors",
+      "description": "When a Chicago woman from a big family goes missing, investigators begin to suspect a man in her life is full of secrets.",
+      "category": "Newsmagazine"
+    }
+  ]
+}

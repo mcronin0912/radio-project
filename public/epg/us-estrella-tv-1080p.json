@@ -1,0 +1,144 @@
+{
+  "slug": "us-estrella-tv-1080p",
+  "epgId": "EstrellaTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "100 Latinos Dijeron",
+      "subtitle": null,
+      "description": "Reune a la familia de lunes a viernes y unete a la diversion en 100 Latinos Dijeron",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Tengo Talento Mucho Talento",
+      "subtitle": null,
+      "description": "El programa de competencia de talentos más antiguo y mejor calificado de Estrella TV",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Alarma TV",
+      "subtitle": null,
+      "description": "Alarma TV es uno de los programas informativos más populares del mercado hispano",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "100 Latinos Dijeron",
+      "subtitle": null,
+      "description": "Reune a la familia de lunes a viernes y unete a la diversion en 100 Latinos Dijeron",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Tengo Talento Mucho Talento",
+      "subtitle": null,
+      "description": "El programa de competencia de talentos más antiguo y mejor calificado de Estrella TV",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Alarma TV",
+      "subtitle": null,
+      "description": "Alarma TV es uno de los programas informativos más populares del mercado hispano",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Minuto Para Ganar",
+      "subtitle": null,
+      "description": "Concurso donde los participantes tienen 1 minuto para mostrar sus habilidades en emocionantes desafios",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Noches con Platanito",
+      "subtitle": null,
+      "description": "Maraton de divertidas entrevistas, sketches, juegos y actuaciones musicales en el show de  Platanito",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Cine",
+      "subtitle": null,
+      "description": "Cine Estrella te trae películas en español llenas de romance, acción, misterio, comedia, Hispanos favoritos.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Retofamosos",
+      "subtitle": null,
+      "description": "Divertido programa de concursos con celebridades donde demostraran sus habilidades",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Lagrimita Y Costel",
+      "subtitle": null,
+      "description": "Lagrimita y Costel que llevan su ingeniosa comedia física al programa de variedades más loco de la televisión.",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "A Que No Puedes",
+      "subtitle": null,
+      "description": "Emocionante concurso donde dos equipos de celebridades intentan representar los talentos de otras dinero para la caridad",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Chuperamigos",
+      "subtitle": null,
+      "description": "Una selección de lujo con La Chupitos, Don Cheto y los mejores actores cómicos mexicanos nos regalan un rato del mejor humor",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Retofamosos",
+      "subtitle": null,
+      "description": "Divertido programa de concursos con celebridades donde demostraran sus habilidades",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Don Cheto Al Aire LIVE",
+      "subtitle": null,
+      "description": "Tu programa favorito de la radio, ahora en TV. Don Cheto, Giselle, Said y El Chino",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Tengo Talento Mucho Talento",
+      "subtitle": null,
+      "description": "El programa de competencia de talentos más antiguo y mejor calificado de Estrella TV",
+      "category": "En Español"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Minuto Para Ganar",
+      "subtitle": null,
+      "description": "Concurso donde los participantes tienen 1 minuto para mostrar sus habilidades en emocionantes desafios",
+      "category": "En Español"
+    }
+  ]
+}

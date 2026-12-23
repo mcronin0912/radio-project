@@ -32,9 +32,13 @@ export function filterStationsClient(
   }
 
   if (options.state) {
-    result = result.filter(
-      (s) => s.state === options.state || s.city === options.state
-    );
+    if (options.state === "Other") {
+      result = result.filter((s) => !(s.state ?? "").trim());
+    } else {
+      result = result.filter(
+        (s) => s.state === options.state || s.city === options.state
+      );
+    }
   }
 
   if (options.search?.trim()) {
@@ -241,10 +245,71 @@ function sortLocationOptions(opts: Array<{ value: string; count: number }>) {
   });
 }
 
+const US_STATE_NAMES: Record<string, string> = {
+  AL: "Alabama",
+  AK: "Alaska",
+  AZ: "Arizona",
+  AR: "Arkansas",
+  CA: "California",
+  CO: "Colorado",
+  CT: "Connecticut",
+  DE: "Delaware",
+  DC: "District of Columbia",
+  FL: "Florida",
+  GA: "Georgia",
+  HI: "Hawaii",
+  ID: "Idaho",
+  IL: "Illinois",
+  IN: "Indiana",
+  IA: "Iowa",
+  KS: "Kansas",
+  KY: "Kentucky",
+  LA: "Louisiana",
+  ME: "Maine",
+  MD: "Maryland",
+  MA: "Massachusetts",
+  MI: "Michigan",
+  MN: "Minnesota",
+  MS: "Mississippi",
+  MO: "Missouri",
+  MT: "Montana",
+  NE: "Nebraska",
+  NV: "Nevada",
+  NH: "New Hampshire",
+  NJ: "New Jersey",
+  NM: "New Mexico",
+  NY: "New York",
+  NC: "North Carolina",
+  ND: "North Dakota",
+  OH: "Ohio",
+  OK: "Oklahoma",
+  OR: "Oregon",
+  PA: "Pennsylvania",
+  RI: "Rhode Island",
+  SC: "South Carolina",
+  SD: "South Dakota",
+  TN: "Tennessee",
+  TX: "Texas",
+  UT: "Utah",
+  VT: "Vermont",
+  VA: "Virginia",
+  WA: "Washington",
+  WV: "West Virginia",
+  WI: "Wisconsin",
+  WY: "Wyoming",
+};
+
 /** Human-readable location row in the select (value stays as stored for filtering). */
-export function formatLocationOptionLabel(value: string): string {
+export function formatLocationOptionLabel(
+  value: string,
+  country: "AU" | "US" = "AU"
+): string {
   const v = value.trim();
   const up = v.toUpperCase();
+  if (country === "US") {
+    if (US_STATE_NAMES[up]) return `All ${US_STATE_NAMES[up]}`;
+    return v.replace(/\b\w/g, (c) => c.toUpperCase());
+  }
   if (STATE_ALL_LABEL[up]) return STATE_ALL_LABEL[up];
   if (v.toLowerCase() === "australia wide") return "Australia wide";
   return v.replace(/\b\w/g, (c) => c.toUpperCase());
@@ -266,7 +331,10 @@ export interface FilterOptionGroup {
   options: Array<{ value: string; count: number }>;
 }
 
-export function getFilterOptionsFromStations(stations: StationRow[]): {
+export function getFilterOptionsFromStations(
+  stations: StationRow[],
+  country: "AU" | "US" = "AU"
+): {
   states: string[];
   genres: string[];
   locationGroups: FilterOptionGroup[];
@@ -276,7 +344,8 @@ export function getFilterOptionsFromStations(stations: StationRow[]): {
   const genreCounts: Record<string, number> = {};
   for (const s of stations) {
     for (const loc of [s.state, s.city].filter((v) => (v ?? "").trim())) {
-      const key = normalizeLocationOptionValue(loc!);
+      const key =
+        country === "US" ? loc!.trim().toUpperCase() : normalizeLocationOptionValue(loc!);
       locationCounts[key] = (locationCounts[key] || 0) + 1;
     }
     for (const g of s.genres ?? []) {
@@ -292,6 +361,29 @@ export function getFilterOptionsFromStations(stations: StationRow[]): {
     .sort((a, b) => b[1] - a[1])
     .map(([g]) => g);
 
+  const locationGroups =
+    country === "US"
+      ? usLocationGroups(stations)
+      : auLocationGroups(stations);
+
+  const genreGroupOrder = [...GENRE_GROUPS.map((g) => g.name), "Other"];
+  const genreByGroup: Record<string, Array<{ value: string; count: number }>> = {};
+  for (const [g, count] of Object.entries(genreCounts).sort((a, b) => b[1] - a[1])) {
+    const group = getGenreGroup(g);
+    if (!genreByGroup[group]) genreByGroup[group] = [];
+    genreByGroup[group].push({ value: g, count });
+  }
+  const genreGroups: FilterOptionGroup[] = genreGroupOrder
+    .filter((g) => genreByGroup[g]?.length)
+    .map((group) => ({
+      group,
+      options: genreByGroup[group],
+    }));
+
+  return { states, genres, locationGroups, genreGroups };
+}
+
+function auLocationGroups(stations: StationRow[]): FilterOptionGroup[] {
   const groupOrder = ["NSW", "VIC", "QLD", "SA", "WA", "NT", "TAS", "ACT", "National", "Other"];
   const locationByGroup: Record<string, Map<string, number>> = {};
   const bumpLoc = (groupKey: string, locRaw: string) => {
@@ -310,7 +402,7 @@ export function getFilterOptionsFromStations(stations: StationRow[]): {
     if (city) bumpLoc(group, city);
   }
 
-  const locationGroups: FilterOptionGroup[] = groupOrder
+  return groupOrder
     .filter((g) => locationByGroup[g]?.size)
     .map((groupKey) => {
       const m = locationByGroup[groupKey]!;
@@ -327,20 +419,34 @@ export function getFilterOptionsFromStations(stations: StationRow[]): {
         options,
       };
     });
+}
 
-  const genreGroupOrder = [...GENRE_GROUPS.map((g) => g.name), "Other"];
-  const genreByGroup: Record<string, Array<{ value: string; count: number }>> = {};
-  for (const [g, count] of Object.entries(genreCounts).sort((a, b) => b[1] - a[1])) {
-    const group = getGenreGroup(g);
-    if (!genreByGroup[group]) genreByGroup[group] = [];
-    genreByGroup[group].push({ value: g, count });
+function usLocationGroups(stations: StationRow[]): FilterOptionGroup[] {
+  const counts = new Map<string, number>();
+  let other = 0;
+  for (const s of stations) {
+    const code = (s.state ?? "").trim().toUpperCase();
+    if (code && US_STATE_NAMES[code]) {
+      counts.set(code, (counts.get(code) ?? 0) + 1);
+    } else {
+      other += 1;
+    }
   }
-  const genreGroups: FilterOptionGroup[] = genreGroupOrder
-    .filter((g) => genreByGroup[g]?.length)
-    .map((group) => ({
-      group,
-      options: genreByGroup[group],
+
+  const groups: FilterOptionGroup[] = Array.from(counts.entries())
+    .sort((a, b) =>
+      (US_STATE_NAMES[a[0]] ?? a[0]).localeCompare(US_STATE_NAMES[b[0]] ?? b[0])
+    )
+    .map(([code, count]) => ({
+      group: US_STATE_NAMES[code] ?? code,
+      options: [{ value: code, count }],
     }));
 
-  return { states, genres, locationGroups, genreGroups };
+  if (other > 0) {
+    groups.push({
+      group: "Other locations",
+      options: [{ value: "Other", count: other }],
+    });
+  }
+  return groups;
 }

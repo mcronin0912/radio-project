@@ -1,0 +1,568 @@
+{
+  "slug": "us-toongoggles-720p",
+  "epgId": "ToonGoggles.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:30:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Shaun the Sheep",
+      "subtitle": null,
+      "description": "It's countryside chaos as Shaun The Sheep returns to the small screen with his very own series. Peace in the valley turns to mayhem in the meadow as Shaun leads his flock into all sorts of scrapes and scraps, running rings around sheepdog Bitzer when the Farmer's back is turned.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T01:30:00.000Z",
+      "title": "Space Yoghurt",
+      "subtitle": null,
+      "description": "Migol, Popodom and Drod bump into unusual problems in space that they manage to solve in equally unusual ways, but at least everything ends well when you can laugh together. Follow the space creatures on their fun and wacky adventures!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T01:30:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Eddie is a Yeti",
+      "subtitle": null,
+      "description": "Eddie Is A Yeti...but No One Knows...Shhhhhh!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T02:15:00.000Z",
+      "title": "Pincode",
+      "subtitle": "Nano Bots",
+      "description": "Wally is sick, and it's up to the rest of the crew to find out what's wrong. Dokko and Carlin want to create tiny nano robots to help Wally fight his illness. In this episode, kids learn about white blood cells, and how they work to attack viruses.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:15:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "Pincode",
+      "subtitle": "Metapumpkin",
+      "description": "Barry has grown a giant pumpkin, but he's worried that the caterpillars will eat it before it's ripe. Krash and his friends form one team to ward off the caterpillars with force, and Dokko and the others form another team to use careful planning to keep the caterpillars away. Which method will work? In this episode, kids learn about molecular self assembly.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:30:00.000Z",
+      "title": "Eddie is a Yeti",
+      "subtitle": null,
+      "description": "Eddie Is A Yeti...but No One Knows...Shhhhhh!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T03:30:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Ollie! The Boy Who Became What He Ate",
+      "subtitle": null,
+      "description": "Ollie is a 6-year-old with a massive imagination, often lost in his own world - flipping, sliding, climbing and rocket-blasting through the house, practicing at being the master of all things. But even masters need to stop and refuel. When meals or snack time interrupt Ollie’s play, he finds himself confronted with the real challenge of childhood; trying new food. To escape his predicament, Ollie uses his magic spoon to transport himself, along with his sister Poppy, and her stuffy Nummy, to a food planet filled with adventure and the very food Ollie stuck his spoon into.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T04:30:00.000Z",
+      "title": "Ryan Defrates",
+      "subtitle": null,
+      "description": "The Adventures of Ryan Defrates: Secret Agent is about a young spy with a whole lot to learn, who is paired with a very unlikely partner… his mom!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T04:30:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Tiny Town",
+      "subtitle": null,
+      "description": "Join the friendly vehicles of Tiny Town as they play games, go on adventures and solve problems together.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T05:30:00.000Z",
+      "title": "Totopang",
+      "subtitle": null,
+      "description": "Totopang follows a cheerful mushroom hero and his fruit-and-veggie friends on gentle.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T05:30:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "Space Yoghurt",
+      "subtitle": null,
+      "description": "Migol, Popodom and Drod bump into unusual problems in space that they manage to solve in equally unusual ways, but at least everything ends well when you can laugh together. Follow the space creatures on their fun and wacky adventures!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T06:30:00.000Z",
+      "title": "Shaun the Sheep",
+      "subtitle": null,
+      "description": "It's countryside chaos as Shaun The Sheep returns to the small screen with his very own series. Peace in the valley turns to mayhem in the meadow as Shaun leads his flock into all sorts of scrapes and scraps, running rings around sheepdog Bitzer when the Farmer's back is turned.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T06:30:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Tiny Town",
+      "subtitle": null,
+      "description": "Join the friendly vehicles of Tiny Town as they play games, go on adventures and solve problems together.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T07:30:00.000Z",
+      "title": "Roger",
+      "subtitle": null,
+      "description": "The lively adventures of a little girl, the carefree, joyful and occasionally perky Fatou, and an alien, the clumsy Roger, on a tropical island… Throughout their adventures, they trigger small accidents that sometimes grow into major disasters, but (almost) always end on a happy note. In short, Roger and Fatou spend their time saving the island from their own mistakes and blunders.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T07:30:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Eddie is a Yeti",
+      "subtitle": null,
+      "description": "Eddie Is A Yeti...but No One Knows...Shhhhhh!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T08:30:00.000Z",
+      "title": "Ollie! The Boy Who Became What He Ate",
+      "subtitle": null,
+      "description": "Ollie is a 6-year-old with a massive imagination, often lost in his own world - flipping, sliding, climbing and rocket-blasting through the house, practicing at being the master of all things. But even masters need to stop and refuel. When meals or snack time interrupt Ollie’s play, he finds himself confronted with the real challenge of childhood; trying new food. To escape his predicament, Ollie uses his magic spoon to transport himself, along with his sister Poppy, and her stuffy Nummy, to a food planet filled with adventure and the very food Ollie stuck his spoon into.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T08:30:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Back to Back",
+      "subtitle": null,
+      "description": "Embark on an electrifying journey as they boldly leap from one heart-pounding expedition to the next, fueled by their unbreakable bond and insatiable thirst for excitement. Get ready to be swept away in a whirlwind of adrenaline-pumping quests, where danger and discovery await them at every turn.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T09:30:00.000Z",
+      "title": "Eliot Kid",
+      "subtitle": null,
+      "description": "When a tooth falling out turns into a hunt for the “giant mouse”, when the city’s sewers transform into Indiana Jones’ white rapids or when a trip to the toilets becomes an expedition to a haunted house, well then you’ve entered the wonderful world of Eliot Kid!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T09:30:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Sprinter Galore",
+      "subtitle": null,
+      "description": "The good-hearted Sprinter Galore is back at his home planet, battling evil villains bent.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T10:03:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "QUACK-QUACK - SUPERJUMP! ROOKIE AND THE FROG",
+      "description": "Rookie is sitting by a pond when he suddenly sees eyes staring at him from the water. Thinking of his friend the crocodile, he first keeps a safe distance, but then realizes that it is a cool frog that jumps out of the water and performs some awesome tricks. Rookie watches and tries to copy, and it doesn’t take too long to master such leaps, the frog being an excellent teacher. And when the frog finally falls, Rookie is fast enough to catch it and save it from harm.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:03:00.000Z",
+      "stop": "2026-12-23T10:06:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FLY, ROOKIE FLY! ROOKIE AND THE BIRD",
+      "description": "Rookie is enjoying a sunny day when he spots a playful little bird drawing circles and shapes in the sky. Inspired to fly, Rookie climbs a tall tree to jump - but after a split second, the only way is down! Quickly, Rookie activates his parachute and lands safely. Although the bird is bursting with laughter, Rookie doesn‘t give u,p and with the help of a giant propeller, he manages to impress his new little friend.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:06:00.000Z",
+      "stop": "2026-12-23T10:11:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MOOOO WHO? ROOKIE AND THE BLIND COW",
+      "description": "On his tour, Rookie discovers a small cow trapped in a pit and unable to escape on its own. He quickly rushes to its rescue and lifts it to safety. After helping the cow, Rookie realizes the cause of her fall: Very poor eyesight! Rookie presses a button, his body buzzing as he generates a pair of glasses. Rookie puts them on the little cow’s nose - and now she can see everything and even manages a high-fi ve to say goodbye before proudly taking off.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:11:00.000Z",
+      "stop": "2026-12-23T10:14:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "PICTURE THIS! ROOKIE AND THE CAMERA",
+      "description": "Rookie stumbles upon a device, picks it up, and as he goes to examine it, it flashes, and an instant picture comes out. Rookie is thrilled and immediately starts taking pictures of his entire surroundings from all sides and in all sorts of positions. Finally, he has a great idea: In his amazing new photo salon set up in a tent, photo artist Rookie will soon be waiting for all his friends to take wonderful portraits of them!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:14:00.000Z",
+      "stop": "2026-12-23T10:17:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "BOOKS ARE MAGIC! ROOKIE AND THE LIBRARY",
+      "description": "Rookie finds a large library and is fascinated and attracted by all the colorful books. He picks up the first book, but gets frightened when the smiling shark on the cover turns into a ravenous biter after only one page. He chooses another book with a clown’s face and laughs at the funny pictures inside, then one about astronauts and the moon, and another with beautiful landscapes, before he finds an empty, completely white book that gives him a whole new idea.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:17:00.000Z",
+      "stop": "2026-12-23T10:22:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "DANCE WITH YOUR FRIENDS – ROOKIE THE DJ",
+      "description": "On his hike, Rookie discovers a strange, shiny globe hanging from a tree. He gently taps it, and the ball immediately begins to spin, reflecting the light beautifully in all directions: A disco ball! Just behind i, the Rookie finds a DJ booth and soon the music starts and the party begins! Lights are flashing, and all his buddies show up to have a dance with their friends under the sparkling disco ball.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:22:00.000Z",
+      "stop": "2026-12-23T10:25:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MY SAND IS MY CASTLE! ROOKIE AND THE CRAB",
+      "description": "Rookie enjoys a beautiful day by the sea, playing in the warm sand. He starts to build a sandcastle, which soon gets bigger and bigger soon and notices a crab, which is interested in his building and starts to explore it like his own house. There is a new idea! He presses a button and becomes as small as the little friend, and together they play games inside the sandcastle, before their fun is interrupted by a big wave.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:25:00.000Z",
+      "stop": "2026-12-23T10:30:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FRIENDS IN THE SKY, FRIENDS FLYING HIGH? ROOKIE AND THE CLOUDS",
+      "description": "What could be better than a meadow of flowers on a beautiful day? Rookie is enjoying the sun and the beautiful blue sky, watching the clouds pass by - but wait! What‘s that? One of the clouds turns, and suddenly its shape reminds him of one of his friends! And who is that again? What a fun game to play! Rookie continues to search for clouds that remind him of his friends and their adventures together.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T10:30:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Ryan Defrates",
+      "subtitle": null,
+      "description": "The Adventures of Ryan Defrates: Secret Agent is about a young spy with a whole lot to learn, who is paired with a very unlikely partner… his mom!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T11:30:00.000Z",
+      "title": "Monsuno",
+      "subtitle": null,
+      "description": "The series revolves around re-awakened Monster DNA, called Monsuno, that finds its way into the unsuspecting hands of adventure-seeking teenagers Chase, Jinja, and Bren. Accompanied by their Monsuno, Lock, Charger, and Quickforce, they are searching for Chase's father Jeredy Suno, the creator of the Monsuno",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T11:30:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Plum the Super Witch",
+      "subtitle": null,
+      "description": "Plum is a perfectly normal 6-year-old witch who lives fun adventures trying to stop Elizandra from destroying her city.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T12:03:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "QUACK-QUACK - SUPERJUMP! ROOKIE AND THE FROG",
+      "description": "Rookie is sitting by a pond when he suddenly sees eyes staring at him from the water. Thinking of his friend the crocodile, he first keeps a safe distance, but then realizes that it is a cool frog that jumps out of the water and performs some awesome tricks. Rookie watches and tries to copy, and it doesn’t take too long to master such leaps, the frog being an excellent teacher. And when the frog finally falls, Rookie is fast enough to catch it and save it from harm.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:03:00.000Z",
+      "stop": "2026-12-23T12:06:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FLY, ROOKIE FLY! ROOKIE AND THE BIRD",
+      "description": "Rookie is enjoying a sunny day when he spots a playful little bird drawing circles and shapes in the sky. Inspired to fly, Rookie climbs a tall tree to jump - but after a split second, the only way is down! Quickly, Rookie activates his parachute and lands safely. Although the bird is bursting with laughter, Rookie doesn‘t give u,p and with the help of a giant propeller, he manages to impress his new little friend.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:06:00.000Z",
+      "stop": "2026-12-23T12:11:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MOOOO WHO? ROOKIE AND THE BLIND COW",
+      "description": "On his tour, Rookie discovers a small cow trapped in a pit and unable to escape on its own. He quickly rushes to its rescue and lifts it to safety. After helping the cow, Rookie realizes the cause of her fall: Very poor eyesight! Rookie presses a button, his body buzzing as he generates a pair of glasses. Rookie puts them on the little cow’s nose - and now she can see everything and even manages a high-fi ve to say goodbye before proudly taking off.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:11:00.000Z",
+      "stop": "2026-12-23T12:14:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "PICTURE THIS! ROOKIE AND THE CAMERA",
+      "description": "Rookie stumbles upon a device, picks it up, and as he goes to examine it, it flashes, and an instant picture comes out. Rookie is thrilled and immediately starts taking pictures of his entire surroundings from all sides and in all sorts of positions. Finally, he has a great idea: In his amazing new photo salon set up in a tent, photo artist Rookie will soon be waiting for all his friends to take wonderful portraits of them!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:14:00.000Z",
+      "stop": "2026-12-23T12:17:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "BOOKS ARE MAGIC! ROOKIE AND THE LIBRARY",
+      "description": "Rookie finds a large library and is fascinated and attracted by all the colorful books. He picks up the first book, but gets frightened when the smiling shark on the cover turns into a ravenous biter after only one page. He chooses another book with a clown’s face and laughs at the funny pictures inside, then one about astronauts and the moon, and another with beautiful landscapes, before he finds an empty, completely white book that gives him a whole new idea.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:17:00.000Z",
+      "stop": "2026-12-23T12:22:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "DANCE WITH YOUR FRIENDS – ROOKIE THE DJ",
+      "description": "On his hike, Rookie discovers a strange, shiny globe hanging from a tree. He gently taps it, and the ball immediately begins to spin, reflecting the light beautifully in all directions: A disco ball! Just behind i, the Rookie finds a DJ booth and soon the music starts and the party begins! Lights are flashing, and all his buddies show up to have a dance with their friends under the sparkling disco ball.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:22:00.000Z",
+      "stop": "2026-12-23T12:25:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MY SAND IS MY CASTLE! ROOKIE AND THE CRAB",
+      "description": "Rookie enjoys a beautiful day by the sea, playing in the warm sand. He starts to build a sandcastle, which soon gets bigger and bigger soon and notices a crab, which is interested in his building and starts to explore it like his own house. There is a new idea! He presses a button and becomes as small as the little friend, and together they play games inside the sandcastle, before their fun is interrupted by a big wave.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:25:00.000Z",
+      "stop": "2026-12-23T12:30:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FRIENDS IN THE SKY, FRIENDS FLYING HIGH? ROOKIE AND THE CLOUDS",
+      "description": "What could be better than a meadow of flowers on a beautiful day? Rookie is enjoying the sun and the beautiful blue sky, watching the clouds pass by - but wait! What‘s that? One of the clouds turns, and suddenly its shape reminds him of one of his friends! And who is that again? What a fun game to play! Rookie continues to search for clouds that remind him of his friends and their adventures together.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T12:30:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Talking Tom and Friends",
+      "subtitle": null,
+      "description": "Things get even more epic in Season 3 as Talking Tom and Friends try new ways to make their dreams come true, making more friends (and enemies) along the way!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T13:30:00.000Z",
+      "title": "Pincode 105-106",
+      "subtitle": null,
+      "description": "Grown up Kikoriki characters rock the world with their scientific superpowers and tell the kids scientific facts in a most entertaining way. The crew follows Captain Pin as they learn about the world we live in and share this knowledge with us.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:30:00.000Z",
+      "stop": "2026-12-23T13:45:00.000Z",
+      "title": "Pincode",
+      "subtitle": "Nano Bots",
+      "description": "Wally is sick, and it's up to the rest of the crew to find out what's wrong. Dokko and Carlin want to create tiny nano robots to help Wally fight his illness. In this episode, kids learn about white blood cells, and how they work to attack viruses.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T13:45:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "Pincode",
+      "subtitle": "Metapumpkin",
+      "description": "Barry has grown a giant pumpkin, but he's worried that the caterpillars will eat it before it's ripe. Krash and his friends form one team to ward off the caterpillars with force, and Dokko and the others form another team to use careful planning to keep the caterpillars away. Which method will work? In this episode, kids learn about molecular self assembly.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T14:30:00.000Z",
+      "title": "Eddie is a Yeti",
+      "subtitle": null,
+      "description": "Eddie Is A Yeti...but No One Knows...Shhhhhh!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T14:30:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Jibber Jabber",
+      "subtitle": null,
+      "description": "Never Underestimate The Imagination!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T15:30:00.000Z",
+      "title": "Grojband",
+      "subtitle": null,
+      "description": "The story about 12 year old Corey that emotionally torments his sister so that she will write the ultimate lyrics for his garage band.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T15:30:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "MINITUNS",
+      "subtitle": null,
+      "description": "MINITUNS presents an exciting and fun selection of children's songs, perfect to enjoy, dance and sing with the family. A world full of colors and melodies, designed to teach counting, care for the planet and enjoy the game.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T16:30:00.000Z",
+      "title": "AnimaCars",
+      "subtitle": null,
+      "description": "Jonny and the Rescue Team work hard to maintain peace. Every day there's a new challenge, every day a new chance for adventure.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T16:30:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Construction Squad",
+      "subtitle": null,
+      "description": "The Construction Squad builds Car City brick by brick! They're proof that everything's possible with a little help from our friends.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T17:30:00.000Z",
+      "title": "One Zeez",
+      "subtitle": null,
+      "description": "The One Zeez make music as they explore our world, learning to stomp like a dinosaur, flip like a shark and jiggle like skeletons.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T17:30:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Winx Club",
+      "subtitle": null,
+      "description": "Winx Club is a fantasy saga revolving around six fairies and their adventures. The protagonists Bloom, Stella, Flora, Aisha, Tecna and Musa live their daily life on Magix world, among lessons, loves, quarrels and moments of strong friendship. At any moment, when needed, they can transform into super-heroines, ready to defeat evil and save who is in danger.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T18:03:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "QUACK-QUACK - SUPERJUMP! ROOKIE AND THE FROG",
+      "description": "Rookie is sitting by a pond when he suddenly sees eyes staring at him from the water. Thinking of his friend the crocodile, he first keeps a safe distance, but then realizes that it is a cool frog that jumps out of the water and performs some awesome tricks. Rookie watches and tries to copy, and it doesn’t take too long to master such leaps, the frog being an excellent teacher. And when the frog finally falls, Rookie is fast enough to catch it and save it from harm.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:03:00.000Z",
+      "stop": "2026-12-23T18:06:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FLY, ROOKIE FLY! ROOKIE AND THE BIRD",
+      "description": "Rookie is enjoying a sunny day when he spots a playful little bird drawing circles and shapes in the sky. Inspired to fly, Rookie climbs a tall tree to jump - but after a split second, the only way is down! Quickly, Rookie activates his parachute and lands safely. Although the bird is bursting with laughter, Rookie doesn‘t give u,p and with the help of a giant propeller, he manages to impress his new little friend.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:06:00.000Z",
+      "stop": "2026-12-23T18:11:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MOOOO WHO? ROOKIE AND THE BLIND COW",
+      "description": "On his tour, Rookie discovers a small cow trapped in a pit and unable to escape on its own. He quickly rushes to its rescue and lifts it to safety. After helping the cow, Rookie realizes the cause of her fall: Very poor eyesight! Rookie presses a button, his body buzzing as he generates a pair of glasses. Rookie puts them on the little cow’s nose - and now she can see everything and even manages a high-fi ve to say goodbye before proudly taking off.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:11:00.000Z",
+      "stop": "2026-12-23T18:14:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "PICTURE THIS! ROOKIE AND THE CAMERA",
+      "description": "Rookie stumbles upon a device, picks it up, and as he goes to examine it, it flashes, and an instant picture comes out. Rookie is thrilled and immediately starts taking pictures of his entire surroundings from all sides and in all sorts of positions. Finally, he has a great idea: In his amazing new photo salon set up in a tent, photo artist Rookie will soon be waiting for all his friends to take wonderful portraits of them!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:14:00.000Z",
+      "stop": "2026-12-23T18:17:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "BOOKS ARE MAGIC! ROOKIE AND THE LIBRARY",
+      "description": "Rookie finds a large library and is fascinated and attracted by all the colorful books. He picks up the first book, but gets frightened when the smiling shark on the cover turns into a ravenous biter after only one page. He chooses another book with a clown’s face and laughs at the funny pictures inside, then one about astronauts and the moon, and another with beautiful landscapes, before he finds an empty, completely white book that gives him a whole new idea.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:17:00.000Z",
+      "stop": "2026-12-23T18:22:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "DANCE WITH YOUR FRIENDS – ROOKIE THE DJ",
+      "description": "On his hike, Rookie discovers a strange, shiny globe hanging from a tree. He gently taps it, and the ball immediately begins to spin, reflecting the light beautifully in all directions: A disco ball! Just behind i, the Rookie finds a DJ booth and soon the music starts and the party begins! Lights are flashing, and all his buddies show up to have a dance with their friends under the sparkling disco ball.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:22:00.000Z",
+      "stop": "2026-12-23T18:25:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "MY SAND IS MY CASTLE! ROOKIE AND THE CRAB",
+      "description": "Rookie enjoys a beautiful day by the sea, playing in the warm sand. He starts to build a sandcastle, which soon gets bigger and bigger soon and notices a crab, which is interested in his building and starts to explore it like his own house. There is a new idea! He presses a button and becomes as small as the little friend, and together they play games inside the sandcastle, before their fun is interrupted by a big wave.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:25:00.000Z",
+      "stop": "2026-12-23T18:30:00.000Z",
+      "title": "Rookie Robot",
+      "subtitle": "FRIENDS IN THE SKY, FRIENDS FLYING HIGH? ROOKIE AND THE CLOUDS",
+      "description": "What could be better than a meadow of flowers on a beautiful day? Rookie is enjoying the sun and the beautiful blue sky, watching the clouds pass by - but wait! What‘s that? One of the clouds turns, and suddenly its shape reminds him of one of his friends! And who is that again? What a fun game to play! Rookie continues to search for clouds that remind him of his friends and their adventures together.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T18:30:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Angry Birds Toons",
+      "subtitle": null,
+      "description": "Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T19:30:00.000Z",
+      "title": "Angry Birds Toons",
+      "subtitle": null,
+      "description": "Check out Angry Birds Toons compilations! Each compilation has several episodes from your favorite shows including Angry Birds, Piggy Tales, and Stella!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T19:30:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Plum the Super Witch",
+      "subtitle": null,
+      "description": "Plum is a perfectly normal 6-year-old witch who lives fun adventures trying to stop Elizandra from destroying her city.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T20:30:00.000Z",
+      "title": "AnimaCars",
+      "subtitle": null,
+      "description": "Jonny and the Rescue Team work hard to maintain peace. Every day there's a new challenge, every day a new chance for adventure.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T20:30:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Talking Tom and Friends",
+      "subtitle": null,
+      "description": "Things get even more epic in Season 3 as Talking Tom and Friends try new ways to make their dreams come true, making more friends (and enemies) along the way!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T21:30:00.000Z",
+      "title": "VIP Pets",
+      "subtitle": null,
+      "description": "We are the VIP Pets! The coolest pets with a passion for hair! We are best friends and together we will discover lots of beautiful hairstyles and go on exciting adventures!",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T21:30:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Back to Back",
+      "subtitle": null,
+      "description": "Embark on an electrifying journey as they boldly leap from one heart-pounding expedition to the next, fueled by their unbreakable bond and insatiable thirst for excitement. Get ready to be swept away in a whirlwind of adrenaline-pumping quests, where danger and discovery await them at every turn.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T22:14:02.000Z",
+      "title": "Totopang",
+      "subtitle": "The Magic Wand",
+      "description": "A magic wand grants wishes — but the friends learn to be careful what they wish for.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:14:02.000Z",
+      "stop": "2026-12-23T22:30:00.000Z",
+      "title": "Totopang",
+      "subtitle": "The Starlight Magic Door",
+      "description": "A glowing magic door leads to a world beyond the night sky.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T22:30:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Shaun the Sheep",
+      "subtitle": null,
+      "description": "It's countryside chaos as Shaun The Sheep returns to the small screen with his very own series. Peace in the valley turns to mayhem in the meadow as Shaun leads his flock into all sorts of scrapes and scraps, running rings around sheepdog Bitzer when the Farmer's back is turned.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-23T23:30:00.000Z",
+      "title": "Winx Club",
+      "subtitle": null,
+      "description": "Winx Club is a fantasy saga revolving around six fairies and their adventures. The protagonists Bloom, Stella, Flora, Aisha, Tecna and Musa live their daily life on Magix world, among lessons, loves, quarrels and moments of strong friendship. At any moment, when needed, they can transform into super-heroines, ready to defeat evil and save who is in danger.",
+      "category": "Kids + Family"
+    },
+    {
+      "start": "2026-12-23T23:30:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Grojband",
+      "subtitle": null,
+      "description": "The story about 12 year old Corey that emotionally torments his sister so that she will write the ultimate lyrics for his garage band.",
+      "category": "Kids + Family"
+    }
+  ]
+}

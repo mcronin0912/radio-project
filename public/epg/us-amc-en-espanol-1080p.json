@@ -1,0 +1,216 @@
+{
+  "slug": "us-amc-en-espanol-1080p",
+  "epgId": "AMCenEspanol.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:42:00.000Z",
+      "stop": "2026-12-23T01:33:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Nosotros somos el fin del mundo",
+      "description": "Se revela el origen de Alpha y Beta. Además, Alpha intenta endurecer a Lydia a medida que se preparan para caminar junto a los muertos, y los Susurradores crean sus hordas.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T01:33:00.000Z",
+      "stop": "2026-12-23T02:30:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Fantasmas",
+      "description": "La creciente amenaza del regreso de los Susurradores dispara la paranoia en Alejandría. Además, Carol lucha contra su sed de venganza.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T02:30:00.000Z",
+      "stop": "2026-12-23T03:23:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Silencia a los Susurradores",
+      "description": "Los habitantes de Alejandría están paranoicos y enloquecidos con los Susurradores. Además, de regreso en la Colonia Hilltop, un grupo lidia con un inesperado problema de seguridad.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T03:23:00.000Z",
+      "stop": "2026-12-23T04:19:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Lo que siempre es",
+      "description": "Desaparecen provisiones de Hilltop. Además, un habitante de Alejandría idolatra a Negan. Ezekiel guarda un secreto.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T04:19:00.000Z",
+      "stop": "2026-12-23T05:14:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Lazos",
+      "description": "Carol y Daryl emprenden una misión juntos. Mientras tanto, Siddiq intenta resolver un misterio.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T05:14:00.000Z",
+      "stop": "2026-12-23T06:09:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Abre tus ojos",
+      "description": "Carol provoca que Daryl se sienta absolutamente incómodo. Alpha y Beta tienen dudas sobre una persona.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T06:09:00.000Z",
+      "stop": "2026-12-23T07:15:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "El mundo antes",
+      "description": "Una pelea causa tensiones en Oceanside mientras los habitantes de Alejandría se embarcan en una misión de alto riesgo.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T07:15:00.000Z",
+      "stop": "2026-12-23T08:08:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Presión",
+      "description": "El grupo debe averiguar cómo salir de una situación peligrosa.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T08:08:00.000Z",
+      "stop": "2026-12-23T09:04:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Acosador",
+      "description": "El grupo debe defender a Alejandría de una fuerza amenazante.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T09:04:00.000Z",
+      "stop": "2026-12-23T09:57:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Estrella de la mañana",
+      "description": "Tras el encuentro de Daryl y Lydia con Alpha, los habitantes de las comunidades enfrentadas a los Susurradores, que se aproximan a la Cumbre, tienen dos opciones: huir o pelear. Entretanto, surgen problemas entre Eugene y Stephanie.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T09:57:00.000Z",
+      "stop": "2026-12-23T10:50:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Camina con nosotros",
+      "description": "Michonne devuelve a Virgil a la isla misteriosa de la que proviene para que se reencuentre con su familia. A cambio, Virgil promete que le entregará un arsenal que cambiará el rumbo de la guerra contra los Susurradores.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T10:50:00.000Z",
+      "stop": "2026-12-23T11:49:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "En qué nos convertimos",
+      "description": "Michonne lleva a Virgil de regreso a su misteriosa isla para reunirse con su familia. A cambio, Virgil promete armas que podrían cambiar el rumbo de la Guerra de los Susurradores.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T11:49:00.000Z",
+      "stop": "2026-12-23T12:43:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Mira las flores",
+      "description": "Todos, héroes y villanos, se adaptan a las consecuencias del devastador incendio que destruyó la comunidad. Eugene encabeza a un grupo que parte en busca de Stephanie, guiados por la esperanza de encontrar otra civilización.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T12:43:00.000Z",
+      "stop": "2026-12-23T13:33:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "La torre",
+      "description": "Princesa asusta a los caballos de Eugene, Yumiko y Ezequiel, pero les promete otro medio de transporte. Mientras, Beta, en estado de delirio psicótico, guía a la horda de zombis hacia Alejandría para destruirlo todo.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T13:33:00.000Z",
+      "stop": "2026-12-23T14:28:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Un final seguro",
+      "description": "Los seguidores de Beta se acercan a las puertas, y parte del grupo se impregna de sangre de zombi para intentar escapar entre la multitud de caminantes y regresar con ayuda. Sin embargo, los susurradores se mueven con cuchillos entre los zombis.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T14:28:00.000Z",
+      "stop": "2026-12-23T15:18:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Hogar, dulce hogar",
+      "description": "Maggie regresa, para consternación de Negan. Los desafíos que superó desde su partida han hecho que se vuelva difícil sobrevivir para ella y su hijo. Por otro lado, Daryl y Maggie luchan inesperadamente contra una amenaza invisible y desconocida.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T15:18:00.000Z",
+      "stop": "2026-12-23T16:07:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Encuéntrame",
+      "description": "Daryl y Carol encuentran una vieja cabaña que provoca que Daryl recuerde sus años alejados del grupo después de que Rick desapareció. Además, revive el doloroso recuerdo de encontrarse con un sobreviviente y los eventos tóxicos con Dog.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T16:07:00.000Z",
+      "stop": "2026-12-23T17:04:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Uno más",
+      "description": "Maggie, Gabriel y Aarón buscan comida y suministros para llevarlos de regreso a Alejandría, utilizando el mapa de Maggie. En su búsqueda de una ubicación más, encuentran un escondite, pero la fe se rompe y el optimismo se resquebraja.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T17:04:00.000Z",
+      "stop": "2026-12-23T17:51:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Astilla",
+      "description": "Eugene, Ezekiel, Yumiko y Princess son capturados y separados por los misteriosos soldados que los rodeaban en la estación ferroviaria. Princess lucha con los recuerdos de su traumático pasado y planea escapar.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T17:51:00.000Z",
+      "stop": "2026-12-23T18:43:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Divergido",
+      "description": "Daryl y Carol toman caminos separados. Ella regresa a Alejandría, mientras él se adentra en los bosques. A partir de este momento, cada uno deberá usar sus habilidades de supervivencia.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T18:43:00.000Z",
+      "stop": "2026-12-23T19:43:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Aquí está Negan",
+      "description": "Maggie vuelve a Alejandría mientras Carol lleva a Negan a un viaje para minimizar la tensión en aumento. Negan reflexiona sobre su difunta esposa Lucille.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T19:43:00.000Z",
+      "stop": "2026-12-23T20:37:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Aqueronte",
+      "description": "Daryl lidera un equipo de misión para buscar en la base militar que descubrió. Por su parte, Maggie cuenta su historia, lo que impulsa una nueva misión de supervivencia que solo Negan puede liderar.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T20:37:00.000Z",
+      "stop": "2026-12-23T21:37:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Aqueronte",
+      "description": "La misión de Maggie lleva al equipo a través de un túnel del metro plagado de zombis y con el problema añadido de Negan. En el grupo de Eugene, Yumiko busca respuestas acerca de su hermano.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T21:37:00.000Z",
+      "stop": "2026-12-23T22:27:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Hunted",
+      "description": "Los Reapers aprovechan que el equipo de la misión de Maggie se ha separado para atacarlos. Carol, Rosita, Magna y Kelly intentan capturar caballos para llevarlos a Alejandría. Judith, RJ, Hershel y Gracie asimilan que sus padres están lejos.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T22:27:00.000Z",
+      "stop": "2026-12-23T23:19:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "Performance",
+      "description": "Daryl y Dog son capturados por los Reapers. Luego son llevados al Meridiano y se vuelven a conectar con una figura familiar de su pasado.",
+      "category": "Drama"
+    },
+    {
+      "start": "2026-12-23T23:19:00.000Z",
+      "stop": "2026-12-24T00:15:00.000Z",
+      "title": "The Walking Dead",
+      "subtitle": "De las cenizas",
+      "description": "Aarón, Carol, Lydia y Jerry van a las ruinas de Hilltop en busca de herramientas. El grupo de Eugene se somete a la orientación del Commonwealth. Maggie y Negan atraviesan el bosque. Judith y el resto de niños se enfrentan a los adolescentes.",
+      "category": "Drama"
+    }
+  ]
+}

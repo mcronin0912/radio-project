@@ -1,0 +1,96 @@
+{
+  "slug": "us-weathernation-1080p",
+  "epgId": "5bdce04659ee03633e758130",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "subtitle": "Top Weather News, Regional Forecasts, Live Severe Coverage, and Local Weather",
+      "description": "Live top weather news, severe weather coverage, regional forecasts, and a look at your local weather every hour on the 7's. Get more local weather, sooner!",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "WeatherNation",
+      "subtitle": "WeatherNation",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "WeatherNation",
+      "subtitle": "WeatherNation",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "WeatherNation",
+      "subtitle": "WeatherNation",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

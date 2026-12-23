@@ -1,0 +1,208 @@
+{
+  "slug": "us-bbc-earth-us-1080p",
+  "epgId": "BBCEarth.uk@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:18:32.000Z",
+      "stop": "2026-12-23T01:15:20.000Z",
+      "title": "Snow Wolf Family and Me",
+      "subtitle": "Episode 2",
+      "description": "Gordon Buchanan is reunited with the white Arctic wolves and their three cute pups.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T01:15:20.000Z",
+      "stop": "2026-12-23T02:15:16.000Z",
+      "title": "Snow Wolf Family and Me",
+      "subtitle": "Episode 3",
+      "description": "Gordon Buchanan returns in Autumn to find the pups are growing quickly.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T02:15:16.000Z",
+      "stop": "2026-12-23T03:21:18.000Z",
+      "title": "Snow Chick",
+      "subtitle": "A Penguin's Tale",
+      "description": "The tale of a penguin chick's early, fragile months on the ice.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T03:21:18.000Z",
+      "stop": "2026-12-23T04:16:21.000Z",
+      "title": "The Polar Bear Cub",
+      "subtitle": null,
+      "description": "The story of the birth of a polar bear cub, born in Scotland's Highland Wildlife park.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T04:16:21.000Z",
+      "stop": "2026-12-23T05:13:19.000Z",
+      "title": "A Winter's Tale",
+      "subtitle": null,
+      "description": "This program explores nature's resilience on the shortest day, showcasing wildlife and human insulation.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T05:13:19.000Z",
+      "stop": "2026-12-23T06:10:18.000Z",
+      "title": "When the North Wind Blows",
+      "subtitle": null,
+      "description": "This film captures Christmas magic and winter wonders, from the aurora borealis to warm bears and monkeys.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T06:10:18.000Z",
+      "stop": "2026-12-23T07:07:19.000Z",
+      "title": "Wild Caribbean",
+      "subtitle": "Treasure Islands",
+      "description": "ature programme exploring the rich variety of life inhabiting the Caribbean islands.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T07:07:19.000Z",
+      "stop": "2026-12-23T08:03:54.000Z",
+      "title": "Wild Caribbean",
+      "subtitle": "Reefs and Wrecks",
+      "description": "An exploration of the stunning underwater treasures of the Caribbean Sea.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T08:03:54.000Z",
+      "stop": "2026-12-23T09:00:50.000Z",
+      "title": "Wild Caribbean",
+      "subtitle": "Hurricane Hell",
+      "description": "An exploration of the Caribbean hurricanes that have turned coral reefs to rubble.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:00:50.000Z",
+      "stop": "2026-12-23T09:57:50.000Z",
+      "title": "Wild Caribbean",
+      "subtitle": "Secret Shores",
+      "description": "This a journey from the rainforests of Panama to the world's second-largest coral system.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T09:57:50.000Z",
+      "stop": "2026-12-23T11:04:51.000Z",
+      "title": "Wild Mexico",
+      "subtitle": "Mountain Worlds",
+      "description": "Travel to the mountainous Serranias del Burro, a vital outpost for Mexico's black bears.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T11:04:51.000Z",
+      "stop": "2026-12-23T12:11:52.000Z",
+      "title": "Wild Mexico",
+      "subtitle": "Forest of the Maya",
+      "description": "The ancient temples of the Maya tower over the forests of the Yucatan.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T12:11:52.000Z",
+      "stop": "2026-12-23T13:19:03.000Z",
+      "title": "Wild Mexico",
+      "subtitle": "Burning North",
+      "description": "Northern Mexico is the country's driest region, dominated by two great deserts.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T13:19:03.000Z",
+      "stop": "2026-12-23T14:16:45.000Z",
+      "title": "Wild Japan",
+      "subtitle": "Honshu",
+      "description": "Japan's 'big island' is home to millions of people and an astonishing range of wildlife.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T14:16:45.000Z",
+      "stop": "2026-12-23T15:14:03.000Z",
+      "title": "Wild Japan",
+      "subtitle": "Southwest Islands",
+      "description": "The extraordinary wildlife in the long chain of islands in the far southwest of Japan.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T15:14:03.000Z",
+      "stop": "2026-12-23T16:11:32.000Z",
+      "title": "Wild Japan",
+      "subtitle": "Hokkaido",
+      "description": "We follow a year in Hokkaido - Japan's most northerly island and the wildest.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T16:11:32.000Z",
+      "stop": "2026-12-23T17:08:33.000Z",
+      "title": "Wild Indonesia",
+      "subtitle": "Island Castaways",
+      "description": "Looking at the unique and bizarre animals that inhabit Indonesia's 17,000 islands.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T17:08:33.000Z",
+      "stop": "2026-12-23T18:05:34.000Z",
+      "title": "Wild Indonesia",
+      "subtitle": "Underwater Wonderland",
+      "description": "Indonesia's rich and colourful tropical seas are home to a dazzling array of marine life.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T18:05:34.000Z",
+      "stop": "2026-12-23T19:02:32.000Z",
+      "title": "Wild Indonesia",
+      "subtitle": "Magical Forest",
+      "description": "Looking at the weird and wonderful animals that inhabit Indonesia's tropical rainforests.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T19:02:32.000Z",
+      "stop": "2026-12-23T19:59:35.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Mountains",
+      "description": "The mountains of Africa are isolated, unstable and physically extreme habitats.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T19:59:35.000Z",
+      "stop": "2026-12-23T20:56:36.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Savannah",
+      "description": "The African savannahs support huge numbers of grazers and predators.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T20:56:36.000Z",
+      "stop": "2026-12-23T21:53:34.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Deserts",
+      "description": "A look at how desert animals and plants have evolved to survive their extreme habitats.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T21:53:34.000Z",
+      "stop": "2026-12-23T22:50:36.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Coasts",
+      "description": "Africa's coast acts as a magnet for animals, provoking suprising encounters.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T22:50:36.000Z",
+      "stop": "2026-12-23T23:47:40.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Jungle",
+      "description": "A look at the jungles of Africa and the amazing forms of life found within.",
+      "category": "Explore"
+    },
+    {
+      "start": "2026-12-23T23:47:40.000Z",
+      "stop": "2026-12-24T00:44:22.000Z",
+      "title": "Wild Africa",
+      "subtitle": "Lakes and Rivers",
+      "description": "An exploration of how animals and plants have invaded and exploited Africa's waterways.",
+      "category": "Explore"
+    }
+  ]
+}

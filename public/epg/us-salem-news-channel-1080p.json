@@ -1,0 +1,144 @@
+{
+  "slug": "us-salem-news-channel-1080p",
+  "epgId": "66a7f0a78561260008c177f2",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Dinesh D'Souza",
+      "subtitle": "Dinesh D'Souza",
+      "description": "Conversations about politics, history, philosophy, literature, and much more.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "Dinesh D'Souza",
+      "subtitle": "Dinesh D'Souza",
+      "description": "Conversations about politics, history, philosophy, literature, and much more.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Wilkow!",
+      "subtitle": "Wilkow!",
+      "description": "Political analysis.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "Wilkow!",
+      "subtitle": "Wilkow!",
+      "description": "Political analysis.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "O'Connor Tonight",
+      "subtitle": "O'Connor Tonight",
+      "description": "The daily news from Washington, D.C.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "O'Connor Tonight",
+      "subtitle": "O'Connor Tonight",
+      "description": "The daily news from Washington, D.C.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Eric Metaxas",
+      "subtitle": "Eric Metaxas",
+      "description": "Your gateway to a world of conservative-based, informative, and unapologetic opinion plus straight forward news coverage.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Eric Metaxas",
+      "subtitle": "Eric Metaxas",
+      "description": "Your gateway to a world of conservative-based, informative, and unapologetic opinion plus straight forward news coverage.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "The Officer Tatum Show",
+      "subtitle": "The Officer Tatum Show",
+      "description": "Brandon Tatum talks about politics, life and success.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "The Officer Tatum Show",
+      "subtitle": "The Officer Tatum Show",
+      "description": "Brandon Tatum talks about politics, life and success.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "O'Connor Tonight",
+      "subtitle": "O'Connor Tonight",
+      "description": "The daily news from Washington, D.C.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "O'Connor Tonight",
+      "subtitle": "O'Connor Tonight",
+      "description": "The daily news from Washington, D.C.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "America First: Sebastian Gorka",
+      "subtitle": "America First: Sebastian Gorka",
+      "description": "Fighting for the truth.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "America First: Sebastian Gorka",
+      "subtitle": "America First: Sebastian Gorka",
+      "description": "Fighting for the truth.",
+      "category": "News & Information"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "Salem News Channel",
+      "subtitle": "Salem News Channel",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "Salem News Channel",
+      "subtitle": "Salem News Channel",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "Salem News Channel",
+      "subtitle": "Salem News Channel",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}

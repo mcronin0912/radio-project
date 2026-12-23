@@ -1,0 +1,200 @@
+{
+  "slug": "us-court-tv-1080p",
+  "epgId": "CourtTV.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:00:00.000Z",
+      "stop": "2026-12-23T01:00:00.000Z",
+      "title": "VPI: Vinnie Politan Investigates",
+      "subtitle": null,
+      "description": "Vinnie Politan examines every angle of the trials making headlines, revealing the story from both sides.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T01:00:00.000Z",
+      "stop": "2026-12-23T02:00:00.000Z",
+      "title": "VPI: Vinnie Politan Investigates",
+      "subtitle": null,
+      "description": "Vinnie Politan examines every angle of the trials making headlines, revealing the story from both sides.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T02:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "Sidebar With Jesse Weber",
+      "subtitle": null,
+      "description": "Breaking down the stories everyone's talking about with expert legal analysis and insider commentary from \"Law and Crime\" host Jesse Weber.",
+      "category": "Law"
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T04:00:00.000Z",
+      "title": "Killer Cases",
+      "subtitle": "The Jazz Musician's Murder",
+      "description": "Jazz trumpet player Scott Sessions fails to show up for a gig; his body is found a few days later, wrapped in plastic, partially burned and hidden in a forest; investigators trace his last known whereabouts to the residence of his new love interest.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T04:00:00.000Z",
+      "stop": "2026-12-23T05:00:00.000Z",
+      "title": "Killer Cases",
+      "subtitle": "Murder at Ohio State",
+      "description": "When Ohio State senior Reagan Tokes fails to respond to messages from her parents, they fear the worst; a caller reports the discovery of a female body in the local park; detectives race to solve the crime.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T05:00:00.000Z",
+      "stop": "2026-12-23T06:00:00.000Z",
+      "title": "VPI: Vinnie Politan Investigates",
+      "subtitle": null,
+      "description": "Vinnie Politan examines every angle of the trials making headlines, revealing the story from both sides.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T06:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "Sidebar With Jesse Weber",
+      "subtitle": null,
+      "description": "Breaking down the stories everyone's talking about with expert legal analysis and insider commentary from \"Law and Crime\" host Jesse Weber.",
+      "category": "Law"
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T08:00:00.000Z",
+      "title": "Killer Cases",
+      "subtitle": "The Jazz Musician's Murder",
+      "description": "Jazz trumpet player Scott Sessions fails to show up for a gig; his body is found a few days later, wrapped in plastic, partially burned and hidden in a forest; investigators trace his last known whereabouts to the residence of his new love interest.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T08:00:00.000Z",
+      "stop": "2026-12-23T09:00:00.000Z",
+      "title": "Killer Cases",
+      "subtitle": "Murder at Ohio State",
+      "description": "When Ohio State senior Reagan Tokes fails to respond to messages from her parents, they fear the worst; a caller reports the discovery of a female body in the local park; detectives race to solve the crime.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T09:00:00.000Z",
+      "stop": "2026-12-23T10:00:00.000Z",
+      "title": "Interview With a Killer",
+      "subtitle": "The Code Killer",
+      "description": "David Scott follows Delgadillo into the criminal underworld as he explains how a thousand-dollar robbery of crystal meth kicked off an evening of mayhem that ended with the drug thief branded with a tattoo gun and left for dead.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T10:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "Interview With a Killer",
+      "subtitle": "Deal With The Devil - Maggie Ybarra",
+      "description": "Nobody knew about suburban dad Michael Hendricks' dark sexual fantasies or his dangerous dalliance with Maggie Ybarra.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T12:00:00.000Z",
+      "title": "Interview With a Killer",
+      "subtitle": "Toxic Love - Frank Bredt",
+      "description": "When flames tore through a Buffalo, New York home in 2018, the investigation revealed a toxic relationship and a hot-tempered arsonist, Frank Bredt, Jr.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T12:00:00.000Z",
+      "stop": "2026-12-23T13:00:00.000Z",
+      "title": "Accomplice to Murder, With Vinnie Politan",
+      "subtitle": "TX v. Dillingham",
+      "description": "Kristi Koslow's relationship with her stepmother Caren and her father Jack Koslow is strained.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T13:00:00.000Z",
+      "stop": "2026-12-23T14:00:00.000Z",
+      "title": "VPI: Vinnie Politan Investigates",
+      "subtitle": null,
+      "description": "Vinnie Politan examines every angle of the trials making headlines, revealing the story from both sides.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T14:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "Sidebar With Jesse Weber",
+      "subtitle": null,
+      "description": "Breaking down the stories everyone's talking about with expert legal analysis and insider commentary from \"Law and Crime\" host Jesse Weber.",
+      "category": "Law"
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T16:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Prelude to Murder",
+      "description": "A mom is found stabbed to death in her home amid a bitter custody battle with her ex-husband.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T16:00:00.000Z",
+      "stop": "2026-12-23T17:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Unhappy Anniversary",
+      "description": "A first anniversary vacation in Vermont goes from a happy celebration to a horror story.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T17:00:00.000Z",
+      "stop": "2026-12-23T18:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Ex Marks the Spot",
+      "description": "A hardworking mother goes missing, leading police to suspect her estranged live-in boyfriend.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T18:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Dance to the Death",
+      "description": "A whirlwind romance spins out of control, creating a deadly storm of accusations.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T20:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Ambushed",
+      "description": "A relationship between two Marines ends, but deadly gunfire erupts in the aftermath.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T20:00:00.000Z",
+      "stop": "2026-12-23T21:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Twice the Tragedy",
+      "description": "When a family fight turns deadly, a teen's violent past casts doubts on his self-defense claim.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T21:00:00.000Z",
+      "stop": "2026-12-23T22:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Bad Mommy",
+      "description": "When a baby girl goes missing, her mom sends police on a wild goose chase.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T22:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "A Vanishing in Connecticut",
+      "description": "A single mother is discovered dead in her bathtub, with her baby daughter nowhere to be found.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T00:00:00.000Z",
+      "title": "Prime Crime",
+      "subtitle": "Secrets from a Family Tree",
+      "description": "A cold case is solved when DNA identifies a killer living blocks from his victim.",
+      "category": "Crime"
+    }
+  ]
+}

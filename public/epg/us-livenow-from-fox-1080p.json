@@ -1,0 +1,72 @@
+{
+  "slug": "us-livenow-from-fox-1080p",
+  "epgId": "LiveNOWfromFOX.us@SD",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-22T23:00:00.000Z",
+      "stop": "2026-12-23T03:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T03:00:00.000Z",
+      "stop": "2026-12-23T07:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T07:00:00.000Z",
+      "stop": "2026-12-23T11:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T11:00:00.000Z",
+      "stop": "2026-12-23T15:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T15:00:00.000Z",
+      "stop": "2026-12-23T19:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T19:00:00.000Z",
+      "stop": "2026-12-23T23:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    },
+    {
+      "start": "2026-12-23T23:00:00.000Z",
+      "stop": "2026-12-24T03:00:00.000Z",
+      "title": "LiveNOW from FOX",
+      "subtitle": null,
+      "description": "Always LIVE, 24/7; raw & unfiltered breaking news, live events and stories from across the nation.",
+      "category": null
+    }
+  ]
+}

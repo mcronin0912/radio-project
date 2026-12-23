@@ -1,0 +1,128 @@
+{
+  "slug": "us-unsolved-mysteries-720p",
+  "epgId": "UnsolvedMysteries.us@US",
+  "region": "us",
+  "updatedAt": "2026-12-23T02:47:27.823Z",
+  "programmes": [
+    {
+      "start": "2026-12-23T00:15:00.000Z",
+      "stop": "2026-12-23T01:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 14",
+      "description": "This episode includes: Mystery Mummy, Mississippi Hangings, UD: Killer Boyfriend, Baby Girl X & UD and Jeanne Boylan.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T00:15:00.000Z",
+      "stop": "2026-12-23T01:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 14",
+      "description": "This episode includes: Mystery Mummy, Mississippi Hangings, UD: Killer Boyfriend, Baby Girl X & UD and Jeanne Boylan.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T01:15:00.000Z",
+      "stop": "2026-12-23T02:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 24",
+      "description": "This episode includes: Victorio's Gold Pts. 1 & 2, Where's Kari? & UD and Hot Jock.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T01:15:00.000Z",
+      "stop": "2026-12-23T02:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 24",
+      "description": "This episode includes: Victorio's Gold Pts. 1 & 2, Where's Kari? & UD and Hot Jock.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T02:15:00.000Z",
+      "stop": "2026-12-23T03:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 2",
+      "description": "This episode includes: Campus Murder Expose & UD, Walk-Ins, Texas Wife Murder, Pick Ax Savior and Stella.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T02:15:00.000Z",
+      "stop": "2026-12-23T03:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 2",
+      "description": "This episode includes: Campus Murder Expose & UD, Walk-Ins, Texas Wife Murder, Pick Ax Savior and Stella.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T03:15:00.000Z",
+      "stop": "2026-12-23T04:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 11",
+      "description": "This episode includes: Polio & UD, Missing Gringo, UD: Lucky Lost Love, Poison Shake & UD and UD: Goldie's Girl.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T03:15:00.000Z",
+      "stop": "2026-12-23T04:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 11",
+      "description": "This episode includes: Polio & UD, Missing Gringo, UD: Lucky Lost Love, Poison Shake & UD and UD: Goldie's Girl.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T04:15:00.000Z",
+      "stop": "2026-12-23T05:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 9",
+      "description": "This episode includes: Taunting Bank Robber, Merchant Student Drowning & UD, Genius Mystery, Baby Given Away and Mia Zapata & UD.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T04:15:00.000Z",
+      "stop": "2026-12-23T05:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 9",
+      "description": "This episode includes: Taunting Bank Robber, Merchant Student Drowning & UD, Genius Mystery, Baby Given Away and Mia Zapata & UD.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T05:15:00.000Z",
+      "stop": "2026-12-23T06:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 17",
+      "description": "This episode includes: Rosemary's Spirits, There's Something You Should Know & UD, Journey to Murder, Major Lazarus and Men in Black.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T05:15:00.000Z",
+      "stop": "2026-12-23T06:15:00.000Z",
+      "title": "Unsolved Mysteries with Robert Stack",
+      "subtitle": "Episode: 17",
+      "description": "This episode includes: Rosemary's Spirits, There's Something You Should Know & UD, Journey to Murder, Major Lazarus and Men in Black.",
+      "category": "Crime"
+    },
+    {
+      "start": "2026-12-23T06:15:00.000Z",
+      "stop": "2026-12-26T23:30:00.000Z",
+      "title": "Unsolved Mysteries",
+      "subtitle": "Unsolved Mysteries",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-23T06:15:00.000Z",
+      "stop": "2026-12-25T23:30:00.000Z",
+      "title": "Unsolved Mysteries",
+      "subtitle": "Unsolved Mysteries",
+      "description": "no info available",
+      "category": "no info available"
+    },
+    {
+      "start": "2026-12-24T00:00:00.000Z",
+      "stop": "2026-12-27T23:30:00.000Z",
+      "title": "Unsolved Mysteries",
+      "subtitle": "Unsolved Mysteries",
+      "description": "no info available",
+      "category": "no info available"
+    }
+  ]
+}
