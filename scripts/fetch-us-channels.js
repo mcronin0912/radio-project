@@ -17,6 +17,9 @@ const { URL } = require("url");
 
 const PLAYLIST_URL = "https://iptv-org.github.io/iptv/countries/us.m3u";
 const GUIDE_URL = "https://epg.kanya.io/us/guide.xml.gz";
+const CHANNELS_DB_URL = "https://iptv-org.github.io/api/channels.json";
+const FEEDS_DB_URL = "https://iptv-org.github.io/api/feeds.json";
+const CITIES_DB_URL = "https://iptv-org.github.io/api/cities.json";
 const USER_AGENT = "RadioProject-TV/1.0";
 const GUIDE_PAST_MS = 2 * 60 * 60 * 1000;
 const GUIDE_FUTURE_MS = 36 * 60 * 60 * 1000;
@@ -124,6 +127,146 @@ function cleanName(name) {
     .trim();
 }
 
+const CATEGORY_NETWORKS = new Set([
+  "religious",
+  "local",
+  "news",
+  "general",
+  "entertainment",
+  "sports",
+  "movies",
+  "kids",
+  "undefined",
+]);
+
+const NETWORK_ALIASES = {
+  "cbs entertainment": "CBS",
+  "cbs news and stations": "CBS",
+  "cbs news": "CBS",
+  "cable news network": "CNN",
+  fox: "Fox",
+  "yta tv/outside tv": "Outside TV",
+};
+
+const NAME_NETWORKS = [
+  [/^ABC\b/i, "ABC"],
+  [/^NBC\b/i, "NBC"],
+  [/^CBS\b/i, "CBS"],
+  [/^FOX\b/i, "Fox"],
+  [/^PBS\b/i, "PBS"],
+  [/^CW\b/i, "The CW"],
+  [/^3ABN\b/i, "3ABN"],
+  [/^TVS\b/i, "TVS"],
+  [/^30A\b/i, "30A"],
+  [/^CNN\b/i, "CNN"],
+  [/^Pluto\b/i, "Pluto TV"],
+  [/^Bloomberg\b/i, "Bloomberg"],
+  [/^Newsmax\b/i, "Newsmax"],
+  [/^Telemundo\b/i, "Telemundo"],
+  [/^Univision\b/i, "Univision"],
+  [/^TBN\b/i, "TBN"],
+  [/^Daystar\b/i, "Daystar"],
+  [/^CBN\b/i, "CBN"],
+  [/^ABN\b/i, "ABN"],
+  [/^Alkarma\b/i, "Alkarma"],
+  [/^Maxcine\b/i, "Maxcine"],
+  [/^Midpen\b/i, "Midpen"],
+  [/^RVTV\b/i, "RVTV"],
+  [/^BX\b/i, "BX"],
+  [/^AWE\b/i, "AWE"],
+  [/^MBC\b/i, "MBC"],
+  [/^Olelo\b/i, "Olelo"],
+  [/^Botflix\b/i, "Botflix"],
+  [/^FilmRise\b/i, "FilmRise"],
+  [/^AMC\b/i, "AMC"],
+  [/^QVC\b/i, "QVC"],
+  [/^HSN\b/i, "HSN"],
+  [/^EWTN\b/i, "EWTN"],
+  [/^NTD\b/i, "NTD"],
+  [/^Revry\b/i, "Revry"],
+  [/^AKC\b/i, "AKC"],
+];
+
+function normalizeNetwork(value) {
+  const raw = String(value || "").trim();
+  if (!raw) return null;
+  const key = raw.toLowerCase();
+  if (CATEGORY_NETWORKS.has(key)) return null;
+  return NETWORK_ALIASES[key] || raw;
+}
+
+function networkFromName(name) {
+  for (const [pattern, network] of NAME_NETWORKS) {
+    if (pattern.test(name)) return network;
+  }
+  return null;
+}
+
+function feedFor(tvgId, feedsByChannel) {
+  const bare = String(tvgId || "").split("@")[0];
+  const feedId = String(tvgId || "").split("@")[1] || "";
+  const rows = feedsByChannel.get(bare) || [];
+  return (
+    rows.find((feed) => feedId && feed.id === feedId) ||
+    rows.find((feed) => feed.is_main) ||
+    rows[0] ||
+    null
+  );
+}
+
+function stateFromFeed(feed, cities) {
+  if (!feed) return null;
+  const found = new Set();
+  for (const area of feed.broadcast_area || []) {
+    if (area.startsWith("ct/")) {
+      const city = cities.get(area.slice(3));
+      const subdivision = city && city.subdivision;
+      if (subdivision && subdivision.startsWith("US-")) found.add(subdivision.slice(3));
+    } else if (area.startsWith("s/US-")) {
+      found.add(area.slice(5));
+    }
+  }
+  if (found.size === 1) return Array.from(found)[0];
+  return null;
+}
+
+/** Replace playlist group labels with real networks and local US states. */
+function enrichChannel(row, lookups) {
+  const tvgId = row._tvgId || String(row.channelId || "").replace(/^us:/, "");
+  const bare = tvgId.split("@")[0];
+  const meta = lookups.channels.get(bare);
+  const fromDb = normalizeNetwork(meta && meta.network);
+  const fromName = networkFromName(row.name);
+  row.network = fromDb || fromName || null;
+  const feed = feedFor(tvgId, lookups.feeds);
+  row.state = stateFromFeed(feed, lookups.cities);
+  // The source lists Lake Havasu City, Arizona as Arkansas.
+  if (row.state === "AR" && /lake havasu/i.test(row.name)) row.state = "AZ";
+  return row;
+}
+
+async function loadChannelLookups() {
+  const [channelsBuf, feedsBuf, citiesBuf] = await Promise.all([
+    fetchBuffer(CHANNELS_DB_URL),
+    fetchBuffer(FEEDS_DB_URL),
+    fetchBuffer(CITIES_DB_URL),
+  ]);
+  const channels = new Map();
+  for (const channel of JSON.parse(channelsBuf.toString("utf8"))) {
+    channels.set(channel.id, channel);
+  }
+  const feeds = new Map();
+  for (const feed of JSON.parse(feedsBuf.toString("utf8"))) {
+    if (!feeds.has(feed.channel)) feeds.set(feed.channel, []);
+    feeds.get(feed.channel).push(feed);
+  }
+  const cities = new Map();
+  for (const city of JSON.parse(citiesBuf.toString("utf8"))) {
+    cities.set(city.code, city);
+  }
+  return { channels, feeds, cities };
+}
+
 function parsePlaylist(text) {
   const lines = text.split(/\r?\n/);
   const rows = [];
@@ -159,7 +302,7 @@ function parsePlaylist(text) {
       slug: uniqueSlug(name, slugs),
       channelId: tvgId ? `us:${tvgId}` : `us:${slugify(name)}`,
       name,
-      network: group ? group.split(";")[0].trim() : null,
+      network: null,
       categories: categoriesFromGroup(group),
       website: null,
       logoUrl: logo.startsWith("http") ? logo : null,
@@ -368,6 +511,10 @@ async function main() {
   const rows = await keepReachableStreams(parsed);
   console.log(`Kept ${rows.length} reachable channels`);
 
+  console.log("Adding USA networks and states…");
+  const lookups = await loadChannelLookups();
+  for (const row of rows) enrichChannel(row, lookups);
+
   console.log("Fetching US programme guide…");
   let guides = new Map();
   let guideNames = new Map();
@@ -442,4 +589,4 @@ if (require.main === module) {
   });
 }
 
-module.exports = { parsePlaylist, streamLoads };
+module.exports = { parsePlaylist, streamLoads, enrichChannel, loadChannelLookups };

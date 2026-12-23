@@ -97,6 +97,7 @@ export function TvHomePageClient() {
       category: filters.category || undefined,
       network: filters.network || undefined,
       state: filters.state || undefined,
+      country,
     });
     if (filters.favouritesOnly) {
       filtered = filtered.filter((r) => favourites.has(r.slug));
@@ -109,7 +110,7 @@ export function TvHomePageClient() {
   }, [applyFilters]);
 
   const filterOptions = allChannels
-    ? getFilterOptionsFromChannels(allChannels)
+    ? getFilterOptionsFromChannels(allChannels, country)
     : { categories: [], networks: [], states: [] };
 
   const openChannel = useCallback(
@@ -126,6 +127,7 @@ export function TvHomePageClient() {
         categories={filterOptions.categories}
         networks={filterOptions.networks}
         states={filterOptions.states}
+        country={country}
         filters={filters}
         onFiltersChange={setFilters}
         hasFavourites={

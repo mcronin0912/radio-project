@@ -10,7 +10,8 @@ import {
   filterSelectStyle,
 } from "@/components/ui/filter-controls";
 import { cn } from "@/lib/utils";
-import { formatCategoryLabel } from "@/lib/filter-channels-client";
+import { formatCategoryLabel, US_STATE_LABEL } from "@/lib/filter-channels-client";
+import type { CountryCode } from "@/lib/country";
 
 export interface ChannelFilterState {
   search: string;
@@ -28,6 +29,7 @@ interface ChannelFiltersProps {
   onFiltersChange: (filters: ChannelFilterState) => void;
   /** When false, the full list is the default, so Favourites off is not a pending filter. */
   hasFavourites?: boolean;
+  country?: CountryCode;
   className?: string;
 }
 
@@ -51,8 +53,10 @@ export function ChannelFilters({
   filters,
   onFiltersChange,
   hasFavourites = true,
+  country = "AU",
   className,
 }: ChannelFiltersProps) {
+  const stateLabels = country === "US" ? US_STATE_LABEL : STATE_LABEL;
   const [searchInput, setSearchInput] = useState(filters.search);
   const debounceRef = useRef<ReturnType<typeof setTimeout> | null>(null);
   const filtersRef = useRef(filters);
@@ -148,7 +152,7 @@ export function ChannelFilters({
               <option value="">All states</option>
               {states.map((s) => (
                 <option key={s} value={s}>
-                  {STATE_LABEL[s] ?? s}
+                  {stateLabels[s] ?? s}
                 </option>
               ))}
             </select>
